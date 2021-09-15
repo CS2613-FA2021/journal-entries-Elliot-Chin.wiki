@@ -1,5 +1,5 @@
 # Python 
-[//]: # (Last Edit S: 8:59AM 15/09/2021)
+[//]: # (Last Edit S: 12:05AM 15/09/2021)
 [//]: # (Last Edit E: )
 
 ## Getting Started
@@ -121,7 +121,7 @@
 ## Conditional Statements
 ### Python If...Else statement
   > Depending on the conditions given, it will make a decision
-  >> 💡 Hint: if the condition statement does nothing, you can add the keyword **'pass'** to avoid getting an ERROR
+  >> 💡 Hint: if the condition statement does nothing, you can add the keyword **'pass'** to avoid getting an **ERROR**
 ```Python
   if 1 > 2:                               # if 1 is greater than 2, then it will print 'Yes', else it will print 'No'
       print ('Yes')
