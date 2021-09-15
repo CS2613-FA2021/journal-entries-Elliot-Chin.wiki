@@ -22,7 +22,7 @@
 
 ### Python Comments
   > Use **"#"** for a single line comment
-  > Use **'''** or **"""** to start a multiline comment and end it with the same syntax
+  > Use **[' ' ']** or **[" " "]** to start a multiline comment and end it with the same syntax
 
 ```Python
  # This is a single line comment
