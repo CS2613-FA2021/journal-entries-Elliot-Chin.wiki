@@ -2,238 +2,282 @@
 [//]: # (Last Edit E: )
 
 ## Getting Started
-### Saving a python file
-  > Save a file with the extension **'.py'**.
-```python
-  FileName.py
-```
+### Python File
+> Save a file with the extension **'.py'**.
+>```python
+>  FileName.py
+>```
 
 
 [//]: # (SEPERATOR ---------------------------------------------------------------------------------------------------------------------)
 
 ## Syntax
 ### Python Indentation
-  > Marks the beginning of a code line
-```Python
- if 1 < 2:
-     print('2 is greater than 1')
-```
+> Marks the beginning of a code line
+> ```Python
+> if 1 < 2:
+>     print('2 is greater than 1')
+> ```
 
 ### Python Comments
-  > Use **"#"** for a single line comment
-  > Use **[' ' ']** or **[" " "]** to start a multiline comment and end it with the same syntax
-
-```Python
- # This is a single line comment
-
- '''
-  This is a block of comments with multiple lines
-  you can write as much down here
-  as long as you remember to close it with the same syntax
- '''
-
- """
-  Another type of multiple line comment
-  same as the example above
- """
-```
+> Use **"#"** for a single line comment
+> Use **[' ' ']** or **[" " "]** to start a multiline comment and end it with the same syntax
+>
+> ```Python
+> # This is a single line comment
+>
+> '''
+>  This is a block of comments with multiple lines
+>  you can write as much down here
+>  as long as you remember to close it with the same syntax
+> '''
+>
+> """
+> Another type of multiple line comment
+>  same as the example above
+> """
+> ```
 
 
 [//]: # (SEPERATOR ---------------------------------------------------------------------------------------------------------------------)
 ## Variables
 ### Python Variables
-  > Just type in **'variableName'** followed by the **value** to assign to it
-  >> 🐍 Hint: String can be input with single quotes **('This is a string')** or double quotes **("This is also a string")**
-```Python
- variableName = 1          # the variableName is now type int (Integer)
- variableName = 'String'   # the variableName is now type str (String)
-```
+> Just type in **'variableName'** followed by the **value** to assign to it
+>> 💡 Hint: String can be input with single quotes **('This is a string')** or double quotes **("This is also a string")**
+> ```Python
+> variableName = 1          # the variableName is now type int (Integer)
+> variableName = 'String'   # the variableName is now type str (String)
+> ```
 ### Python Casting Types
-  > to cast a type, just do the **'type'** with **'(valueToBeCasted)'**
-  >> 🐍 Hint: variable names are case sensitive, **'A = 1'** does NOT equal **'a = 1'**, its 2 different variables
-```Python
- variableName = str(1)     # variableName is now type string with the value '1'
- variableName = float(1)   # variableName is now type float with the value '1.0'
-```
+> to cast a type, just do the **'type'** with **'(valueToBeCasted)'**
+>> 💡 Hint: variable names are case sensitive, **'A = 1'** does NOT equal **'a = 1'**, its 2 different variables
+> ```Python
+> variableName = str(1)     # variableName is now type string with the value '1'
+> variableName = float(1)   # variableName is now type float with the value '1.0'
+> ```
 
 ### Printing Type of Variable
-  > To get the type of the variable, do **'type(variableName)'**
-```Python
- intVariable = 5
- strVariable = 'this is a string'
- print(type(intVariable))  # PRINTS: '<class 'int'>'
- print(type(strVariable))  # PRINTS: '<class 'str'>'
-```
+> To get the type of the variable, do **'type(variableName)'**
+> ```Python
+> intVariable = 5
+> strVariable = 'this is a string'
+> print(type(intVariable))  # PRINTS: '<class 'int'>'
+> print(type(strVariable))  # PRINTS: '<class 'str'>'
+>```
 
 ### Multiple Variables and Values
-  > To assign multiple variables to multiple values
-```Python
-  variable1, variable2, variable3 = 1, 2, 3
-  '''
-  In the example above, each variable holds a different value
-  variable1 = 1
-  variable2 = 2
-  variable3 = 3
-  '''
-
-  variable1, variable2, variable3 = 10
-  '''
-  In this example, it assigns the value to all three variables
-  variable1 = 10
-  variable2 = 10
-  variable3 = 10
-  '''
-```
+> To assign multiple variables to multiple values
+> ```Python
+> variable1, variable2, variable3 = 1, 2, 3
+> '''
+> In the example above, each variable holds a different value
+> variable1 = 1
+> variable2 = 2
+> variable3 = 3
+> '''
+>
+> variable1, variable2, variable3 = 10
+> '''
+> In this example, it assigns the value to all three variables
+> variable1 = 10
+> variable2 = 10
+> variable3 = 10
+> '''
+> ```
 
 ### Output Variables
-  > To print the variables, do **'print(variableName')**
-  >> 🐍 Hint: To print concatenate different types of variables, you need to type cast them else it would give an **ERROR**
-```Python
-  strVariable = 'This is a string'
-  intVariable = 10
-  
-  print(strVariable)                      # PRINTS: This is a string
-  print(intVariable)                      # PRINTS: 10
-  print(strVariable + intVariable)        # this will print an error message
-  print(strVariable + str(intVariable))   # PRINTS: This is a string10
- ```
- > To use a global variable, you need to specify its a global variable with the keyword **'global'**
-```Python
-  globalVariable = 'global variable'
-  
-  def f1():
-      globalVariable = 'new text'                      # this line creates a LOCAL variable with the same name as the global globalVariable
-      return globalVariable                            # this only returns the local variable, not the global variable
+> To print the variables, do **'print(variableName')**
+>> 💡 Hint: To print concatenate different types of variables, you need to type cast them else it would give an **ERROR**
+> ```Python
+> strVariable = 'This is a string'
+> intVariable = 10
+>  
+> print(strVariable)                      # PRINTS: This is a string
+> print(intVariable)                      # PRINTS: 10
+> print(strVariable + intVariable)        # this will print an error message
+> print(strVariable + str(intVariable))   # PRINTS: This is a string10
+> ```
+> To use a global variable, you need to specify its a global variable with the keyword **'global'**
+> ```Python
+> globalVariable = 'global variable'
+> 
+> def f1():
+>     globalVariable = 'new text'                      # this line creates a LOCAL variable with the same name as the global globalVariable
+>     return globalVariable                            # this only returns the local variable, not the global variable
+>
+> def f2():
+>     global globalVariable                            # this line tells the function that the 'globalVariable' is referring to the global globalVariable
+>      
+>     globalVariable = 'edit global variable'          # this edits the global globalVariable, its NOT a local variable
+>     return globalVariable                            # this will return the global globaVvariable
+>
+> print(f1())                                          # PRINTS: new text
+> print(globalVariable)                                # PRINTS: global variable
+> print(f2())                                          # PRINTS: edit global variable
+> print(globalVariable)                                # PRINTS: edit global variable
+> ```
 
-  def f2():
-      global globalVariable                            # this line tells the function that the 'globalVariable' is referring to the global globalVariable
-       
-      globalVariable = 'edit global variable'          # this edits the global globalVariable, its NOT a local variable
-      return globalVariable                            # this will return the global globaVvariable
 
-  print(f1())                                          # PRINTS: new text
-  print(globalVariable)                                # PRINTS: global variable
-  print(f2())                                          # PRINTS: edit global variable
-  print(globalVariable)                                # PRINTS: edit global variable
-```
 [//]: # (SEPERATOR ---------------------------------------------------------------------------------------------------------------------)
 ## Conditional Statements
 ### Python If...Else statement
-  > Depending on the conditions given, it will make a decision
-  >> 🐍 Hint: if the condition statement does nothing, you can add the keyword **'pass'** to avoid getting an **ERROR**
-```Python
-  if 1 > 2:                   # if 1 is greater than 2, then it will print 'Yes', else it will print 'No'
-      print ('Yes')
-  else:
-      print('No')
-```
- > Multiple conditions (and | or | not)
-```Python
-  if 1 > 2 and 2 > 3:                     # if 1 is greater than 2 AND 2 is greater than 3, print 'Yes', else it will print 'No'
-      print('Yes')     
-  else:
-      print('No')  
-# ------------------------------------------------------------------------------------------------------------------------------------------
-  if 1 > 2 or 3 < 2:                      # if 1 is greater than 2 OR 3 is greater than 2, print 'Yes', else it will print 'No'
-      print('Yes')
-  else:
-      print('No')
-# ------------------------------------------------------------------------------------------------------------------------------------------
-  if not 1 > 2:                           # if 1 is NOT greater than 2, print 'No', else it will print 'Yes'            
-      print ('No')
-  else:
-      print('Yes')
-# ------------------------------------------------------------------------------------------------------------------------------------------
-  if 1 > 2:                               # if 1 is greater than 2, print 'No', else IF 2 greater than 1, print 'Yes', else print 'Not sure'
-     print ('No')
-  elif 2 > 1:
-     print ('Yes')
-  else:
-     print('Not sure')
-# ------------------------------------------------------------------------------------------------------------------------------------------
-  print('Yes') if 1 > 2 else print('No')  # a single line of if...else
-                                          # [to do if condition is true] if [condition to meet] else [to do if condition is false]
-# ------------------------------------------------------------------------------------------------------------------------------------------
-  if 1 > 2:                               # if condition is true, it does nothing, else print 'No'
-      pass
-  else:          
-      print('No')
-```
-  > Nested if...else statements
-```Python
-  if 1 > 2:                               # this is similar to AND 
-      if 2 > 3:
-          print('Yes')
-      else:
-          print('No (inside)')
-  else:
-      print('No (outside)')
-```
+> Depending on the conditions given, it will make a decision
+>> 💡 Hint: if the condition statement does nothing, you can add the keyword **'pass'** to avoid getting an **ERROR**
+> ```Python
+> if 1 > 2:                   # if 1 is greater than 2, then it will print 'Yes', else it will print 'No'
+>     print ('Yes')
+> else:
+>     print('No')
+> ```
+> Multiple conditions (and | or | not)
+> ```Python
+> if 1 > 2 and 2 > 3:                     # if 1 is greater than 2 AND 2 is greater than 3, print 'Yes', else it will print 'No'
+>     print('Yes')     
+> else:
+>     print('No')  
+> # ------------------------------------------------------------------------------------------------------------------------------------------
+> if 1 > 2 or 3 < 2:                      # if 1 is greater than 2 OR 3 is greater than 2, print 'Yes', else it will print 'No'
+>     print('Yes')
+> else:
+>     print('No')
+> # ------------------------------------------------------------------------------------------------------------------------------------------
+> if not 1 > 2:                           # if 1 is NOT greater than 2, print 'No', else it will print 'Yes'            
+>     print ('No')
+> else:
+>     print('Yes')
+> # ------------------------------------------------------------------------------------------------------------------------------------------
+> if 1 > 2:                               # if 1 is greater than 2, print 'No', else IF 2 greater than 1, print 'Yes', else print 'Not sure'
+>    print ('No')
+> elif 2 > 1:
+>    print ('Yes')
+> else:
+>    print('Not sure')
+> # ------------------------------------------------------------------------------------------------------------------------------------------
+> print('Yes') if 1 > 2 else print('No')  # a single line of if...else
+>                                         # [to do if condition is true] if [condition to meet] else [to do if condition is false]
+> # ------------------------------------------------------------------------------------------------------------------------------------------
+> if 1 > 2:                               # if condition is true, it does nothing, else print 'No'
+>     pass
+> else:          
+>     print('No')
+> ```
+> Nested if...else statements
+> ```Python
+> if 1 > 2:                               # this is similar to AND 
+>     if 2 > 3:
+>         print('Yes')
+>     else:
+>         print('No (inside)')
+> else:
+>     print('No (outside)')
+> ```
 
 [//]: # (SEPERATOR ---------------------------------------------------------------------------------------------------------------------)
 ## Loops
 ### While loop
-  > while condition is true, keep doing something
-```Python
-  while (True):                                     # keep looping until condition become false (which in this case it does not)
-    print('Keep looping')
-```
-  > single while loop with condition statement
-```Python
-  while(True): print('Keep looping')                # similar to the example above
-```
+> while condition is true, keep doing something
+> ```Python
+> while (True):                                     # keep looping until condition become false (which in this case it does not)
+>   print('Keep looping')
+> ```
+> single while loop with condition statement
+> ```Python
+> while(True): print('Keep looping')                # similar to the example above
+> ```
 
 ### For loop
-  > for condition is true, keep do something
-```Python
-  for i in range (10):                              # for i starting from 0 up to 9 || range (inclusive start, exclusive stop, optional stepSize)
-      print(i)                                      # this loop will print starting form 0 and stop at 9
-```
-  > single line for loops
-```Python
-  numberList = [1,2,3,4,5]                          # creates a list with values {1,2,3,4,5}
-  multipleOfTwo = [n * 2 for n in numberList]       # multiples each value in numberList by 2, and puts it into a new list [multipleOfTwo]
-```
-  > single line for loops with conditional statement
-```Python
-  numberList = [1,2,3,4,5]                          # creates a list with values {1,2,3,4,5}
-  greaterThan3 = [n for n in numberList if n > 2]   # adds any number in numberList that is greater than 2 into a new list [greaterThan3]
-```
+> for condition is true, keep do something
+> ```Python
+> for i in range (10):                              # for i starting from 0 up to 9 || range (inclusive start, exclusive stop, optional stepSize)
+>     print(i)                                      # this loop will print starting form 0 and stop at 9
+> ```
+> single line for loops
+> ```Python
+> numberList = [1,2,3,4,5]                          # creates a list with values {1,2,3,4,5}
+> multipleOfTwo = [n * 2 for n in numberList]       # multiples each value in numberList by 2, and puts it into a new list [multipleOfTwo]
+> ```
+> single line for loops with conditional statement
+> ```Python
+> numberList = [1,2,3,4,5]                          # creates a list with values {1,2,3,4,5}
+> greaterThan3 = [n for n in numberList if n > 2]   # adds any number in numberList that is greater than 2 into a new list [greaterThan3]
+> ```
 [//]: # (https://blog.teamtreehouse.com/python-single-line-loops <<< RESOURCE for single for loop)
 [//]: # (https://hackr.io/blog/python-while-loop <<< RESOURCE for single while loop)
 
 [//]: # (SEPERATOR ---------------------------------------------------------------------------------------------------------------------)
 ## Classes
 ### Creating a Class
-  > to create a class, use the **'class'** keyword.
-  > 
-  > Creating a class: 
-```Python
-  class Example:
-      localVariable = 'String'            # this creates a local variable called 'localVariable'
-
-      def __init__(self, text):           # This is the constructor of the class
-          self.text = text                # sets the local variable 'text' as whatever was input in 'text' parameter
-
-      def getText(self):                  # a function to print the 'text' entered when the object is created
-          return self.text          
-```
- > Using the class in the main function:
- >> 🐍 Hint: You can import a class by doing **'import [className] as [substitute_name_to_call_class]'**
- >> 
- >> 🐍 Hint: You can call class variables by doing **'className.variableName'** or **'objectName.variableName'** (similar to making reference to public variable)
-```Python
-  from Example import Example as E       
-  def main():
-  example = Example('Hello World')        # same function as the line below this, it will create a 'Example' object
-  example = E('Hello World!')
-
-  print(E.localVariable)                  # this will print 'String'
-  print(example.getText())                # this will print 'Hello World!' 
-
-  if __name__ == '__main__':              # to run the main function straight away
-      main()
-```
+> to create a class, use the **'class'** keyword.
+> 
+> Creating a class: 
+> ```Python
+> class Example:
+>     localVariable = 'String'            # this creates a local variable called 'localVariable'
+>
+>     def __init__(self, text):           # This is the constructor of the class
+>         self.text = text                # sets the local variable 'text' as whatever was input in 'text' parameter
+>
+>     def getText(self):                  # a function to print the 'text' entered when the object is created
+>         return self.text          
+> ```
+> Using the class in the main method:
+>> 💡 Hint: You can import a class by doing **'import [className] as [substitute_name_to_call_class]'**
+>> 
+>> 💡 Hint: You can call class variables by doing **'className.variableName'** or **'objectName.variableName'** (similar to making reference to public variable)
+> ```Python
+> from Example import Example as E       
+> def main():
+> example = Example('Hello World')        # same function as the line below this, it will create a 'Example' object
+> example = E('Hello World!')
+>
+> print(E.localVariable)                  # this will print 'String'
+> print(example.getText())                # this will print 'Hello World!' 
+>
+> if __name__ == '__main__':              # to run the main function straight away
+>     main()
+> ```
 [//]: # (https://realpython.com/python-main-function/ <<< RESOURCE for main function)
 
+### Inheritance
+> To inherit from a parent class, input the parent class name in the child class parenthesis
+>
+> Creating Parent Class:
+> ```Python
+> class Parent():
+>     def __init__(self, name):             # constructor for parent class
+>         self.name = name
+>    
+>     def getName(self):                    # a method for the parent class
+>         return self.name
+> ```
+> Creating Child Class: (inherits methods from Parent class)
+>> 💡 Hint: when calling methods from the class, if the class method does not have **'self'** in the parameter, it is a static method
+> ```Python
+> from Parent import Parent
+>
+> class Child(Parent):                        
+>     def __init__(self, name):             # a constructor for the child class
+>         super().__init__(name)            # using the 'super() keyword it passes the variables to the parent class
+>    
+>     def scream(self):                     # methods only seen by the Child class
+>         print('AHHHHH i am an annoying child :)')
+>
+>     def cry():                            # a static method only seen by the Child class
+>         print('My eyes are sweating')     
+> ```
+> Using the classes in the main method:
+> ```Python
+> from Child import Child as C
+>
+> def main(): 
+>     child = C('Annoying Child')          # create a child object
+>     
+>     print(child.getName())               # prints 'Annoying Child'
+>     print(child.scream())                # prints 'AHHHHH i am an annoying child :)'
+>
+>     print(C.cry())                       # prints 'My eyes are sweating'
+>
+> if __name__ == '__main__':
+>     main()
+> ```
 
