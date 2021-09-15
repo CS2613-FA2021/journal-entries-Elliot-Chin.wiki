@@ -44,14 +44,14 @@
 ## Variables
 ### Python Variables
   > Just type in **'variableName'** followed by the **value** to assign to it
-  >> 💡 Hint: String can be input with single quotes **('This is a string')** or double quotes **("This is also a string")**
+  >> 🐍 Hint: String can be input with single quotes **('This is a string')** or double quotes **("This is also a string")**
 ```Python
  variableName = 1          # the variableName is now type int (Integer)
  variableName = 'String'   # the variableName is now type str (String)
 ```
 ### Python Casting Types
   > to cast a type, just do the **'type'** with **'(valueToBeCasted)'**
-  >> 💡 Hint: variable names are case sensitive, **'A = 1'** does NOT equal **'a = 1'**, its 2 different variables
+  >> 🐍 Hint: variable names are case sensitive, **'A = 1'** does NOT equal **'a = 1'**, its 2 different variables
 ```Python
  variableName = str(1)     # variableName is now type string with the value '1'
  variableName = float(1)   # variableName is now type float with the value '1.0'
@@ -88,7 +88,7 @@
 
 ### Output Variables
   > To print the variables, do **'print(variableName')**
-  >> 💡 Hint: To print concatenate different types of variables, you need to type cast them else it would give an **ERROR**
+  >> 🐍 Hint: To print concatenate different types of variables, you need to type cast them else it would give an **ERROR**
 ```Python
   strVariable = 'This is a string'
   intVariable = 10
@@ -121,7 +121,7 @@
 ## Conditional Statements
 ### Python If...Else statement
   > Depending on the conditions given, it will make a decision
-  >> 💡 Hint: if the condition statement does nothing, you can add the keyword **'pass'** to avoid getting an **ERROR**
+  >> 🐍 Hint: if the condition statement does nothing, you can add the keyword **'pass'** to avoid getting an **ERROR**
 ```Python
   if 1 > 2:                   # if 1 is greater than 2, then it will print 'Yes', else it will print 'No'
       print ('Yes')
@@ -174,18 +174,67 @@
 [//]: # (SEPERATOR ---------------------------------------------------------------------------------------------------------------------)
 ## Loops
 ### While loop
-  > while [condition] keep doing something
+  > while condition is true, keep doing something
 ```Python
-  while (True):              # keep looping until condition become false (which in this case it does not)
+  while (True):                                     # keep looping until condition become false (which in this case it does not)
     print('Keep looping')
+```
+  > single while loop with condition statement
+```Python
+  while(True): print('Keep looping')                # similar to the example above
 ```
 
 ### For loop
-  > for [condition] do something
+  > for condition is true, keep do something
 ```Python
-  for i in range (10):      # for i starting from 0 up to 9 || range (inclusive start, exclusive stop, optional stepSize)
-      print(i)              # this loop will print starting form 0 and stop at 9
+  for i in range (10):                              # for i starting from 0 up to 9 || range (inclusive start, exclusive stop, optional stepSize)
+      print(i)                                      # this loop will print starting form 0 and stop at 9
 ```
- 
-  
+  > single line for loops
+```Python
+  numberList = [1,2,3,4,5]                          # creates a list with values {1,2,3,4,5}
+  multipleOfTwo = [n * 2 for n in numberList]       # multiples each value in numberList by 2, and puts it into a new list [multipleOfTwo]
+```
+  > single line for loops with conditional statement
+```Python
+  numberList = [1,2,3,4,5]                          # creates a list with values {1,2,3,4,5}
+  greaterThan3 = [n for n in numberList if n > 2]   # adds any number in numberList that is greater than 2 into a new list [greaterThan3]
+```
+[//]: # (https://blog.teamtreehouse.com/python-single-line-loops <<< RESOURCE for single for loop)
+[//]: # (https://hackr.io/blog/python-while-loop <<< RESOURCE for single while loop)
+
+[//]: # (SEPERATOR ---------------------------------------------------------------------------------------------------------------------)
+## Classes
+### Creating a Class
+  > to create a class, use the **'class'** keyword.
+  > 
+  > Creating a class: 
+```Python
+  class Example:
+      localVariable = 'String'            # this creates a local variable called 'localVariable'
+
+      def __init__(self, text):           # This is the constructor of the class
+          self.text = text                # sets the local variable 'text' as whatever was input in 'text' parameter
+
+      def getText(self):                  # a function to print the 'text' entered when the object is created
+          return self.text          
+```
+ > Using the class in the main function:
+ >> 🐍 Hint: You can import a class by doing **'import [className] as [substitute_name_to_call_class]'**
+ >> 
+ >> 🐍 Hint: You can call class variables by doing **'className.variableName'** or **'objectName.variableName'** (similar to making reference to public variable)
+```Python
+  from Example import Example as E       
+  def main():
+  example = Example('Hello World')        # same function as the line below this, it will create a 'Example' object
+  example = E('Hello World!')
+
+  print(E.localVariable)                  # this will print 'String'
+  print(example.getText())                # this will print 'Hello World!' 
+
+  if __name__ == '__main__':              # to run the main function straight away
+      main()
+```
+[//]: # (https://realpython.com/python-main-function/ <<< RESOURCE for main function)
+
 
