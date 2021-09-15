@@ -176,15 +176,15 @@
 ### While loop
   > while [condition] keep doing something
 ```Python
-  while (True):                         # keep looping until condition become false (which in this case it does not)
+  while (True):                   # keep looping until condition become false (which in this case it does not)
     print('Keep looping')
 ```
 
 ### For loop
   > for [condition] do something
 ```Python
-  for i in range (10):                 # for i starting from 0 up to 9 || range (inclusive start, exclusive stop, optional stepSize)
-      print(i)                         # this loop will print starting form 0 and stop at 9
+  for i in range (10):           # for i starting from 0 up to 9 || range (inclusive start, exclusive stop, optional stepSize)
+      print(i)                   # this loop will print starting form 0 and stop at 9
 ```
  
   
