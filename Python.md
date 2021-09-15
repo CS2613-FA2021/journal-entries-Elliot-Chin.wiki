@@ -179,8 +179,9 @@
 > ```Python
 > while (True):                                     # keep looping until condition become false (which in this case it does not)
 >   print('Keep looping')
+>   print('I din't say stop')
 > ```
-> single while loop with condition statement
+> single line while loop
 > ```Python
 > while(True): print('Keep looping')                # similar to the example above
 > ```
