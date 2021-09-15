@@ -160,5 +160,29 @@
   else:          
       print('No')
 ```
+  > Nested if...else statements
+```Python
+  if 1 > 2:                                  # this is similar to AND 
+      if 2 > 3:
+          print('Yes')
+```
+
+[//]: # (SEPERATOR ---------------------------------------------------------------------------------------------------------------------)
+## Loops
+### While loop
+  > while [condition] keep doing something
+```Python
+  while (True):                                    # keep looping until condition become false (which in this case it does not)
+    print('Keep looping')
+```
+
+### For loop
+  > for [condition] do something
+```Python
+  for i in range (10):                             # for i starting from 0 up to 9 || range (inclusive start, exclusive stop, optional stepSize)
+      print(i)                                     # this loop will print starting form 0 and stop at 9
+
+```
+ 
   
 
