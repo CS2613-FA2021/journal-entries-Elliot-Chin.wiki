@@ -123,48 +123,52 @@
   > Depending on the conditions given, it will make a decision
   >> 💡 Hint: if the condition statement does nothing, you can add the keyword **'pass'** to avoid getting an ERROR
 ```Python
-  if 1 > 2:                                  # if 1 is greater than 2, then it will print 'Yes', else it will print 'No'
+  if 1 > 2:                               # if 1 is greater than 2, then it will print 'Yes', else it will print 'No'
       print ('Yes')
   else:
       print('No')
 ```
  > Multiple conditions (and | or | not)
 ```Python
-  if 1 > 2 and 2 > 3:                        # if 1 is greater than 2 AND 2 is greater than 3, print 'Yes', else it will print 'No'
+  if 1 > 2 and 2 > 3:                     # if 1 is greater than 2 AND 2 is greater than 3, print 'Yes', else it will print 'No'
       print('Yes')     
   else:
       print('No')  
-# ----------------------------------------------------------------------------------------------------------------------------------------------------
-  if 1 > 2 or 3 < 2:                         # if 1 is greater than 2 OR 3 is greater than 2, print 'Yes', else it will print 'No'
+# ------------------------------------------------------------------------------------------------------------------------------------------
+  if 1 > 2 or 3 < 2:                      # if 1 is greater than 2 OR 3 is greater than 2, print 'Yes', else it will print 'No'
       print('Yes')
   else:
       print('No')
-# ----------------------------------------------------------------------------------------------------------------------------------------------------
-  if not 1 > 2:                              # if 1 is NOT greater than 2, print 'No', else it will print 'Yes'            
+# ------------------------------------------------------------------------------------------------------------------------------------------
+  if not 1 > 2:                           # if 1 is NOT greater than 2, print 'No', else it will print 'Yes'            
       print ('No')
   else:
       print('Yes')
-# ----------------------------------------------------------------------------------------------------------------------------------------------------
-  if 1 > 2:                                  # if 1 is greater than 2, print 'No', else IF 2 greater than 1, print 'Yes', else print 'Not sure'
+# ------------------------------------------------------------------------------------------------------------------------------------------
+  if 1 > 2:                               # if 1 is greater than 2, print 'No', else IF 2 greater than 1, print 'Yes', else print 'Not sure'
      print ('No')
   elif 2 > 1:
      print ('Yes')
   else:
      print('Not sure')
-# ----------------------------------------------------------------------------------------------------------------------------------------------------
-  print('Yes') if 1 > 2 else print('No')    # a single line of if...else
-                                            # [to do if condition is true] if [condition to meet] else [to do if condition is false]
-# ----------------------------------------------------------------------------------------------------------------------------------------------------
-  if 1 > 2:                                 # if condition is true, it does nothing, else print 'No'
+# ------------------------------------------------------------------------------------------------------------------------------------------
+  print('Yes') if 1 > 2 else print('No')  # a single line of if...else
+                                          # [to do if condition is true] if [condition to meet] else [to do if condition is false]
+# ------------------------------------------------------------------------------------------------------------------------------------------
+  if 1 > 2:                               # if condition is true, it does nothing, else print 'No'
       pass
   else:          
       print('No')
 ```
   > Nested if...else statements
 ```Python
-  if 1 > 2:                                  # this is similar to AND 
+  if 1 > 2:                               # this is similar to AND 
       if 2 > 3:
           print('Yes')
+      else:
+          print('No (inside)')
+  else:
+      print('No (outside)')
 ```
 
 [//]: # (SEPERATOR ---------------------------------------------------------------------------------------------------------------------)
@@ -172,16 +176,15 @@
 ### While loop
   > while [condition] keep doing something
 ```Python
-  while (True):                                    # keep looping until condition become false (which in this case it does not)
+  while (True):                         # keep looping until condition become false (which in this case it does not)
     print('Keep looping')
 ```
 
 ### For loop
   > for [condition] do something
 ```Python
-  for i in range (10):                             # for i starting from 0 up to 9 || range (inclusive start, exclusive stop, optional stepSize)
-      print(i)                                     # this loop will print starting form 0 and stop at 9
-
+  for i in range (10):                 # for i starting from 0 up to 9 || range (inclusive start, exclusive stop, optional stepSize)
+      print(i)                         # this loop will print starting form 0 and stop at 9
 ```
  
   
