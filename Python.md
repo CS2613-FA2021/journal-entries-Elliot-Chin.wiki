@@ -179,7 +179,7 @@
 > ```Python
 > while (True):                                     # keep looping until condition become false (which in this case it does not)
 >   print('Keep looping')
->   print('I din't say stop')
+>   print('I din\'t say stop')
 > ```
 > single line while loop
 > ```Python
