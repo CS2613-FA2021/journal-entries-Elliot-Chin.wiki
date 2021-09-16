@@ -134,16 +134,16 @@
 >     print('Hello World!')
 > # ------------------------------------------------------------------------------------------------------------------------------------------
 > def function(parameter):   # this function takes in a parameter and returns it
-      return parameter
+>     return parameter
 > ```
 > To create a lambda function, use the keyword **'lambda'** followed by the arguments, then the expressions
 >> 🐍 FORMAT: functionName = lambda arguments : expressions
 > ```Python
 > function = lambda x : x    # this will return whatever value is in x
 > 
-> (lambda x : x ) (2)        # adding a bracket after the lambda function basically adds the bracket after the function as the parameters
+> (lambda x : x) (2)        # adding a bracket after the lambda function basically adds the bracket after the function as the parameters
 > 
-> lambda x,y : x + y (2,3)   # this will return 5, since the expression is 2 (x) + 3 (y)
+> (lambda x,y : x + y) (2,3)   # this will return 5, since the expression is 2 (x) + 3 (y)
 
 [//]: # (SEPERATOR ---------------------------------------------------------------------------------------------------------------------)
 ## Conditional Statements
