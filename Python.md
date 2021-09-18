@@ -45,7 +45,7 @@ same as the example above
 ## Variables
 ### Variables
 To create a variable, do `'variableName'` followed by `=` and the `value` to assign to it
-> 💡 Hint: String can be created with single quotes `'This is a string'` or double quotes `"This is also a string"`
+> 💡 String can be created with single quotes `'This is a string'` or double quotes `"This is also a string"`
 
  FORMAT: `variableName = value_to_assign`
 ```Python
@@ -56,7 +56,7 @@ To create a variable, do `'variableName'` followed by `=` and the `value` to ass
 
 ### Casting Types
 To cast a type, just do the `'type'` with `'(valueToBeCasted)'`
-> 💡 Hint: variable names are case sensitive, `'A = 1'` does **NOT** equal `'a = 1'`, its 2 different variables 
+> 💡 variable names are case sensitive, `'A = 1'` does **NOT** equal `'a = 1'`, its 2 different variables 
 
 FORMAT: `typeToCast(valueToBeCasted)`
 ```Python
@@ -102,7 +102,7 @@ variable3 = 10
 ```
 ### Output 
  To output variables, do `print(variableName)`
- >💡 Hint: To concatenate different types of variables, you need to type cast them else it would give an **ERROR**
+ >💡 To concatenate different types of variables, you need to type cast them else it would give an **ERROR**
 
  FORMAT: `print(stuff_to_show)`
 ```Python
@@ -164,7 +164,7 @@ function = lambda x : x    # this will return whatever value is in x
 ## Conditional Statements
 ### If...Else statement
 Depending on the conditions given, it will make a decision on which body of code to perform
-> 💡 Hint: if the condition statement is supposed to do nothing, you can add the keyword `pass` to avoid getting an **ERROR**
+> 💡 if the condition statement is supposed to do nothing, you can add the keyword `pass` to avoid getting an **ERROR**
 
 FORMAT: `if [condition = True] do_something else do_something_else`
 
@@ -299,9 +299,9 @@ class Example:
         return self.text          
  ```
 Using the class in the main method:
-> 💡 Hint: You can import a class by doing `import [className] as [substitute_name_to_call_class]`
+> 💡 You can import a class by doing `import [className] as [substitute_name_to_call_class]`
 >
-> 💡 Hint: You can call class variables by doing `className.variableName` or `objectName.variableName` (similar to making reference to public variable)
+> 💡 You can call class variables by doing `className.variableName` or `objectName.variableName` (similar to making reference to public variable)
 
 ```Python
 from Example import Example as E       
@@ -332,7 +332,7 @@ class Parent():
         return self.name
 ```
 Creating `Child Class`: (inherits methods from `Parent Class`)
-> 💡 Hint: when using functions from a class, if the class function does not have `self` in the parameter, it is a static function
+> 💡 when using functions from a class, if the class function does not have `self` in the parameter, it is a static function
 ```Python
 from Parent import Parent
 
@@ -376,7 +376,7 @@ This is a subtype of imperative programming, which executes structured statement
 An object is considered to be an instance which contains both data and methods to modify the data.  Python enables the user to create classes, with a constructor and methods within the class to modify and instantiate the object. 
 
 ### Passed By Value || Passed By Reference [...See More](https://www.educative.io/edpresso/pass-by-value-vs-pass-by-reference "More on Passed By Value VS Passed By Reference")
-> 💡 When a function is called, all the arguments within a function are either passed by value or passed by reference. 
+> :bulb: When a function is called, all the arguments within a function are either passed by value or passed by reference. 
 
 **Terminology**
 * `Callee` : Function called by another function (caller)
@@ -392,4 +392,23 @@ An object is considered to be an instance which contains both data and methods t
 
 Python is a `Pass by Value` language, but not for object as object are a `Pass by Reference`. If a class is created then it passes by reference (referencing the same address in memory) but with primitive values it passes a copy of the values instead.
 
+---
+# Under The Hood
+## Variables [...See More](https://www.geeksforgeeks.org/variables-under-the-hood-in-python/)
+### Assigning single variable
+In python, each variable is dynamic. The data type of a variable is known at the run-time and it may be assigned a value of a type and can be re-assigned a different type later. This is allowed because all data in a Python program is an object of a certain type or class. When an object is assigned to a variable, it makes a reference to the object by using its name, and the data is stored within the object itself. 
 
+###  Assigning multiple variables
+If a new variable is assigned another variable that was previously created, the new variable will have a reference to the object that the previous variable holds. It does not create another object. However, if the value for the new variable is changed, Python will then create a new object with the new value in the object and a new reference made from the variable to the object holding the new value. 
+
+## Memory Management [...See More](https://towardsdatascience.com/memory-management-in-python-6bea0c8aecc9 "More about Memory Management In Python")
+ Most of Python's memory management is done by the Python Memory Manager, which deals with different types of dynamic storage management aspects, such as sharing, segmentation, pre-allocation or caching. 
+ 
+ ### Garbage Collection [...See More](https://www.geeksforgeeks.org/garbage-collection-python/ "More about Garbage Collection in Python")
+ As previously mentioned, each variable is tied to an object. Assume we have a variable `variable1` that holds the value `5`. if we were to assign a new value to `variable1 = 10`, the reference to the object holding the value `5` will be lost. If the count of references to an object reaches 0, Python automatically reclaims the allocated memory used and uses it for something else. 
+
+### Static Memory Allocation
+When memory is allocated at the time of compilation. A `stack` is used for implementing static allocations, and memory cannot be reused in this case. 
+
+### Dynamic Memory Allocation
+When memory is allocated during runtime. A `heap` is used for implementing dynamic allocations, whereby memory can be freed and reused. Since everything inside Python is an object, memory is allocated dynamically. When an object is not referenced anymore, the Python Memory Manager will automatically reclaim the allocated space. 
