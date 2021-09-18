@@ -70,7 +70,7 @@
 ### Multiple Variables and Values
 > To assign multiple values to multiple variables
 >> FORMAT: `variable_name_1, variable_name_2 = variable_name_1_value, variable_name_2_value`<br/>
-
+>
 > To assign a single value to multiple variables<br/>
 >> FORMAT: `variable_name_1, variable_name_2 = value_for_all_variables`
 > ```Python
