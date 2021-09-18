@@ -164,8 +164,9 @@ function = lambda x : x    # this will return whatever value is in x
 Depending on the conditions given, it will make a decision on which body of code to perform
 > 💡 Hint: if the condition statement is supposed to do nothing, you can add the keyword `pass` to avoid getting an **ERROR**
 
- FORMAT: `if [condition = True] do_something else do_something_else`
- FORMAT: `do_something if [condition = True] else do_something_else`
+FORMAT: `if [condition = True] do_something else do_something_else`
+
+FORMAT: `do_something if [condition = True] else do_something_else`
 ```Python
 if 1 > 2:                   # if 1 is greater than 2, then it will print 'Yes', else it will print 'No'
     print ('Yes')
