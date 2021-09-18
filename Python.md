@@ -1,327 +1,391 @@
+
 # Syntax and Semantics
-### Comments
-> Use `"#"` for a single line comment<br/>
-> Use `'''` or `"""` to start a multiline comment and end it with the same syntax
->
-> ```Python
-> # This is a single line comment
->
-> '''
->  This is a block of comments with multiple lines
->  you can write as much down here
->  as long as you remember to close it with the same syntax
-> '''
->
-> """
-> Another type of multiple line comment
->  same as the example above
-> """
-> ```
+## Comments
+Use `"#"` for a single line comment<br/>
+Use `'''` or `"""` to start a multiline comment and end it with the same syntax
+```Python
+# This is a single line comment
+'''
+This is a block of comments with multiple lines
+you can write as much down here
+as long as you remember to close it with the same syntax
+'''
+"""
+Another type of multiple line comment
+same as the example above
+"""
+```
 
-## Data Types
-> * str   (String)
-> * int   (Integer)
-> * chr   (character)
-> * float (decimal number)
-> * list  (list)
-> * dict  (dictionary)
+## Data Types (For full list of data types) [...See More](https://docs.python.org/3/library/datatypes.html)
+* str   (String)
+* int   (Integer)
+* chr   (character)
+* float (decimal number)
+* list  (list)
+* dict  (dictionary)
 
-## Operators
-### Arithmetic Operators <br/>
-> `+` : to add <br/>
-> `-` : to minus <br/>
-> `*` : to multiply<br/>
-> `/` : to divide<br/>
+## Operators (For more types of operators) [...See More](https://www.w3schools.com/python/python_operators.asp)
+### Arithmetic Operators 
+* `+` : to add <br/>
+* `-` : to minus <br/>
+* `*` : to multiply<br/>
+* `/` : to divide<br/>
 
-### Logical Operators <br/>
-> `and` : returns true if both statements are true <br/>
-> `or ` : returns true if at least one of the statements is true <br/>
-> `not` : returns true if the statement is false and vice versa <br/>
+### Logical Operators 
+* `and` : returns true if both statements are true <br/>
+* `or ` : returns true if at least one of the statements is true <br/>
+* `not` : returns true if the statement is false and vice versa <br/>
 
 ### Membership Operators <br/>
-> `in    ` : returns true if a specified value is present in a sequence<br/> 
-> `not in` : returns true if a specified value is **not** present in a sequence 
+* `in` : returns true if a specified value is present in a sequence<br/> 
+* `not in` : returns true if a specified value is **not** present in a sequence 
 
-[//]: # (SEPERATOR ---------------------------------------------------------------------------------------------------------------------)
 ## Variables
-### Python Variables
-> Just type in `'variableName'` followed by the `value` to assign to it
->> 💡 Hint: String can be input with single quotes `'This is a string'` or double quotes `"This is also a string"`
->>
->> FORMAT: `variableName = value_to_assign`
-> ```Python
-> variableName = 1          # the variableName is now type int (Integer)
-> variableName = 'String'   # the variableName is now type str (String)
-> ```
-### Python Casting Types
-> to cast a type, just do the `'type'` with `'(valueToBeCasted)'`
->> 💡 Hint: variable names are case sensitive, `'A = 1'` does **NOT** equal `'a = 1'`, its 2 different variables 
->>
->> FORMAT: `typeToCast(valueToBeCasted)`
-> ```Python
-> variableName = str(1)     # variableName is now type string with the value '1'
-> variableName = float(1)   # variableName is now type float with the value '1.0'
-> ```
+### Variables
+To create a variable, do `'variableName'` followed by `=` and the `value` to assign to it
+> 💡 Hint: String can be created with single quotes `'This is a string'` or double quotes `"This is also a string"`
+
+ FORMAT: `variableName = value_to_assign`
+```Python
+ variableName = 1          # the variableName is now type int (Integer)
+ variableName = 'String'   # the variableName is now type str (String)
+ variableName = "String"   # the variableName is now type str (String)
+```
+
+### Casting Types
+To cast a type, just do the `'type'` with `'(valueToBeCasted)'`
+> 💡 Hint: variable names are case sensitive, `'A = 1'` does **NOT** equal `'a = 1'`, its 2 different variables 
+
+FORMAT: `typeToCast(valueToBeCasted)`
+```Python
+ variableName = str(1)     # variableName is now type string with the value '1'
+ variableName = float(1)   # variableName is now type float with the value '1.0'
+```
 
 ### Printing Type of Variable
-> To get the type of the variable, do `type(variableName)`
->> FORMAT: `print(type(variableToCheck))`
-> ```Python
-> intVariable = 5
-> strVariable = 'this is a string'
-> print(type(intVariable))  # PRINTS: '<class 'int'>'
-> print(type(strVariable))  # PRINTS: '<class 'str'>'
->```
+To get the type of the variable, use the keyword `type`
 
-### Multiple Variables and Values
-> To assign multiple values to multiple variables
->> FORMAT: `variable_name_1, variable_name_2 = variable_name_1_value, variable_name_2_value`<br/>
->
-> To assign a single value to multiple variables<br/>
->> FORMAT: `variable_name_1, variable_name_2 = value_for_all_variables`
-> ```Python
-> variable1, variable2, variable3 = 1, 2, 3
-> '''
-> In the example above, each variable holds a different value
-> variable1 = 1
-> variable2 = 2
-> variable3 = 3
-> '''
->
-> variable1, variable2, variable3 = 10
-> '''
-> In this example, it assigns the value to all three variables
-> variable1 = 10
-> variable2 = 10
-> variable3 = 10
-> '''
-> ```
+FORMAT: `type(variableTocheck)`
+```Python
+ intVariable = 5
+ strVariable = 'this is a string'
+ print(type(intVariable))  # PRINTS: '<class 'int'>'
+ print(type(strVariable))  # PRINTS: '<class 'str'>'
+```
 
-### Output Variables
-> To print the variables, do `print(variableName')`
->> 💡 Hint: To concatenate different types of variables, you need to type cast them else it would give an **ERROR**
->>
->> FORMAT: `print(stuff_to_show)`
-> ```Python
-> strVariable = 'This is a string'
-> intVariable = 10
->  
-> print(strVariable)                      # PRINTS: This is a string
-> print(intVariable)                      # PRINTS: 10
-> print(strVariable + intVariable)        # this will print an error message
-> print(strVariable + str(intVariable))   # PRINTS: This is a string10
-> ```
-> To use a global variable, you need to specify its a global variable with the keyword `global`
-> ```Python
-> globalVariable = 'global variable'
-> 
-> def f1():
->     globalVariable = 'new text'                      # this line creates a LOCAL variable with the same name as the global globalVariable
->     return globalVariable                            # this only returns the local variable, not the global variable
->
-> def f2():
->     global globalVariable                            # this line tells the function that the 'globalVariable' is referring to the global globalVariable
->      
->     globalVariable = 'edit global variable'          # this edits the global globalVariable, its NOT a local variable
->     return globalVariable                            # this will return the global globaVvariable
->
-> print(f1())                                          # PRINTS: new text
-> print(globalVariable)                                # PRINTS: global variable
-> print(f2())                                          # PRINTS: edit global variable
-> print(globalVariable)                                # PRINTS: edit global variable
-> ```
+### Assigning Multiple Variables and Values
+To assign multiple values to multiple variables
 
-[//]: # (SEPERATOR ---------------------------------------------------------------------------------------------------------------------)
-## Functions / Methods
+FORMAT: `variable_name_1, variable_name_2 = variable_name_1_value, variable_name_2_value`
+
+To assign a single value to multiple variables
+
+FORMAT: `variable_name_1, variable_name_2 = value_for_all_variables`
+```Python
+ variable1, variable2, variable3 = 1, 2, 3
+'''
+In the example above, each variable holds a different value
+variable1 = 1
+variable2 = 2
+variable3 = 3
+'''
+
+ variable1, variable2, variable3 = 10
+'''
+In this example, it assigns the value to all three variables
+variable1 = 10
+variable2 = 10
+variable3 = 10
+'''
+```
+### Output 
+ To output variables, do `print(variableName)`
+ >💡 Hint: To concatenate different types of variables, you need to type cast them else it would give an **ERROR**
+
+ FORMAT: `print(stuff_to_show)`
+```Python
+ strVariable = 'This is a string'
+ intVariable = 10
+ 
+ print(strVariable)                      # PRINTS: This is a string
+ print(intVariable)                      # PRINTS: 10
+ print(strVariable + intVariable)        # this will print an error message
+ print(strVariable + str(intVariable))   # PRINTS: This is a string10
+```
+
+ To use a global variable, you need to specify its a global variable with the keyword `global`
+ ```Python
+ globalVariable = 'global variable'
+ 
+ def f1():
+     globalVariable = 'new text'                      # this line creates a LOCAL variable with the same name as the global globalVariable
+     return globalVariable                            # this only returns the local variable, not the global variable
+
+ def f2():
+     global globalVariable                            # this line tells the function that the 'globalVariable' is referring to the global globalVariable
+       
+     globalVariable = 'edit global variable'          # this edits the global globalVariable, its NOT a local variable
+     return globalVariable                            # this will return the global globaVvariable
+
+ print(f1())                                          # PRINTS: new text
+ print(globalVariable)                                # PRINTS: global variable
+ print(f2())                                          # PRINTS: edit global variable
+ print(globalVariable)                                # PRINTS: edit global variable
+ ```
+
+
+## Functions
 ### Defining a function
-> To create a method, use the keyword `def` followed by the function name with parenthesis for parameters
->> FORMAT: `def [functionName] (parameters)`
-> ```Python
-> def function():            # this creates a function called function that takes no arguments 
->     print('Hello World!')
-> # ------------------------------------------------------------------------------------------------------------------------------------------
-> def function(parameter):   # this function takes in a parameter and returns it
->     return parameter
-> ```
-### Lambda functions
-> To create a lambda function, use the keyword `lambda` followed by the arguments, then the expressions
->> FORMAT: `functionName = lambda arguments : expressions`
-> ```Python
-> function = lambda x : x    # this will return whatever value is in x
-> 
-> (lambda x : x) (2)        # adding a bracket after the lambda function basically adds the bracket after the function as the parameters
-> 
-> (lambda x,y : x + y) (2,3)   # this will return 5, since the expression is 2 (x) + 3 (y)
+ To create a function, use the keyword `def` followed by the function name with parenthesis for parameters
+ 
+ FORMAT: `def [functionName] (parameters)`
+ ```Python
+ def function():            # this creates a function called function that takes no arguments 
+     print('Hello World!')
+ # -------------------------------------------------------------------------------------------
+ def function(parameter):   # this function takes in a parameter and returns it
+     return parameter
+```
+### Lambda functions (For more explanations)  [...See More](https://www.w3schools.com/python/python_lambda.asp)
+An anonymous function that can take in multiple arguements but can only have a single expression
+To create a lambda function, use the keyword `lambda` followed by the arguments, then the expression
 
-[//]: # (SEPERATOR ---------------------------------------------------------------------------------------------------------------------)
+FORMAT: `functionName = lambda arguments : expression`
+```Python
+function = lambda x : x    # this will return whatever value is in x
+ 
+(lambda x : x) (2)        # adding a bracket after the lambda function basically adds the bracket after the function as the parameters
+
+(lambda x,y : x + y) (2,3)   # this will return 5, since the expression is 2 (x) + 3 (y)
+```
+
 ## Conditional Statements
 ### If...Else statement
-> Depending on the conditions given, it will make a decision
->> 💡 Hint: if the condition statement does nothing, you can add the keyword `pass` to avoid getting an **ERROR**
->>
->> FORMAT: `if [condition = True] do_something else do_something_else`<br/>
->> FORMAT: `do_something if [condition = True] else do_something_else`
-> ```Python
-> if 1 > 2:                   # if 1 is greater than 2, then it will print 'Yes', else it will print 'No'
->     print ('Yes')
-> else:
->     print('No')
-> ```
-> Multiple conditions (and | or | not)
->> FORMAT: `if [condition1 = True] and [condition2 = True] do_something else do_something_else`
-> ```Python
-> if 1 > 2 and 2 > 3:                     # if 1 is greater than 2 AND 2 is greater than 3, print 'Yes', else it will print 'No'
->     print('Yes')     
-> else:
->     print('No')  
-> # ------------------------------------------------------------------------------------------------------------------------------------------
-> if 1 > 2 or 3 < 2:                      # if 1 is greater than 2 OR 3 is greater than 2, print 'Yes', else it will print 'No'
->     print('Yes')
-> else:
->     print('No')
-> # ------------------------------------------------------------------------------------------------------------------------------------------
-> if not 1 > 2:                           # if 1 is NOT greater than 2, print 'No', else it will print 'Yes'            
->     print ('No')
-> else:
->     print('Yes')
-> # ------------------------------------------------------------------------------------------------------------------------------------------
-> if 1 > 2:                               # if 1 is greater than 2, print 'No', else IF 2 greater than 1, print 'Yes', else print 'Not sure'
->    print ('No')
-> elif 2 > 1:
->    print ('Yes')
-> else:
->    print('Not sure')
-> # ------------------------------------------------------------------------------------------------------------------------------------------
-> print('Yes') if 1 > 2 else print('No')  # a single line of if...else
->                                         # [to do if condition is true] if [condition to meet] else [to do if condition is false]
-> # ------------------------------------------------------------------------------------------------------------------------------------------
-> if 1 > 2:                               # if condition is true, it does nothing, else print 'No'
->     pass
-> else:          
->     print('No')
-> ```
-> Nested if...else statements
-> ```Python
-> if 1 > 2:                               # this is similar to AND 
->     if 2 > 3:
->         print('Yes')
->     else:
->         print('No (inside)')
-> else:
->     print('No (outside)')
-> ```
+Depending on the conditions given, it will make a decision on which body of code to perform
+> 💡 Hint: if the condition statement is supposed to do nothing, you can add the keyword `pass` to avoid getting an **ERROR**
+
+ FORMAT: `if [condition = True] do_something else do_something_else`
+ FORMAT: `do_something if [condition = True] else do_something_else`
+```Python
+if 1 > 2:                   # if 1 is greater than 2, then it will print 'Yes', else it will print 'No'
+    print ('Yes')
+else:
+    print('No')
+```
+ Multiple conditions [`and` or `or` or `not`]
+
+ FORMAT: `if [condition1 = True] and [condition2 = True] do_something else do_something_else`
+```Python
+if 1 > 2 and 2 > 3:                     # if 1 is greater than 2 AND 2 is greater than 3, print 'Yes', else it will print 'No'
+    print('Yes')     
+else:
+    print('No')  
+# ------------------------------------------------------------------------------------------
+if 1 > 2 or 3 < 2:                      # if 1 is greater than 2 OR 3 is greater than 2, print 'Yes', else it will print 'No'
+    print('Yes')
+else:
+    print('No')
+# ------------------------------------------------------------------------------------------
+if not 1 > 2:                           # if 1 is NOT greater than 2, print 'No', else it will print 'Yes'            
+    print ('No')
+else:
+    print('Yes')
+# --------------------------------------------------------------------------------------------
+if 1 > 2:                               # if 1 is greater than 2, print 'No', else IF 2 greater than 1, print 'Yes', else print 'Not sure'
+    print ('No')
+elif 2 > 1:
+    print ('Yes')
+else:
+    print('Not sure')
+# --------------------------------------------------------------------------------------------
+print('Yes') if 1 > 2 else print('No')  # a single line of if...else
+                                        # [to do if condition is true] if [condition to meet] else [to do if condition is false]
+# ------------------------------------------------------------------------------------------
+if 1 > 2:                               # if condition is true, it does nothing, else print 'No'
+    pass
+else:          
+    print('No')
+```
+ Nested `if...else` statements
+```Python
+if 1 > 2:                               # this is similar to AND 
+    if 2 > 3:
+        print('Yes')
+    else:
+        print('No (inside)')
+else:
+    print('No (outside)')
+```
 
 [//]: # (SEPERATOR ---------------------------------------------------------------------------------------------------------------------)
 ## Loops
 ### While loop
-> while condition is true, keep looping
->> FORMAT: `while (condition = True): do_something`
-> ```Python
-> while (True):                                     # keep looping until condition become false (which in this case it does not)
->   print('Keep looping')
->   print("I din't say stop")
-> ```
-> single line while loop
-> ```Python
-> while(True): print('Keep looping')                # similar to the example above
-> ```
+`while` condition is true, keep looping
+
+FORMAT: `while (condition = True): do_something`
+```Python
+while (True):                                     # keep looping until condition become false, which in this case it does not)
+    print('Keep looping')
+    print("I din't say stop")
+```
+Single line `while` loop
+```Python
+while(True): print('Keep looping')                # similar to the example above
+```
 
 ### For loop
-> for as long as the condition is true, keep looping
->> FORMAT: `for variable in range (inclusive_start, exclusive_stop, optional_step_size): do something`
-> ```Python
-> for i in range (10):                              # for i starting from 0 up to 9 || range (inclusive start, exclusive stop, optional stepSize)
->     print(i)                                      # this loop will print starting form 0 and stop at 9
-> ```
-> single line for loops
-> ```Python
-> numberList = [1,2,3,4,5]                          # creates a list with values {1,2,3,4,5}
-> multipleOfTwo = [n * 2 for n in numberList]       # multiples each value in numberList by 2, and puts it into a new list [multipleOfTwo]
-> ```
-> single line for loops with conditional statement
->> FORMAT: `variableName = [variable for variable in list if [condition = True]]`
-> ```Python
-> numberList = [1,2,3,4,5]                          # creates a list with values {1,2,3,4,5}
-> greaterThan3 = [n for n in numberList if n > 2]   # adds any number in numberList that is greater than 2 into a new list [greaterThan3]
-> ```
+`for` as long as the condition is `true`, keep looping
+
+FORMAT: `for variable in range (inclusive_start, exclusive_stop, optional_step_size): do something`
+```Python
+for i in range (10):                              # for i starting from 0 up to 9 || range (inclusive start, exclusive stop, optional stepSize)
+    print(i)                                      # this loop will print starting form 0 and stop at 9
+ ```
+Single line `for` loops
+```Python
+numberList = [1,2,3,4,5]                          # creates a list with values {1,2,3,4,5}
+multipleOfTwo = [n * 2 for n in numberList]       # multiples each value in numberList by 2, and puts it into a new list [multipleOfTwo]
+```
+Single line `for` loops with conditional statement 
+
+FORMAT: `variableName = [variable for variable in list if [condition = True]]`
+```Python
+numberList = [1,2,3,4,5]                          # creates a list with values {1,2,3,4,5}
+greaterThan3 = [n for n in numberList if n > 2]   # adds any number in numberList that is greater than 2 into a new list [greaterThan3]
+```
 [//]: # (https://blog.teamtreehouse.com/python-single-line-loops <<< RESOURCE for single for loop)
 [//]: # (https://hackr.io/blog/python-while-loop <<< RESOURCE for single while loop)
 
+---
+
 [//]: # (SEPERATOR ---------------------------------------------------------------------------------------------------------------------)
+# Data Structure & Libraries
 ## Objects
-### Creating a Class
-> to create a class, use the **'class'** keyword.
-> 
-> Creating a class: 
-> ```Python
-> class Example:
->     localVariable = 'String'            # this creates a local variable called 'localVariable'
->
->     def __init__(self, text):           # This is the constructor of the class
->         self.text = text                # sets the local variable 'text' as whatever was input in 'text' parameter
->
->     def getText(self):                  # a function to print the 'text' entered when the object is created
->         return self.text          
-> ```
-> Using the class in the main method:
->> 💡 Hint: You can import a class by doing `import [className] as [substitute_name_to_call_class]`<br/> 
->> 💡 Hint: You can call class variables by doing `className.variableName` or `objectName.variableName` (similar to making reference to public variable)
->
-> ```Python
-> from Example import Example as E       
-> def main():
-> example = Example('Hello World')        # same function as the line below this, it will create a 'Example' object
-> example = E('Hello World!')
->
-> print(E.localVariable)                  # this will print 'String'
-> print(example.getText())                # this will print 'Hello World!' 
->
-> if __name__ == '__main__':              # to run the main function straight away
->     main()
-> ```
+
+### Modules (More on modules)  [...See More](https://docs.python.org/3/py-modindex.html)
+Could be thought of as a library of codes. Functions created in different modules can be imported into other modules. Each module can contain executable statements as well as functions to be used.
+
+FORMAT: `import module_name`
+```Python
+import moduleName
+```
+To import specific functions from a module, use the keyword `from`
+ FORMAT: `from moduleName import functionName`
+```Python
+from moduleName import functionName
+```
+To replace the name of the module, use the keyword `as`
+FORMAT: `import moduleName as newName`
+```Python
+import moduleName as a
+a.function()             # to use the functions in moduleName, use 'a' to call the functions
+```
+
+### Class
+To create a class, use the `class` keyword.
+
+Creating a `class`: 
+```Python
+class Example:
+    localVariable = 'String'            # this creates a local variable called 'localVariable'
+
+    def __init__(self, text):           # This is the constructor of the class
+        self.text = text                # sets the local variable 'text' as whatever was input in 'text' parameter
+
+    def getText(self):                  # a function to print the 'text' entered when the object is created
+        return self.text          
+ ```
+Using the class in the main method:
+> 💡 Hint: You can import a class by doing `import [className] as [substitute_name_to_call_class]`
+ > 💡 Hint: You can call class variables by doing `className.variableName` or `objectName.variableName` (similar to making reference to public variable)
+
+```Python
+from Example import Example as E       
+def main():
+    example = Example('Hello World')        # same function as the line below this, it will create a 'Example' object
+    example1 = E('Hello World!')
+    
+    print(E.localVariable)                  # this will print 'String'
+    print(example.getText())                # this will print 'Hello World!' 
+
+if __name__ == '__main__':              # to run the main function straight away
+    main()
+```
 [//]: # (https://realpython.com/python-main-function/ <<< RESOURCE for main function)
 
 ### Inheritance
-> To inherit from a parent class, input the parent class name in the child class parenthesis
->
->> FORMAT: `class ClassName(Parent_Class_Name)`
-> Creating Parent Class:
-> ```Python
-> class Parent():
->     def __init__(self, name):             # constructor for parent class
->         self.name = name
->    
->     def getName(self):                    # a method for the parent class
->         return self.name
-> ```
-> Creating Child Class: (inherits methods from Parent class)
->> 💡 Hint: when calling methods from the class, if the class method does not have `self` in the parameter, it is a static method
-> ```Python
-> from Parent import Parent
->
-> class Child(Parent):                        
->     def __init__(self, name):             # a constructor for the child class
->         super().__init__(name)            # using the 'super() keyword it passes the variables to the parent class
->    
->     def scream(self):                     # methods only seen by the Child class
->         print('AHHHHH i am an annoying child :)')
->
->     def cry():                            # a static method only seen by the Child class
->         print('My eyes are sweating')     
-> ```
-> Using the classes in the main method:
-> ```Python
-> from Child import Child as C
->
-> def main(): 
->     child = C('Annoying Child')          # create a child object
->     
->     print(child.getName())               # prints 'Annoying Child'
->     print(child.scream())                # prints 'AHHHHH i am an annoying child :)'
->
->     print(C.cry())                       # prints 'My eyes are sweating'
->
-> if __name__ == '__main__':
->     main()
-> ```
+To inherit from a parent class, input the parent class name in the child class parenthesis
+
+FORMAT: `class ClassName(Parent_Class_Name)`
+
+Creating `Parent Class`:
+```Python
+class Parent():
+    def __init__(self, name):             # constructor for parent class
+        self.name = name
+   
+    def getName(self):                    # a method for the parent class
+        return self.name
+```
+Creating `Child Class`: (inherits methods from `Parent Class`)
+> 💡 Hint: when using functions from a class, if the class function does not have `self` in the parameter, it is a static function
+```Python
+from Parent import Parent
+
+class Child(Parent):                        
+    def __init__(self, name):             # a constructor for the child class
+        super().__init__(name)            # using the 'super() keyword it passes the variables to the parent class
+    
+    def scream(self):                     # function only seen by the Child class
+        print('AHHHHH i am an annoying child :)')
+        
+    def cry():                            # a static method only seen by the Child class
+        print('My eyes are sweating')     
+```
+Using the classes in the `main` function:
+```Python
+from Child import Child as C
+
+def main(): 
+    child = C('Annoying Child')          # create a child object
+    
+    print(child.getName())               # prints 'Annoying Child'
+    print(child.scream())                # prints 'AHHHHH i am an annoying child :)'
+
+    print(C.cry())                       # prints 'My eyes are sweating'
+
+if __name__ == '__main__':
+    main()
+```
+### Pytest 
+---
+# Supporting Paradigms
+## Programming Paradigms [...See More](https://opensource.com/article/19/10/python-programming-paradigms)
+Python supports four main programming paradigms, including imperative, functional, procedural and object oriented.
+### Imperative Programming Paradigm
+Uses a imperative mood of natural language to express directions. Each command is executed in a step-by-step manner, making direct changes to the state of the program. Python interpreter does exactly so, where it interprets line by line and changes the state of a variable. 
+### Functional Programming Paradigm
+This programming paradigm promotes stateless functions. Python is said to be an impure functional language due to the fact that it is possible to maintain their state. 
+### Procedural Programming Paradigm
+This is a subtype of imperative programming, which executes structured statements as procedures (also known as functions). Python allows the creation of code in the form of code libraries, and having the ability to import modules to use the functions within them. 
+### Object-Oriented Programming Paradigm
+An object is considered to be an instance which contains both data and methods to modify the data.  Python enables the user to create classes, with a constructor and methods within the class to modify and instantiate the object. 
+
+### Passed By Value || Passed By Reference[...See More](https://www.educative.io/edpresso/pass-by-value-vs-pass-by-reference)
+> When a function is called, all the arguments within a function are either passed by value or passed by reference. 
+
+**Terminology**
+* `Callee` : Function called by another function (caller)
+* `Caller` : Function that calls another function (callee)
+* `Actual Parameters` : values passed in the function call
+* `Formal Parameters` ; values received by the function
+
+**Pass By Value**
+* When a copy of the `actual parameter`'s values are made and is passed into the function call are two independent values. When the parameter of the `callee` is modified, the values in the `caller` is not.
+
+**Pass By Reference**
+* When a reference to the same argument is passed from the `callee` to the `caller`. Values that are modified in the `callee` will affect the values in the `caller` as they both references the same address in memory.
+
+Python is a `Pass by Value` language, but not for object as object are a `Pass by Reference`. If a class is created then it passes by reference (referencing the same address in memory) but with primitive values it passes a copy of the values instead.
+
 
