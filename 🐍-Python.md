@@ -91,7 +91,8 @@
 
 ### Output Variables
 > To print the variables, do `print(variableName')`
->> 💡 Hint: To concatenate different types of variables, you need to type cast them else it would give an **ERROR**<br/>
+>> 💡 Hint: To concatenate different types of variables, you need to type cast them else it would give an **ERROR**
+>>
 >> FORMAT: `print(stuff_to_show)`
 > ```Python
 > strVariable = 'This is a string'
