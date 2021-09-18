@@ -259,7 +259,7 @@
 > Using the class in the main method:
 >> 💡 Hint: You can import a class by doing `import [className] as [substitute_name_to_call_class]`<br/> 
 >> 💡 Hint: You can call class variables by doing `className.variableName` or `objectName.variableName` (similar to making reference to public variable)
-
+>
 > ```Python
 > from Example import Example as E       
 > def main():
