@@ -1,7 +1,8 @@
 
 # Syntax and Semantics
 ## Comments
-Use `"#"` for a single line comment<br/>
+Use `"#"` for a single line comment
+
 Use `'''` or `"""` to start a multiline comment and end it with the same syntax
 ```Python
 # This is a single line comment
@@ -16,7 +17,7 @@ same as the example above
 """
 ```
 
-## Data Types (For full list of data types) [...See More](https://docs.python.org/3/library/datatypes.html)
+## Data Types [...See More](https://docs.python.org/3/library/datatypes.html)
 * str   (String)
 * int   (Integer)
 * chr   (character)
@@ -24,7 +25,7 @@ same as the example above
 * list  (list)
 * dict  (dictionary)
 
-## Operators (For more types of operators) [...See More](https://www.w3schools.com/python/python_operators.asp)
+## Operators [...See More](https://www.w3schools.com/python/python_operators.asp)
 ### Arithmetic Operators 
 * `+` : to add <br/>
 * `-` : to minus <br/>
@@ -263,7 +264,7 @@ greaterThan3 = [n for n in numberList if n > 2]   # adds any number in numberLis
 # Data Structure & Libraries
 ## Objects
 
-### Modules (More on modules)  [...See More](https://docs.python.org/3/py-modindex.html)
+### Modules[...See More](https://docs.python.org/3/py-modindex.html)
 Could be thought of as a library of codes. Functions created in different modules can be imported into other modules. Each module can contain executable statements as well as functions to be used.
 
 FORMAT: `import module_name`
@@ -298,7 +299,8 @@ class Example:
  ```
 Using the class in the main method:
 > 💡 Hint: You can import a class by doing `import [className] as [substitute_name_to_call_class]`
- > 💡 Hint: You can call class variables by doing `className.variableName` or `objectName.variableName` (similar to making reference to public variable)
+>
+> 💡 Hint: You can call class variables by doing `className.variableName` or `objectName.variableName` (similar to making reference to public variable)
 
 ```Python
 from Example import Example as E       
@@ -372,7 +374,7 @@ This is a subtype of imperative programming, which executes structured statement
 ### Object-Oriented Programming Paradigm
 An object is considered to be an instance which contains both data and methods to modify the data.  Python enables the user to create classes, with a constructor and methods within the class to modify and instantiate the object. 
 
-### Passed By Value || Passed By Reference[...See More](https://www.educative.io/edpresso/pass-by-value-vs-pass-by-reference)
+### Passed By Value || Passed By Reference [...See More](https://www.educative.io/edpresso/pass-by-value-vs-pass-by-reference)
 > When a function is called, all the arguments within a function are either passed by value or passed by reference. 
 
 **Terminology**
