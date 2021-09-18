@@ -1,4 +1,5 @@
 
+
 # Syntax and Semantics
 ## Comments
 Use `"#"` for a single line comment
@@ -17,7 +18,7 @@ same as the example above
 """
 ```
 
-## Data Types [...See More](https://docs.python.org/3/library/datatypes.html)
+## Data Types [...See More](https://docs.python.org/3/library/datatypes.html "More on Data Types")
 * str   (String)
 * int   (Integer)
 * chr   (character)
@@ -25,7 +26,7 @@ same as the example above
 * list  (list)
 * dict  (dictionary)
 
-## Operators [...See More](https://www.w3schools.com/python/python_operators.asp)
+## Operators [...See More](https://www.w3schools.com/python/python_operators.asp "More on Operators")
 ### Arithmetic Operators 
 * `+` : to add <br/>
 * `-` : to minus <br/>
@@ -147,7 +148,7 @@ variable3 = 10
  def function(parameter):   # this function takes in a parameter and returns it
      return parameter
 ```
-### Lambda functions (For more explanations)  [...See More](https://www.w3schools.com/python/python_lambda.asp)
+### Lambda functions  [...See More](https://www.w3schools.com/python/python_lambda.asp "More on Lambda Functions")
 An anonymous function that can take in multiple arguements but can only have a single expression
 To create a lambda function, use the keyword `lambda` followed by the arguments, then the expression
 
@@ -264,7 +265,7 @@ greaterThan3 = [n for n in numberList if n > 2]   # adds any number in numberLis
 # Data Structure & Libraries
 ## Objects
 
-### Modules[...See More](https://docs.python.org/3/py-modindex.html)
+### Modules[...See More](https://docs.python.org/3/py-modindex.html "More on modules")
 Could be thought of as a library of codes. Functions created in different modules can be imported into other modules. Each module can contain executable statements as well as functions to be used.
 
 FORMAT: `import module_name`
@@ -363,7 +364,7 @@ if __name__ == '__main__':
 ### Pytest 
 ---
 # Supporting Paradigms
-## Programming Paradigms [...See More](https://opensource.com/article/19/10/python-programming-paradigms)
+## Programming Paradigms [...See More](https://opensource.com/article/19/10/python-programming-paradigms "More on Programming Paradigms")
 Python supports four main programming paradigms, including imperative, functional, procedural and object oriented.
 ### Imperative Programming Paradigm
 Uses a imperative mood of natural language to express directions. Each command is executed in a step-by-step manner, making direct changes to the state of the program. Python interpreter does exactly so, where it interprets line by line and changes the state of a variable. 
@@ -374,7 +375,7 @@ This is a subtype of imperative programming, which executes structured statement
 ### Object-Oriented Programming Paradigm
 An object is considered to be an instance which contains both data and methods to modify the data.  Python enables the user to create classes, with a constructor and methods within the class to modify and instantiate the object. 
 
-## Passed By Value || Passed By Reference [...See More](https://www.educative.io/edpresso/pass-by-value-vs-pass-by-reference)
+### Passed By Value || Passed By Reference [...See More](https://www.educative.io/edpresso/pass-by-value-vs-pass-by-reference "More on Passed By Value VS Passed By Reference")
 > When a function is called, all the arguments within a function are either passed by value or passed by reference. 
 
 **Terminology**
