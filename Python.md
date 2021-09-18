@@ -374,7 +374,7 @@ This is a subtype of imperative programming, which executes structured statement
 ### Object-Oriented Programming Paradigm
 An object is considered to be an instance which contains both data and methods to modify the data.  Python enables the user to create classes, with a constructor and methods within the class to modify and instantiate the object. 
 
-### Passed By Value || Passed By Reference [...See More](https://www.educative.io/edpresso/pass-by-value-vs-pass-by-reference)
+## Passed By Value || Passed By Reference [...See More](https://www.educative.io/edpresso/pass-by-value-vs-pass-by-reference)
 > When a function is called, all the arguments within a function are either passed by value or passed by reference. 
 
 **Terminology**
