@@ -376,7 +376,7 @@ This is a subtype of imperative programming, which executes structured statement
 An object is considered to be an instance which contains both data and methods to modify the data.  Python enables the user to create classes, with a constructor and methods within the class to modify and instantiate the object. 
 
 ### Passed By Value || Passed By Reference [...See More](https://www.educative.io/edpresso/pass-by-value-vs-pass-by-reference "More on Passed By Value VS Passed By Reference")
-> When a function is called, all the arguments within a function are either passed by value or passed by reference. 
+> 💡 When a function is called, all the arguments within a function are either passed by value or passed by reference. 
 
 **Terminology**
 * `Callee` : Function called by another function (caller)
