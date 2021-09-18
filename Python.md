@@ -1,9 +1,6 @@
-[//]: # (Last Edit S: 15:40 15/09/2021)
-[//]: # (Last Edit E: )
-
 ## Getting Started
 ### Python File
-> Save a file with the extension **'.py'**.
+> Save a file with the extension `'.py'`.
 >```python
 >  FileName.py
 >```
@@ -20,8 +17,8 @@
 > ```
 
 ### Python Comments
-> Use **"#"** for a single line comment
-> Use **[' ' ']** or **[" " "]** to start a multiline comment and end it with the same syntax
+> Use `"#"` for a single line comment<br/>
+> Use `'''` or `"""` to start a multiline comment and end it with the same syntax
 >
 > ```Python
 > # This is a single line comment
@@ -42,25 +39,25 @@
 [//]: # (SEPERATOR ---------------------------------------------------------------------------------------------------------------------)
 ## Variables
 ### Python Variables
-> Just type in **'variableName'** followed by the **value** to assign to it
->> 💡 Hint: String can be input with single quotes **('This is a string')** or double quotes **("This is also a string")**
->> 🐍 FORMAT: variableName = value_to_assign
+> Just type in `'variableName'` followed by the `value` to assign to it
+>> 💡 Hint: String can be input with single quotes `'This is a string'` or double quotes `"This is also a string"`<br/>
+>> 🐍 FORMAT: `variableName = value_to_assign`
 > ```Python
 > variableName = 1          # the variableName is now type int (Integer)
 > variableName = 'String'   # the variableName is now type str (String)
 > ```
 ### Python Casting Types
-> to cast a type, just do the **'type'** with **'(valueToBeCasted)'**
->> 💡 Hint: variable names are case sensitive, **'A = 1'** does NOT equal **'a = 1'**, its 2 different variables
->> 🐍 FORMAT: typeToCast(valueToBeCasted)
+> to cast a type, just do the `'type'` with `'(valueToBeCasted)'`
+>> 💡 Hint: variable names are case sensitive, `'A = 1'` does **NOT** equal `'a = 1'`, its 2 different variables <br/>
+>> 🐍 FORMAT: `typeToCast(valueToBeCasted)`
 > ```Python
 > variableName = str(1)     # variableName is now type string with the value '1'
 > variableName = float(1)   # variableName is now type float with the value '1.0'
 > ```
 
 ### Printing Type of Variable
-> To get the type of the variable, do **'type(variableName)'**
->> 🐍 FORMAT: print(type(variableToCheck))
+> To get the type of the variable, do `type(variableName)`
+>> 🐍 FORMAT: `print(type(variableToCheck))`
 > ```Python
 > intVariable = 5
 > strVariable = 'this is a string'
@@ -69,10 +66,11 @@
 >```
 
 ### Multiple Variables and Values
-> To assign multiple variables to multiple values
->> 🐍 FORMAT: variable_name_1, variable_name_2 = variable_name_1_value, variable_name_2_value
->>
->> 🐍 FORMAT: variable_name_1, variable_name_2 = value_for_all_variables
+> To assign multiple values to multiple variables
+>> 🐍 FORMAT: `variable_name_1, variable_name_2 = variable_name_1_value, variable_name_2_value`<br/>
+
+> To assign a single value to multiple variables<br/>
+>> 🐍 FORMAT: `variable_name_1, variable_name_2 = value_for_all_variables`
 > ```Python
 > variable1, variable2, variable3 = 1, 2, 3
 > '''
@@ -92,9 +90,9 @@
 > ```
 
 ### Output Variables
-> To print the variables, do **'print(variableName')**
->> 💡 Hint: To print concatenate different types of variables, you need to type cast them else it would give an **ERROR**
->> 🐍 FORMAT: print(stuff_to_show)
+> To print the variables, do `print(variableName')`
+>> 💡 Hint: To concatenate different types of variables, you need to type cast them else it would give an **ERROR**<br/>
+>> 🐍 FORMAT: `print(stuff_to_show)`
 > ```Python
 > strVariable = 'This is a string'
 > intVariable = 10
@@ -104,7 +102,7 @@
 > print(strVariable + intVariable)        # this will print an error message
 > print(strVariable + str(intVariable))   # PRINTS: This is a string10
 > ```
-> To use a global variable, you need to specify its a global variable with the keyword **'global'**
+> To use a global variable, you need to specify its a global variable with the keyword `global`
 > ```Python
 > globalVariable = 'global variable'
 > 
@@ -127,8 +125,8 @@
 [//]: # (SEPERATOR ---------------------------------------------------------------------------------------------------------------------)
 ## Functions / Methods
 ### Defining a function
-> To create a method, use the keyword **'def'** followed by the function name with parenthesis for parameters
->> 🐍 FORMAT: def [functionName] (parameters)
+> To create a method, use the keyword `def` followed by the function name with parenthesis for parameters
+>> 🐍 FORMAT: `def [functionName] (parameters)`
 > ```Python
 > def function():            # this creates a function called function that takes no arguments 
 >     print('Hello World!')
@@ -136,8 +134,8 @@
 > def function(parameter):   # this function takes in a parameter and returns it
 >     return parameter
 > ```
-> To create a lambda function, use the keyword **'lambda'** followed by the arguments, then the expressions
->> 🐍 FORMAT: functionName = lambda arguments : expressions
+> To create a lambda function, use the keyword `lambda` followed by the arguments, then the expressions
+>> 🐍 FORMAT: `functionName = lambda arguments : expressions`
 > ```Python
 > function = lambda x : x    # this will return whatever value is in x
 > 
@@ -149,11 +147,10 @@
 ## Conditional Statements
 ### Python If...Else statement
 > Depending on the conditions given, it will make a decision
->> 💡 Hint: if the condition statement does nothing, you can add the keyword **'pass'** to avoid getting an **ERROR**
+>> 💡 Hint: if the condition statement does nothing, you can add the keyword `pass` to avoid getting an **ERROR**
 >>
->> 🐍 FORMAT: if [condition = True] do_something else do_something_else
->>
->> 🐍 FORMAT: do_something if [condition = True] else do_something_else
+>> 🐍 FORMAT: `if [condition = True] do_something else do_something_else`<br/>
+>> 🐍 FORMAT: `do_something if [condition = True] else do_something_else`
 > ```Python
 > if 1 > 2:                   # if 1 is greater than 2, then it will print 'Yes', else it will print 'No'
 >     print ('Yes')
@@ -161,7 +158,7 @@
 >     print('No')
 > ```
 > Multiple conditions (and | or | not)
->> 🐍 FORMAT: if [condition1 = True] and [condition2 = True] do_something else do_something_else
+>> 🐍 FORMAT: `if [condition1 = True] and [condition2 = True] do_something else do_something_else`
 > ```Python
 > if 1 > 2 and 2 > 3:                     # if 1 is greater than 2 AND 2 is greater than 3, print 'Yes', else it will print 'No'
 >     print('Yes')     
@@ -208,7 +205,7 @@
 ## Loops
 ### While loop
 > while condition is true, keep looping
->> 🐍 FORMAT: while [condition = True]: do_something
+>> 🐍 FORMAT: `while (condition = True): do_something`
 > ```Python
 > while (True):                                     # keep looping until condition become false (which in this case it does not)
 >   print('Keep looping')
@@ -221,7 +218,7 @@
 
 ### For loop
 > for as long as the condition is true, keep looping
->> 🐍 FORMAT: for variable in range (inclusive_start, exclusive_stop, optional_step_size): do something
+>> 🐍 FORMAT: `for variable in range (inclusive_start, exclusive_stop, optional_step_size): do something`
 > ```Python
 > for i in range (10):                              # for i starting from 0 up to 9 || range (inclusive start, exclusive stop, optional stepSize)
 >     print(i)                                      # this loop will print starting form 0 and stop at 9
@@ -232,7 +229,7 @@
 > multipleOfTwo = [n * 2 for n in numberList]       # multiples each value in numberList by 2, and puts it into a new list [multipleOfTwo]
 > ```
 > single line for loops with conditional statement
->> 🐍 FORMAT: variableName = [variable for variable in list if [condition = True]]
+>> 🐍 FORMAT: `variableName = [variable for variable in list if [condition = True]]`
 > ```Python
 > numberList = [1,2,3,4,5]                          # creates a list with values {1,2,3,4,5}
 > greaterThan3 = [n for n in numberList if n > 2]   # adds any number in numberList that is greater than 2 into a new list [greaterThan3]
@@ -257,9 +254,8 @@
 >         return self.text          
 > ```
 > Using the class in the main method:
->> 💡 Hint: You can import a class by doing **'import [className] as [substitute_name_to_call_class]'**
->> 
->> 💡 Hint: You can call class variables by doing **'className.variableName'** or **'objectName.variableName'** (similar to making reference to public variable)
+>> 💡 Hint: You can import a class by doing `import [className] as [substitute_name_to_call_class]`<br/> 
+>> 💡 Hint: You can call class variables by doing `className.variableName` or `objectName.variableName` (similar to making reference to public variable)
 > ```Python
 > from Example import Example as E       
 > def main():
@@ -277,7 +273,7 @@
 ### Inheritance
 > To inherit from a parent class, input the parent class name in the child class parenthesis
 >
->> 🐍 FORMAT: class ClassName(Parent_Class_Name)
+>> 🐍 FORMAT: `class ClassName(Parent_Class_Name)`
 > Creating Parent Class:
 > ```Python
 > class Parent():
@@ -288,7 +284,7 @@
 >         return self.name
 > ```
 > Creating Child Class: (inherits methods from Parent class)
->> 💡 Hint: when calling methods from the class, if the class method does not have **'self'** in the parameter, it is a static method
+>> 💡 Hint: when calling methods from the class, if the class method does not have `self` in the parameter, it is a static method
 > ```Python
 > from Parent import Parent
 >
