@@ -1,22 +1,5 @@
-## Getting Started
-### Python File
-> Save a file with the extension `'.py'`.
->```python
->  FileName.py
->```
-
-
-[//]: # (SEPERATOR ---------------------------------------------------------------------------------------------------------------------)
-
-## Syntax
-### Python Indentation
-> Marks the beginning of a code line
-> ```Python
-> if 1 < 2:
->     print('2 is greater than 1')
-> ```
-
-### Python Comments
+# Syntax and Semantics
+### Comments
 > Use `"#"` for a single line comment<br/>
 > Use `'''` or `"""` to start a multiline comment and end it with the same syntax
 >
@@ -35,6 +18,29 @@
 > """
 > ```
 
+## Data Types
+> * str   (String)
+> * int   (Integer)
+> * chr   (character)
+> * float (decimal number)
+> * list  (list)
+> * dict  (dictionary)
+
+## Operators
+### Arithmetic Operators <br/>
+> `+` : to add <br/>
+> `-` : to minus <br/>
+> `*` : to multiply<br/>
+> `/` : to divide<br/>
+
+### Logical Operators <br/>
+> `and` : returns true if both statements are true <br/>
+> `or ` : returns true if at least one of the statements is true <br/>
+> `not` : returns true if the statement is false and vice versa <br/>
+
+### Membership Operators <br/>
+> `in    ` : returns true if a specified value is present in a sequence<br/> 
+> `not in` : returns true if a specified value is **not** present in a sequence 
 
 [//]: # (SEPERATOR ---------------------------------------------------------------------------------------------------------------------)
 ## Variables
@@ -137,6 +143,7 @@
 > def function(parameter):   # this function takes in a parameter and returns it
 >     return parameter
 > ```
+### Lambda functions
 > To create a lambda function, use the keyword `lambda` followed by the arguments, then the expressions
 >> FORMAT: `functionName = lambda arguments : expressions`
 > ```Python
@@ -148,7 +155,7 @@
 
 [//]: # (SEPERATOR ---------------------------------------------------------------------------------------------------------------------)
 ## Conditional Statements
-### Python If...Else statement
+### If...Else statement
 > Depending on the conditions given, it will make a decision
 >> 💡 Hint: if the condition statement does nothing, you can add the keyword `pass` to avoid getting an **ERROR**
 >>
@@ -241,7 +248,7 @@
 [//]: # (https://hackr.io/blog/python-while-loop <<< RESOURCE for single while loop)
 
 [//]: # (SEPERATOR ---------------------------------------------------------------------------------------------------------------------)
-## Classes
+## Objects
 ### Creating a Class
 > to create a class, use the **'class'** keyword.
 > 
