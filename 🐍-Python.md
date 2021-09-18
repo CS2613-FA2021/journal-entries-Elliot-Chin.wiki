@@ -40,7 +40,8 @@
 ## Variables
 ### Python Variables
 > Just type in `'variableName'` followed by the `value` to assign to it
->> 💡 Hint: String can be input with single quotes `'This is a string'` or double quotes `"This is also a string"`<br/>
+>> 💡 Hint: String can be input with single quotes `'This is a string'` or double quotes `"This is also a string"`
+>>
 >> FORMAT: `variableName = value_to_assign`
 > ```Python
 > variableName = 1          # the variableName is now type int (Integer)
@@ -48,7 +49,8 @@
 > ```
 ### Python Casting Types
 > to cast a type, just do the `'type'` with `'(valueToBeCasted)'`
->> 💡 Hint: variable names are case sensitive, `'A = 1'` does **NOT** equal `'a = 1'`, its 2 different variables <br/>
+>> 💡 Hint: variable names are case sensitive, `'A = 1'` does **NOT** equal `'a = 1'`, its 2 different variables 
+>>
 >> FORMAT: `typeToCast(valueToBeCasted)`
 > ```Python
 > variableName = str(1)     # variableName is now type string with the value '1'
@@ -257,6 +259,7 @@
 > Using the class in the main method:
 >> 💡 Hint: You can import a class by doing `import [className] as [substitute_name_to_call_class]`<br/> 
 >> 💡 Hint: You can call class variables by doing `className.variableName` or `objectName.variableName` (similar to making reference to public variable)
+
 > ```Python
 > from Example import Example as E       
 > def main():
