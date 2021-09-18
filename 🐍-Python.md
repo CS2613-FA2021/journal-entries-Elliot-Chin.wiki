@@ -135,7 +135,7 @@
 >     return parameter
 > ```
 > To create a lambda function, use the keyword `lambda` followed by the arguments, then the expressions
->> 🐍 FORMAT: `functionName = lambda arguments : expressions`
+>> FORMAT: `functionName = lambda arguments : expressions`
 > ```Python
 > function = lambda x : x    # this will return whatever value is in x
 > 
