@@ -361,8 +361,10 @@ def main():
 if __name__ == '__main__':
     main()
 ```
-### Pytest 
-[ WILL ADD MORE CONTENT HERE LATER ]
+## Testing
+### Pytest
+* [ WILL ADD MORE CONTENT HERE LATER ]
+
 ---
 # Supporting Paradigms
 ## Programming Paradigms <sup>[5](#f5)</sup>
@@ -406,7 +408,7 @@ If a new variable is assigned another variable that was previously created, the 
  Most of Python's memory management is done by the Python Memory Manager, which deals with different types of dynamic storage management aspects, such as sharing, segmentation, pre-allocation or caching. 
  
  ### Garbage Collection <sup>[9](#f9)</sup>
- As previously mentioned, each variable is tied to an object. Assume we have a variable `variable1` that holds the value `5`. if we were to assign a new value to `variable1 = 10`, the reference to the object holding the value `5` will be lost. If the count of references to an object reaches 0, Python automatically reclaims the allocated memory used and uses it for something else. 
+ As previously mentioned, each variable is tied to an object. Assume we have a variable `variable1` that holds the value `5`. if we were to assign a new value to <br/>`variable1 = 10`, the reference to the object holding the value `5` will be lost. If the count of references to an object reaches 0, Python automatically reclaims the allocated memory used and uses it for something else. 
 
 ### Static Memory Allocation
 When memory is allocated at the time of compilation. A `stack` is used for implementing static allocations, and memory cannot be reused in this case. 
