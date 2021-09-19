@@ -231,7 +231,7 @@ while (True):                                     # keep looping until condition
     print('Keep looping')
     print("I din't say stop")
 ```
-Single line `while` loop
+Single line `while` loop <sup>[4](#f4)</sup>
 ```Python
 while(True): print('Keep looping')                # similar to the example above
 ```
@@ -244,28 +244,30 @@ FORMAT: `for variable in range (inclusive_start, exclusive_stop, optional_step_s
 for i in range (10):                              # for i starting from 0 up to 9 || range (inclusive start, exclusive stop, optional stepSize)
     print(i)                                      # this loop will print starting form 0 and stop at 9
  ```
-Single line `for` loops
+Single line `for` loops <sup>[5](#f5)</sup>
 ```Python
 numberList = [1,2,3,4,5]                          # creates a list with values {1,2,3,4,5}
 multipleOfTwo = [n * 2 for n in numberList]       # multiples each value in numberList by 2, and puts it into a new list [multipleOfTwo]
 ```
-Single line `for` loops with conditional statement 
+Single line `for` loops with conditional statement
 
 FORMAT: `variableName = [variable for variable in list if [condition = True]]`
 ```Python
 numberList = [1,2,3,4,5]                          # creates a list with values {1,2,3,4,5}
 greaterThan3 = [n for n in numberList if n > 2]   # adds any number in numberList that is greater than 2 into a new list [greaterThan3]
 ```
+
 [//]: # (https://blog.teamtreehouse.com/python-single-line-loops <<< RESOURCE for single for loop)
 [//]: # (https://hackr.io/blog/python-while-loop <<< RESOURCE for single while loop)
 
+<
 ---
 
 [//]: # (SEPERATOR ---------------------------------------------------------------------------------------------------------------------)
 # Data Structure & Libraries
 ## Objects
 
-### Modules<sup>[4](#f4)</sup>
+### Modules<sup>[6](#f6)</sup>
 Could be thought of as a library of codes. Functions created in different modules can be imported into other modules. Each module can contain executable statements as well as functions to be used.
 
 FORMAT: `import module_name`
@@ -367,7 +369,7 @@ if __name__ == '__main__':
 
 ---
 # Supporting Paradigms
-## Programming Paradigms <sup>[5](#f5)</sup>
+## Programming Paradigms <sup>[7](#f7)</sup>
 Python supports four main programming paradigms, including imperative, functional, procedural and object oriented.
 ### Imperative Programming Paradigm
 Uses a imperative mood of natural language to express directions. Each command is executed in a step-by-step manner, making direct changes to the state of the program. Python interpreter does exactly so, where it interprets line by line and changes the state of a variable. 
@@ -378,7 +380,7 @@ This is a subtype of imperative programming, which executes structured statement
 ### Object-Oriented Programming Paradigm
 An object is considered to be an instance which contains both data and methods to modify the data.  Python enables the user to create classes, with a constructor and methods within the class to modify and instantiate the object. 
 
-## Passed By Value || Passed By Reference <sup>[6](#f6)</sup>
+## Passed By Value || Passed By Reference <sup>[8](#f8)</sup>
 > :bulb: When a function is called, all the arguments within a function are either passed by value or passed by reference. 
 
 **Terminology**
@@ -397,17 +399,17 @@ Python is a `Pass by Value` language, but not for object as object are a `Pass b
 
 ---
 # Under The Hood
-## Variables <sup>[7](#f7)</sup>
+## Variables <sup>[9](#f9)</sup>
 ### Assigning single variable
 In python, each variable is dynamic. The data type of a variable is known at the run-time and it may be assigned a value of a type and can be re-assigned a different type later. This is allowed because all data in a Python program is an object of a certain type or class. When an object is assigned to a variable, it makes a reference to the object by using its name, and the data is stored within the object itself. 
 
 ###  Assigning multiple variables
 If a new variable is assigned another variable that was previously created, the new variable will have a reference to the object that the previous variable holds. It does not create another object. However, if the value for the new variable is changed, Python will then create a new object with the new value in the object and a new reference made from the variable to the object holding the new value. 
 
-## Memory Management <sup>[8](#f8)</sup>
+## Memory Management <sup>[10](#f10)</sup>
  Most of Python's memory management is done by the Python Memory Manager, which deals with different types of dynamic storage management aspects, such as sharing, segmentation, pre-allocation or caching. 
  
- ### Garbage Collection <sup>[9](#f9)</sup>
+ ### Garbage Collection <sup>[11](#f11)</sup>
  As previously mentioned, each variable is tied to an object. Assume we have a variable `variable1` that holds the value `5`. if we were to assign a new value to <br/>`variable1 = 10`, the reference to the object holding the value `5` will be lost. If the count of references to an object reaches 0, Python automatically reclaims the allocated memory used and uses it for something else. 
 
 ### Static Memory Allocation
@@ -416,7 +418,7 @@ When memory is allocated at the time of compilation. A `stack` is used for imple
 ### Dynamic Memory Allocation
 When memory is allocated during runtime. A `heap` is used for implementing dynamic allocations, whereby memory can be freed and reused. Since everything inside Python is an object, memory is allocated dynamically. When an object is not referenced anymore, the Python Memory Manager will automatically reclaim the allocated space. 
 
-## Interfacing with Other Languages <sup>[10](#f10)</sup>
+## Interfacing with Other Languages <sup>[12](#f12)</sup>
 Python app development uses Python's REST API or FFI (Foreign Language Interface) for binding other languages together with Python. Python also has the ability to integrate with existing technologies, to enable two different teams with different familiarities of different languages to work together parallelly. 
 Examples of using Python with other languages:
 * Pyrex [...See More](https://wiki.python.org/moin/Pyrex "More on Pyrex")
@@ -435,16 +437,18 @@ Examples of using Python with other languages:
 <br/>
 <a name="f3">3</a>  : [Lambda Functions](https://www.w3schools.com/python/python_lambda.asp "More On Lambda Functions")
 <br/>
-<a name="f4">4</a>  : [Modules](https://docs.python.org/3/py-modindex.html "More On Modules")
+<a name="f1">1</a>  : [ DataTypes](https://docs.python.org/3/library/datatypes.html "More On Data Types")
 <br/>
-<a name="f5">5</a>  : [Programming Paradigms](https://opensource.com/article/19/10/python-programming-paradigms "More On Programming Paradigms")
+<a name="f6">6</a>  : [Modules](https://docs.python.org/3/py-modindex.html "More On Modules")
 <br/>
-<a name="f6">6</a>  : [Passed By Reverence VS Passed By Value](https://www.educative.io/edpresso/pass-by-value-vs-pass-by-reference "More on Passed By Value VS Passed By Reference")
+<a name="f7">7</a>  : [Programming Paradigms](https://opensource.com/article/19/10/python-programming-paradigms "More On Programming Paradigms")
 <br/>
-<a name="f7">7</a>  : [Python: Under The Hood [Variables]](https://www.geeksforgeeks.org/variables-under-the-hood-in-python/ "More on Under The Hood : Variables")
+<a name="f8">8</a>  : [Passed By Reverence VS Passed By Value](https://www.educative.io/edpresso/pass-by-value-vs-pass-by-reference "More on Passed By Value VS Passed By Reference")
 <br/>
-<a name="f8">8</a>  : [Memory Management](https://towardsdatascience.com/memory-management-in-python-6bea0c8aecc9 "More about Memory Management In Python")
+<a name="f9">9</a>  : [Python: Under The Hood [Variables]](https://www.geeksforgeeks.org/variables-under-the-hood-in-python/ "More on Under The Hood : Variables")
 <br/>
-<a name="f9">9</a>  : [Garbage Collection](https://www.geeksforgeeks.org/garbage-collection-python/ "More about Garbage Collection in Python")
+<a name="f10">10</a>  : [Memory Management](https://towardsdatascience.com/memory-management-in-python-6bea0c8aecc9 "More about Memory Management In Python")
 <br/>
-<a name="f10">10</a> : [Interfacing With Other Languages](https://wiki.python.org/moin/IntegratingPythonWithOtherLanguages "More on languages that can be used with Python")
+<a name="f11">11</a>  : [Garbage Collection](https://www.geeksforgeeks.org/garbage-collection-python/ "More about Garbage Collection in Python")
+<br/>
+<a name="f12">12</a> : [Interfacing With Other Languages](https://wiki.python.org/moin/IntegratingPythonWithOtherLanguages "More on languages that can be used with Python")
