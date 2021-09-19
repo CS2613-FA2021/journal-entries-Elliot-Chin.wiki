@@ -1,22 +1,6 @@
 
 
 # Syntax and Semantics
-## Comments
-Use `"#"` for a single line comment
-
-Use `'''` or `"""` to start a multiline comment and end it with the same syntax
-```Python
-# This is a single line comment
-'''
-This is a block of comments with multiple lines
-you can write as much down here
-as long as you remember to close it with the same syntax
-'''
-"""
-Another type of multiple line comment
-same as the example above
-"""
-```
 
 ## Data Types <sup>[1](#f1)</sup>
 * str   (String)
@@ -42,12 +26,29 @@ same as the example above
 * `in` : returns true if a specified value is present in a sequence<br/> 
 * `not in` : returns true if a specified value is **not** present in a sequence 
 
+## Comments
+Use `"#"` for a single line comment
+
+Use `'''` or `"""` to start a multiline comment and end it with the same syntax
+```Python
+# This is a single line comment
+'''
+This is a block of comments with multiple lines
+you can write as much down here
+as long as you remember to close it with the same syntax
+'''
+"""
+Another type of multiple line comment
+same as the example above
+"""
+```
+
 ## Variables
 ### Variables
 To create a variable, do `'variableName'` followed by `=` and the `value` to assign to it
 > 💡 String can be created with single quotes `'This is a string'` or double quotes `"This is also a string"`
 
- FORMAT: `variableName = value_to_assign`
+FORMAT: `variableName = value_to_assign`
 ```Python
  variableName = 1          # the variableName is now type int (Integer)
  variableName = 'String'   # the variableName is now type str (String)
@@ -175,9 +176,9 @@ if 1 > 2:                   # if 1 is greater than 2, then it will print 'Yes', 
 else:
     print('No')
 ```
- Multiple conditions [`and` or `or` or `not`]
+Multiple conditions [`and` or `or` or `not`]
 
- FORMAT: `if [condition1 = True] and [condition2 = True] do_something else do_something_else`
+FORMAT: `if [condition1 = True] and [condition2 = True] do_something else do_something_else`
 ```Python
 if 1 > 2 and 2 > 3:                     # if 1 is greater than 2 AND 2 is greater than 3, print 'Yes', else it will print 'No'
     print('Yes')     
@@ -257,10 +258,6 @@ numberList = [1,2,3,4,5]                          # creates a list with values {
 greaterThan3 = [n for n in numberList if n > 2]   # adds any number in numberList that is greater than 2 into a new list [greaterThan3]
 ```
 
-[//]: # (https://blog.teamtreehouse.com/python-single-line-loops <<< RESOURCE for single for loop)
-[//]: # (https://hackr.io/blog/python-while-loop <<< RESOURCE for single while loop)
-
-<
 ---
 
 [//]: # (SEPERATOR ---------------------------------------------------------------------------------------------------------------------)
@@ -275,11 +272,13 @@ FORMAT: `import module_name`
 import moduleName
 ```
 To import specific functions from a module, use the keyword `from`
+
  FORMAT: `from moduleName import functionName`
 ```Python
 from moduleName import functionName
 ```
 To replace the name of the module, use the keyword `as`
+
 FORMAT: `import moduleName as newName`
 ```Python
 import moduleName as a
@@ -387,7 +386,7 @@ An object is considered to be an instance which contains both data and methods t
 * `Callee` : Function called by another function (caller)
 * `Caller` : Function that calls another function (callee)
 * `Actual Parameters` : values passed in the function call
-* `Formal Parameters` ; values received by the function
+* `Formal Parameters` : values received by the function
 
 **Pass By Value**
 * When a copy of the `actual parameter`'s values are made and is passed into the function call are two independent values. When the parameter of the `callee` is modified, the values in the `caller` is not.
@@ -431,19 +430,21 @@ Examples of using Python with other languages:
 
 ---
 # References
-<a name="f1">1</a>  : [ DataTypes](https://docs.python.org/3/library/datatypes.html "More On Data Types")
+<a name="f1">1</a>  : [DataTypes](https://docs.python.org/3/library/datatypes.html "More On Data Types")
 <br/>
 <a name="f2">2</a>  : [Operators](https://www.w3schools.com/python/python_operators.asp "More On Operators")
 <br/>
 <a name="f3">3</a>  : [Lambda Functions](https://www.w3schools.com/python/python_lambda.asp "More On Lambda Functions")
 <br/>
-<a name="f1">1</a>  : [ DataTypes](https://docs.python.org/3/library/datatypes.html "More On Data Types")
+<a name="f4">4</a>  : [Single Lined `for` loops](https://blog.teamtreehouse.com/python-single-line-loops "More on For loops")
+<br/>
+<a name="f5">5</a>  : [ Single Lined `while` loops](https://hackr.io/blog/python-while-loop "More on while loops")
 <br/>
 <a name="f6">6</a>  : [Modules](https://docs.python.org/3/py-modindex.html "More On Modules")
 <br/>
 <a name="f7">7</a>  : [Programming Paradigms](https://opensource.com/article/19/10/python-programming-paradigms "More On Programming Paradigms")
 <br/>
-<a name="f8">8</a>  : [Passed By Reverence VS Passed By Value](https://www.educative.io/edpresso/pass-by-value-vs-pass-by-reference "More on Passed By Value VS Passed By Reference")
+<a name="f8">8</a>  : [Passed By `Reference` VS Passed By `Value`](https://www.educative.io/edpresso/pass-by-value-vs-pass-by-reference "More on Passed By Value VS Passed By Reference")
 <br/>
 <a name="f9">9</a>  : [Python: Under The Hood [Variables]](https://www.geeksforgeeks.org/variables-under-the-hood-in-python/ "More on Under The Hood : Variables")
 <br/>
