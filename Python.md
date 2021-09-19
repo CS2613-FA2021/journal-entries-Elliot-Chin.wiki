@@ -1,5 +1,6 @@
 
 
+
 # Syntax and Semantics
 
 ## Data Types <sup>[1](#f1)</sup>
@@ -232,7 +233,7 @@ while (True):                                     # keep looping until condition
     print('Keep looping')
     print("I din't say stop")
 ```
-Single line `while` loop <sup>[4](#f4)</sup>
+Single line `while` loop 
 ```Python
 while(True): print('Keep looping')                # similar to the example above
 ```
@@ -245,7 +246,7 @@ FORMAT: `for variable in range (inclusive_start, exclusive_stop, optional_step_s
 for i in range (10):                              # for i starting from 0 up to 9 || range (inclusive start, exclusive stop, optional stepSize)
     print(i)                                      # this loop will print starting form 0 and stop at 9
  ```
-Single line `for` loops <sup>[5](#f5)</sup>
+Single line `for` loops
 ```Python
 numberList = [1,2,3,4,5]                          # creates a list with values {1,2,3,4,5}
 multipleOfTwo = [n * 2 for n in numberList]       # multiples each value in numberList by 2, and puts it into a new list [multipleOfTwo]
@@ -261,14 +262,79 @@ greaterThan3 = [n for n in numberList if n > 2]   # adds any number in numberLis
 ## Sequences
 A sequence in Python is a generic term that refers to an ordered set of data that the order of our input is the same as when we access them.
 
-### String 
- * Add Body Here
-### List
- * Add Body Here
-### Tuple
- * Add Body Here
-### Dictionary
- * Add Body Here
+### Sequence Operations <sup>[4](#f4)</sup>
+* `+` : Used for concatenating two sequences of the same type together
+* `*` : Used for concatenating *n* times of a sequence of the same type together
+* `in` : membership testing , to check if an element is *in* a sequence
+
+### Indexing Sequence <sup>[4](#f4)</sup>
+To get a certain element in a sequence based on the index
+> :bulb: If the index entered is > 0, it will start from the end of the sequence instead 
+
+FORMAT: `sequenceName[index]` 
+```Python
+sequence = [1,2,3,4,5]
+sequence [1]  #returns element at index [1] = 2
+sequence [-2] #returns element at index [len(sequence) - 1] = 4
+sequence [5]  #gives an ERROR
+sequence [-5] #gives an ERROR
+```
+
+### Slicing Sequence <sup>[4](#f4)</sup>
+To take a subsequence from a sequence, you can do it by slicing
+
+FORMAT: `sequenceName[inclusive_start : exclusive_end]`
+```Python
+sequence = [1,2,3,4,5]
+sequence [1:3]   #returns 2,3,4
+sequence [3:]    # returns 3,4,5 (leaving empty means go to the end)
+sequence [:2]    # returns 1,2,3 (leaving empty means start from start)
+```
+
+
+### String <sup>[5](#f5)</sup>
+Strings are considered a immutable sequence data type in Python
+```Python
+#Different Versions of a String
+string1 = 'This is a string'
+string2 = "This is also a string"
+string3 = '''This is a comment but if its assigned to a variable its a string'''
+string4 = """This is also a comment unless assigned to a variable"""
+```
+### List <sup>[5](#f5)</sup>
+ List objects are mutable, allowing the you to rebind / slice them. They can also hold different data types in each element.
+
+ FORMAT: `listName = [list_item_1, list_item_2]`
+ ```Python
+ #Example of creating a List
+ lst = [1,2,3,4,5]
+ lst = ['this', 1, 3.4, "aa"]   # this is allowed in Python
+ ```
+ 
+### Tuple <sup>[5](#f5)</sup>
+Tuple objects are immutable. They do not have their own unique methods, only some special methods.
+
+FORMAT : `tuppleName = (tupple_item_1, tupple_item_2)`
+```Python
+#Example of creating a tuple
+tupple = (1,2,3,4,5)
+tupple = (1, 'that', "this", 4.3)   # this is allowed in Python
+```
+
+### Dictionary <sup>[5](#f5)</sup>
+Dictionaries store data in pairs in this format `key:value`
+
+FORMAT: `dictionaryName = {key1 : value1, key2 : value2}`
+```Python
+#Example of creating a dictionary
+dictionary = {
+"Key1" : "value1", 
+     2 : "value2",   # the key for this value2 is just the int 2
+"Key3" : 3           # the value for the key "Key3" is int 3
+} 
+```
+
+ 
 
 ---
 
@@ -375,12 +441,25 @@ if __name__ == '__main__':
     main()
 ```
 ## Testing
-### Pytest
-* [ WILL ADD MORE CONTENT HERE LATER ]
+### Pytest <sup>[7](#f7)</sup>
+It is a framework that allows users to perform small test on their written code to ensure its functioning as expected.
+
+### Pytest Output
+* `.` : shows that the test has passed and is successful
+* `F` : shows that the test has failed
+* `E` : shows that the test raised an exception
+```Python
+#Example of using Pytest
+def function (x) :
+    return x + 1
+
+def test_answer (x) : 
+    assert function (5) == 6    # this will pass the test
+``` 
 
 ---
 # Supporting Paradigms
-## Programming Paradigms <sup>[7](#f7)</sup>
+## Programming Paradigms <sup>[8](#f8)</sup>
 Python supports four main programming paradigms, including imperative, functional, procedural and object oriented.
 ### Imperative Programming Paradigm
 Uses a imperative mood of natural language to express directions. Each command is executed in a step-by-step manner, making direct changes to the state of the program. Python interpreter does exactly so, where it interprets line by line and changes the state of a variable. 
@@ -391,7 +470,7 @@ This is a subtype of imperative programming, which executes structured statement
 ### Object-Oriented Programming Paradigm
 An object is considered to be an instance which contains both data and methods to modify the data.  Python enables the user to create classes, with a constructor and methods within the class to modify and instantiate the object. 
 
-## Passed By Value || Passed By Reference <sup>[8](#f8)</sup>
+## Passed By Value || Passed By Reference <sup>[9](#f9)</sup>
 > :bulb: When a function is called, all the arguments within a function are either passed by value or passed by reference. 
 
 **Terminology**
@@ -410,17 +489,17 @@ Python is a `Pass by Value` language, but not for object as object are a `Pass b
 
 ---
 # Under The Hood
-## Variables <sup>[9](#f9)</sup>
+## Variables <sup>[10](#f10)</sup>
 ### Assigning single variable
 In python, each variable is dynamic. The data type of a variable is known at the run-time and it may be assigned a value of a type and can be re-assigned a different type later. This is allowed because all data in a Python program is an object of a certain type or class. When an object is assigned to a variable, it makes a reference to the object by using its name, and the data is stored within the object itself. 
 
 ###  Assigning multiple variables
 If a new variable is assigned another variable that was previously created, the new variable will have a reference to the object that the previous variable holds. It does not create another object. However, if the value for the new variable is changed, Python will then create a new object with the new value in the object and a new reference made from the variable to the object holding the new value. 
 
-## Memory Management <sup>[10](#f10)</sup>
+## Memory Management <sup>[11](#f11)</sup>
  Most of Python's memory management is done by the Python Memory Manager, which deals with different types of dynamic storage management aspects, such as sharing, segmentation, pre-allocation or caching. 
  
- ### Garbage Collection <sup>[11](#f11)</sup>
+ ### Garbage Collection <sup>[12](#f12)</sup>
  As previously mentioned, each variable is tied to an object. Assume we have a variable `variable1` that holds the value `5`. if we were to assign a new value to <br/>`variable1 = 10`, the reference to the object holding the value `5` will be lost. If the count of references to an object reaches 0, Python automatically reclaims the allocated memory used and uses it for something else. 
 
 ### Static Memory Allocation
@@ -429,16 +508,16 @@ When memory is allocated at the time of compilation. A `stack` is used for imple
 ### Dynamic Memory Allocation
 When memory is allocated during runtime. A `heap` is used for implementing dynamic allocations, whereby memory can be freed and reused. Since everything inside Python is an object, memory is allocated dynamically. When an object is not referenced anymore, the Python Memory Manager will automatically reclaim the allocated space. 
 
-## Interfacing with Other Languages <sup>[12](#f12)</sup>
+## Interfacing with Other Languages <sup>[13](#f13)</sup>
 Python app development uses Python's REST API or FFI (Foreign Language Interface) for binding other languages together with Python. Python also has the ability to integrate with existing technologies, to enable two different teams with different familiarities of different languages to work together parallelly. 
 Examples of using Python with other languages:
-* Pyrex [...See More](https://wiki.python.org/moin/Pyrex "More on Pyrex")
+* Pyrex <sup>[14](#f14)</sup>
 	* enables users to write Python code with using C data types. 
-* Jython [...See More](https://wiki.python.org/moin/Jython)
+* Jython <sup>[15](#f15)</sup>
 	* enables users to implement Python code in Java
-* LunaticPython [...See More](http://labix.org/lunatic-python)
+* LunaticPython <sup>[16](#f16)</sup>
 	* Allows Python and Lua to intercommunicate
-* [A Longer List of Languages that works with Python](https://wiki.python.org/moin/IntegratingPythonWithOtherLanguages)
+* A Longer List of Languages that works with Python <sup>[17](#f17)</sup>
 
 ---
 # References
@@ -448,20 +527,30 @@ Examples of using Python with other languages:
 <br/>
 <a name="f3">3</a>  : [Lambda Functions](https://www.w3schools.com/python/python_lambda.asp "More On Lambda Functions")
 <br/>
-<a name="f4">4</a>  : [Single Lined `for` loops](https://blog.teamtreehouse.com/python-single-line-loops "More on For loops")
+<a name="f4">4</a> : [Sequence Methods](https://www.oreilly.com/library/view/python-in-a/0596100469/ch04s06.html "More on Sequence Operations, Indexing, and Slicing")
 <br/>
-<a name="f5">5</a>  : [ Single Lined `while` loops](https://hackr.io/blog/python-while-loop "More on while loops")
+<a name="f5">5</a> : [Sequence Types](https://techvidvan.com/tutorials/python-sequences/#:~:text=Python%20supports%20six%20different%20types,byte%20arrays%2C%20and%20range%20objects "More on Sequence Types")
 <br/>
 <a name="f6">6</a>  : [Modules](https://docs.python.org/3/py-modindex.html "More On Modules")
 <br/>
-<a name="f7">7</a>  : [Programming Paradigms](https://opensource.com/article/19/10/python-programming-paradigms "More On Programming Paradigms")
+<a name="f7">7</a>  : [Pytest](https://docs.pytest.org/en/6.2.x/ "More On Pytest")
 <br/>
-<a name="f8">8</a>  : [Passed By `Reference` VS Passed By `Value`](https://www.educative.io/edpresso/pass-by-value-vs-pass-by-reference "More on Passed By Value VS Passed By Reference")
+<a name="f8">8</a>  : [Programming Paradigms](https://opensource.com/article/19/10/python-programming-paradigms "More On Programming Paradigms")
 <br/>
-<a name="f9">9</a>  : [Python: Under The Hood [Variables]](https://www.geeksforgeeks.org/variables-under-the-hood-in-python/ "More on Under The Hood : Variables")
+<a name="f9">9</a>  : [Passed By `Reference` VS Passed By `Value`](https://www.educative.io/edpresso/pass-by-value-vs-pass-by-reference "More on Passed By Value VS Passed By Reference")
 <br/>
-<a name="f10">10</a>  : [Memory Management](https://towardsdatascience.com/memory-management-in-python-6bea0c8aecc9 "More about Memory Management In Python")
+<a name="f10">10</a>  : [Python: Under The Hood [Variables]](https://www.geeksforgeeks.org/variables-under-the-hood-in-python/ "More on Under The Hood : Variables")
 <br/>
-<a name="f11">11</a>  : [Garbage Collection](https://www.geeksforgeeks.org/garbage-collection-python/ "More about Garbage Collection in Python")
+<a name="f11">11</a>  : [Memory Management](https://towardsdatascience.com/memory-management-in-python-6bea0c8aecc9 "More about Memory Management In Python")
 <br/>
-<a name="f12">12</a> : [Interfacing With Other Languages](https://wiki.python.org/moin/IntegratingPythonWithOtherLanguages "More on languages that can be used with Python")
+<a name="f12">12</a>  : [Garbage Collection](https://www.geeksforgeeks.org/garbage-collection-python/ "More about Garbage Collection in Python")
+<br/>
+<a name="f13">13</a> : [Interfacing With Other Languages](https://wiki.python.org/moin/IntegratingPythonWithOtherLanguages "More on languages that can be used with Python")
+<br/>
+<a name="f14">14</a> : [Pyrex](https://wiki.python.org/moin/Pyrex "More on Pyrex")
+<br/>
+<a name='f15'>15</a> : [Jython](https://wiki.python.org/moin/Jython "More on Jython")
+<br/>
+<a name=f16>16</a> : [LunaticPython](http://labix.org/lunatic-python "More on LunaticPython")
+<br/>
+<a name=f17>17</a> : [More on languages Interfacing with Python](https://wiki.python.org/moin/IntegratingPythonWithOtherLanguages "More on languages Intefacingwith Python") 
