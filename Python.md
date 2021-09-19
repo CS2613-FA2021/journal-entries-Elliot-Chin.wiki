@@ -18,7 +18,7 @@ same as the example above
 """
 ```
 
-## Data Types [...See More](https://docs.python.org/3/library/datatypes.html "More on Data Types")
+## Data Types <sup>[1](#f1)</sup>
 * str   (String)
 * int   (Integer)
 * chr   (character)
@@ -26,7 +26,7 @@ same as the example above
 * list  (list)
 * dict  (dictionary)
 
-## Operators [...See More](https://www.w3schools.com/python/python_operators.asp "More on Operators")
+## Operators <sup>[2](#f2)</sup>
 ### Arithmetic Operators 
 * `+` : to add <br/>
 * `-` : to minus <br/>
@@ -148,7 +148,7 @@ variable3 = 10
  def function(parameter):   # this function takes in a parameter and returns it
      return parameter
 ```
-### Lambda functions  [...See More](https://www.w3schools.com/python/python_lambda.asp "More on Lambda Functions")
+### Lambda functions  <sup>[3](#f3)</sup>
 An anonymous function that can take in multiple arguements but can only have a single expression
 To create a lambda function, use the keyword `lambda` followed by the arguments, then the expression
 
@@ -164,7 +164,7 @@ function = lambda x : x    # this will return whatever value is in x
 ## Conditional Statements
 ### If...Else statement
 Depending on the conditions given, it will make a decision on which body of code to perform
-> 💡 if the condition statement is supposed to do nothing, you can add the keyword `pass` to avoid getting an **ERROR**
+> 💡 If the condition statement is supposed to do nothing, you can add the keyword `pass` to avoid getting an **ERROR**
 
 FORMAT: `if [condition = True] do_something else do_something_else`
 
@@ -265,7 +265,7 @@ greaterThan3 = [n for n in numberList if n > 2]   # adds any number in numberLis
 # Data Structure & Libraries
 ## Objects
 
-### Modules[...See More](https://docs.python.org/3/py-modindex.html "More on modules")
+### Modules<sup>[4](#f4)</sup>
 Could be thought of as a library of codes. Functions created in different modules can be imported into other modules. Each module can contain executable statements as well as functions to be used.
 
 FORMAT: `import module_name`
@@ -332,7 +332,7 @@ class Parent():
         return self.name
 ```
 Creating `Child Class`: (inherits methods from `Parent Class`)
-> 💡 when using functions from a class, if the class function does not have `self` in the parameter, it is a static function
+> 💡 When using functions from a class, if the class function does not have `self` in the parameter, it is a static function
 ```Python
 from Parent import Parent
 
@@ -364,7 +364,7 @@ if __name__ == '__main__':
 ### Pytest 
 ---
 # Supporting Paradigms
-## Programming Paradigms [...See More](https://opensource.com/article/19/10/python-programming-paradigms "More on Programming Paradigms")
+## Programming Paradigms <sup>[5](#f5)</sup>
 Python supports four main programming paradigms, including imperative, functional, procedural and object oriented.
 ### Imperative Programming Paradigm
 Uses a imperative mood of natural language to express directions. Each command is executed in a step-by-step manner, making direct changes to the state of the program. Python interpreter does exactly so, where it interprets line by line and changes the state of a variable. 
@@ -375,7 +375,7 @@ This is a subtype of imperative programming, which executes structured statement
 ### Object-Oriented Programming Paradigm
 An object is considered to be an instance which contains both data and methods to modify the data.  Python enables the user to create classes, with a constructor and methods within the class to modify and instantiate the object. 
 
-### Passed By Value || Passed By Reference [...See More](https://www.educative.io/edpresso/pass-by-value-vs-pass-by-reference "More on Passed By Value VS Passed By Reference")
+## Passed By Value || Passed By Reference <sup>[6](#f6)</sup>
 > :bulb: When a function is called, all the arguments within a function are either passed by value or passed by reference. 
 
 **Terminology**
@@ -394,17 +394,17 @@ Python is a `Pass by Value` language, but not for object as object are a `Pass b
 
 ---
 # Under The Hood
-## Variables [...See More](https://www.geeksforgeeks.org/variables-under-the-hood-in-python/)
+## Variables <sup>[7](#f7)</sup>
 ### Assigning single variable
 In python, each variable is dynamic. The data type of a variable is known at the run-time and it may be assigned a value of a type and can be re-assigned a different type later. This is allowed because all data in a Python program is an object of a certain type or class. When an object is assigned to a variable, it makes a reference to the object by using its name, and the data is stored within the object itself. 
 
 ###  Assigning multiple variables
 If a new variable is assigned another variable that was previously created, the new variable will have a reference to the object that the previous variable holds. It does not create another object. However, if the value for the new variable is changed, Python will then create a new object with the new value in the object and a new reference made from the variable to the object holding the new value. 
 
-## Memory Management [...See More](https://towardsdatascience.com/memory-management-in-python-6bea0c8aecc9 "More about Memory Management In Python")
+## Memory Management <sup>[8](#f8)</sup>
  Most of Python's memory management is done by the Python Memory Manager, which deals with different types of dynamic storage management aspects, such as sharing, segmentation, pre-allocation or caching. 
  
- ### Garbage Collection [...See More](https://www.geeksforgeeks.org/garbage-collection-python/ "More about Garbage Collection in Python")
+ ### Garbage Collection <sup>[9](#f9)</sup>
  As previously mentioned, each variable is tied to an object. Assume we have a variable `variable1` that holds the value `5`. if we were to assign a new value to `variable1 = 10`, the reference to the object holding the value `5` will be lost. If the count of references to an object reaches 0, Python automatically reclaims the allocated memory used and uses it for something else. 
 
 ### Static Memory Allocation
@@ -412,3 +412,36 @@ When memory is allocated at the time of compilation. A `stack` is used for imple
 
 ### Dynamic Memory Allocation
 When memory is allocated during runtime. A `heap` is used for implementing dynamic allocations, whereby memory can be freed and reused. Since everything inside Python is an object, memory is allocated dynamically. When an object is not referenced anymore, the Python Memory Manager will automatically reclaim the allocated space. 
+
+## Interfacing with Other Languages <sup>[10](#f10)</sup>
+Python app development uses Python's REST API or FFI (Foreign Language Interface) for binding other languages together with Python. Python also has the ability to integrate with existing technologies, to enable two different teams with different familiarities of different languages to work together parallelly. 
+Examples of using Python with other languages:
+* Pyrex [...See More](https://wiki.python.org/moin/Pyrex "More on Pyrex")
+	* enables users to write Python code with using C data types. 
+* Jython [...See More](https://wiki.python.org/moin/Jython)
+	* enables users to implement Python code in Java
+* LunaticPython [...See More](http://labix.org/lunatic-python)
+	* Allows Python and Lua to intercommunicate
+* [A Longer List of Languages that works with Python](https://wiki.python.org/moin/IntegratingPythonWithOtherLanguages)
+
+---
+# References
+<a name="f1">1</a>  : [ DataTypes](https://docs.python.org/3/library/datatypes.html "More On Data Types")
+<br/>
+<a name="f2">2</a>  : [Operators](https://www.w3schools.com/python/python_operators.asp "More On Operators")
+<br/>
+<a name="f3">3</a>  : [Lambda Functions](https://www.w3schools.com/python/python_lambda.asp "More On Lambda Functions")
+<br/>
+<a name="f4">4</a>  : [Modules](https://docs.python.org/3/py-modindex.html "More On Modules")
+<br/>
+<a name="f5">5</a>  : [Programming Paradigms](https://opensource.com/article/19/10/python-programming-paradigms "More On Programming Paradigms")
+<br/>
+<a name="f6">6</a>  : [Passed By Reverence VS Passed By Value](https://www.educative.io/edpresso/pass-by-value-vs-pass-by-reference "More on Passed By Value VS Passed By Reference")
+<br/>
+<a name="f7">7</a>  : [Python: Under The Hood [Variables]](https://www.geeksforgeeks.org/variables-under-the-hood-in-python/ "More on Under The Hood : Variables")
+<br/>
+<a name="f8">8</a>  : [Memory Management](https://towardsdatascience.com/memory-management-in-python-6bea0c8aecc9 "More about Memory Management In Python")
+<br/>
+<a name="f9">9</a>  : [Garbage Collection](https://www.geeksforgeeks.org/garbage-collection-python/ "More about Garbage Collection in Python")
+<br/>
+<a name="f10">10</a> : [Interfacing With Other Languages](https://wiki.python.org/moin/IntegratingPythonWithOtherLanguages "More on languages that can be used with Python")
