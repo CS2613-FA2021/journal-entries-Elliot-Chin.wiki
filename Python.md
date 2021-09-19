@@ -258,13 +258,25 @@ numberList = [1,2,3,4,5]                          # creates a list with values {
 greaterThan3 = [n for n in numberList if n > 2]   # adds any number in numberList that is greater than 2 into a new list [greaterThan3]
 ```
 
+## Sequences
+A sequence in Python is a generic term that refers to an ordered set of data that the order of our input is the same as when we access them.
+
+### String 
+ * Add Body Here
+### List
+ * Add Body Here
+### Tuple
+ * Add Body Here
+### Dictionary
+ * Add Body Here
+
 ---
 
 [//]: # (SEPERATOR ---------------------------------------------------------------------------------------------------------------------)
 # Data Structure & Libraries
 ## Objects
 
-### Modules<sup>[6](#f6)</sup>
+### Modules <sup>[6](#f6)</sup>
 Could be thought of as a library of codes. Functions created in different modules can be imported into other modules. Each module can contain executable statements as well as functions to be used.
 
 FORMAT: `import module_name`
