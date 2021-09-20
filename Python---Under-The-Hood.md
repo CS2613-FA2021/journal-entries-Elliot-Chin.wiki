@@ -33,11 +33,6 @@ Examples of using Python with other languages:
 
 
 # References
-# References
-<a name="f8">8</a>  : [Programming Paradigms](https://opensource.com/article/19/10/python-programming-paradigms "More On Programming Paradigms")
-<br/>
-<a name="f9">9</a>  : [Passed By `Reference` VS Passed By `Value`](https://www.educative.io/edpresso/pass-by-value-vs-pass-by-reference "More on Passed By Value VS Passed By Reference")
-<br/>
 <a name="f10">10</a>  : [Python: Under The Hood [Variables]](https://www.geeksforgeeks.org/variables-under-the-hood-in-python/ "More on Under The Hood : Variables")
 <br/>
 <a name="f11">11</a>  : [Memory Management](https://towardsdatascience.com/memory-management-in-python-6bea0c8aecc9 "More about Memory Management In Python")
