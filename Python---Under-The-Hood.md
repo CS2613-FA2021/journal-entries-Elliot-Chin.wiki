@@ -28,3 +28,28 @@ Examples of using Python with other languages:
 * LunaticPython <sup>[16](#f16)</sup>
 	* Allows Python and Lua to intercommunicate
 * A Longer List of Languages that works with Python <sup>[17](#f17)</sup>
+
+---
+
+
+# References
+# References
+<a name="f8">8</a>  : [Programming Paradigms](https://opensource.com/article/19/10/python-programming-paradigms "More On Programming Paradigms")
+<br/>
+<a name="f9">9</a>  : [Passed By `Reference` VS Passed By `Value`](https://www.educative.io/edpresso/pass-by-value-vs-pass-by-reference "More on Passed By Value VS Passed By Reference")
+<br/>
+<a name="f10">10</a>  : [Python: Under The Hood [Variables]](https://www.geeksforgeeks.org/variables-under-the-hood-in-python/ "More on Under The Hood : Variables")
+<br/>
+<a name="f11">11</a>  : [Memory Management](https://towardsdatascience.com/memory-management-in-python-6bea0c8aecc9 "More about Memory Management In Python")
+<br/>
+<a name="f12">12</a>  : [Garbage Collection](https://www.geeksforgeeks.org/garbage-collection-python/ "More about Garbage Collection in Python")
+<br/>
+<a name="f13">13</a> : [Interfacing With Other Languages](https://wiki.python.org/moin/IntegratingPythonWithOtherLanguages "More on languages that can be used with Python")
+<br/>
+<a name="f14">14</a> : [Pyrex](https://wiki.python.org/moin/Pyrex "More on Pyrex")
+<br/>
+<a name='f15'>15</a> : [Jython](https://wiki.python.org/moin/Jython "More on Jython")
+<br/>
+<a name=f16>16</a> : [LunaticPython](http://labix.org/lunatic-python "More on LunaticPython")
+<br/>
+<a name=f17>17</a> : [More on languages Interfacing with Python](https://wiki.python.org/moin/IntegratingPythonWithOtherLanguages "More on languages Intefacingwith Python") 
