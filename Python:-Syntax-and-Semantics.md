@@ -1,10 +1,10 @@
 ## Data Types <sup>[1](#f1)</sup>
-* str   (String)
-* int   (Integer)
-* chr   (character)
-* float (decimal number)
-* list  (list)
-* dict  (dictionary)
+* `str`  (String)
+* `int`   (Integer, whole numbers)
+* `chr`   (character)
+* `float` (decimal number)
+* `list`  (list)
+* `dict`  (dictionary)
 
 ## Operators <sup>[2](#f2)</sup>
 ### Arithmetic Operators 
