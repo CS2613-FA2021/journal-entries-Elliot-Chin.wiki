@@ -1,5 +1,3 @@
-# Syntax and Semantics
-
 ## Data Types <sup>[1](#f1)</sup>
 * str   (String)
 * int   (Integer)
@@ -62,18 +60,6 @@ FORMAT: `typeToCast(valueToBeCasted)`
  variableName = str(1)     # variableName is now type string with the value '1'
  variableName = float(1)   # variableName is now type float with the value '1.0'
 ```
-
-### Printing Type of Variable
-To get the type of the variable, use the keyword `type`
-
-FORMAT: `type(variableTocheck)`
-```Python
- intVariable = 5
- strVariable = 'this is a string'
- print(type(intVariable))  # PRINTS: '<class 'int'>'
- print(type(strVariable))  # PRINTS: '<class 'str'>'
-```
-
 ### Assigning Multiple Variables and Values
 To assign multiple values to multiple variables
 
