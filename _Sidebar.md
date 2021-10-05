@@ -1,4 +1,4 @@
-# Elliot's Wiki
+# [[Elliot's Wiki]](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki)
 
 ## 🐍 [[Python]](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Python:-Home)
 * [Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Python:-Syntax-and-Semantics)
