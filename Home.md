@@ -1,7 +1,7 @@
 # Welcome to the journal-entries-Elliot-Chin wiki!
 
 ## 🐍  [Python][err]
-## 📃  [Javascript][err]
+## 📃  [Javascript](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript:-Home)
 ## 🏸  [Racket][err]
 ## 💹 [Matlab/Octave][err]
 
