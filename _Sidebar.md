@@ -8,21 +8,23 @@
 
 
 ## 📝[[JavaScript]](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript:-Home)
-* [Syntax and Semantics](#) 
-* [Data Structure and Libraries](#)
-* [Supporting Paradigms](#)
-* [Under The Hood](#)
+* [Syntax and Semantics][err]
+* [Data Structure and Libraries][err]
+* [Supporting Paradigms][err]
+* [Under The Hood][err]
 
 
-## 🏸[[Racket]](#)
-* [Syntax and Semantics](#)
-* [Data Structure and Libraries](#)
-* [Supporting Paradigms](#)
-* [Under The Hood](#)
+## 🏸[[Racket]][err]
+* [Syntax and Semantics][err]
+* [Data Structure and Libraries][err]
+* [Supporting Paradigms][err]
+* [Under The Hood][err]
 
 
-## 💹 [[Matlab / Octave]](#)
-* [Syntax and Semantics](#)
-* [Data Structure and Libraries](#)
-* [Supporting Paradigms](#)
-* [Under The Hood](#)
+## 💹 [[Matlab / Octave]][err]
+* [Syntax and Semantics][err]
+* [Data Structure and Libraries][err]
+* [Supporting Paradigms][err]
+* [Under The Hood][err]
+
+[err]: https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Page-Not-Found
