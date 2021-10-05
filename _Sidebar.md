@@ -1,11 +1,28 @@
-# CS2613 Elliot's Wiki
+# Elliot's Wiki
 
-## Python
+## 🐍 Python
 * Syntax and Semantics
-  * Test 1
+* Data Structure and Libraries
+* Supporting Paradigms
+* Under The Hood
 
-## JavaScript
 
-## Racket
+## 📝JavaScript
+* Syntax and Semantics
+* Data Structure and Libraries
+* Supporting Paradigms
+* Under The Hood
 
-## Matlab / Octave
+
+## 🏸 Racket
+* Syntax and Semantics
+* Data Structure and Libraries
+* Supporting Paradigms
+* Under The Hood
+
+
+## 💹 Matlab / Octave
+* Syntax and Semantics
+* Data Structure and Libraries
+* Supporting Paradigms
+* Under The Hood
