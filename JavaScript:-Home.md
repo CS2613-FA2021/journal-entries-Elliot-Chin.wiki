@@ -1,0 +1,24 @@
+# 📝 Introduction 
+
+JavaScript is a type of interpreted scripting language. It is commonly used in developing webpages, but there are many non-browser uses for it too. This language can be used for both client-side and server-side developments <sup>[1](#f1)</sup>. 
+
+* Client-Side
+	* On the client side, JavaScript provides objects for a browser to control its Document Object Model (DOM). It has an extensive library - ReactJS, AngularJS, etc. - that allows users HTML forms to respond to user events. 
+
+* Server-Side
+	* On the server side, JavaScript provides objects to run JavaScript on the server. It allows applications to communicate with a database, performing modifications on a server. Currently the most popular framework is known as Node.js <sup>[2](#f2)</sup>.
+
+# Table of Content
+### :link: [Syntax and Semantics](#)
+### :link: [Data Structures and Libraries](#)
+### :link: [Supporting Paradigms](#)
+### :link: [Under The Hood](#)
+
+
+
+# References
+<a name="f1">1</a>  : [Introduction to JavaScript](https://www.geeksforgeeks.org/introduction-to-javascript/ "More On JavaScript")
+<br/>
+
+<a name ="f2">2</a> : [Node.js](https://nodejs.org/en/about/)
+<br/>
