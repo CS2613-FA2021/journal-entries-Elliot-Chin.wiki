@@ -1,4 +1,4 @@
-## Programming  Paradigms
+# Programming  Paradigms
 Javascript supports both object-oriented programming with first-class functions as well as functional programming. 
 
 ### Object-Oriented Programming Paradigm (OOP)
