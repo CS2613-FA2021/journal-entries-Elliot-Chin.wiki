@@ -1,7 +1,7 @@
 # Programming  Paradigms
 Javascript supports both object-oriented programming with first-class functions as well as functional programming. 
 
-### Object-Oriented Programming Paradigm (OOP)
+## Object-Oriented Programming Paradigm (OOP)
 An object is considered to be an instance which contains both data and methods to modify the data. JavaScript supports a special kind of OOP known as prototypal inheritance.
 
 ### Prototypal Inheritance <sup>[1](#f1)</sup>
@@ -46,7 +46,7 @@ let  Employee = {
 Employee.scream(); //this will print 'John is screaming'
 ```
 
-### Functional Programming <sup>[2](#f2)</sup>
+## Functional Programming <sup>[2](#f2)</sup>
 Functional programming paradigm is writing code using functions. These functions will take input which are known as arguments and display the results based on the input. It does not allow mutation of objects. 
 
 ### First-class Functions <sup>[3](#f3)</sup>
