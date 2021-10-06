@@ -50,7 +50,7 @@ Employee.scream(); //this will print 'John is screaming'
 ## Functional Programming <sup>[2](#f2)</sup>
 Functional programming paradigm is writing code using functions. These functions will take input which are known as arguments and display the results based on the input. It does not allow mutation of objects. 
 
-### First-class Functions <sup>[3](#f3)</sup>
+### First-class / Lambda / Anonymous Functions <sup>[3](#f3)</sup>
 First-class functions is when the programming language allows a function to be treated as any other variable, and can be passed as an argument to other functions or returned by another function.
 
 ```JavaScript
