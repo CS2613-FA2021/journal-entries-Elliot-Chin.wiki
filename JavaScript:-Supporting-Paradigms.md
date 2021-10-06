@@ -18,6 +18,7 @@ function ParentClassName (constructor_parameters) {
 	this.functionName = function (new_parameters) {
 		this.variable = new_parameters;
 	}
+}
 function ChildClassName (constructor_parameters, child_parameters) {
 	ParentClassName.call(constructor_parameters);
 	
