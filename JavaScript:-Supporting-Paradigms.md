@@ -126,16 +126,16 @@ console.log(f(n));	// a copy of 10 is passed into the function to be modifed
 /* Example of passing Objects */
 
 function changeName(obj, newName) {
-	obj.name = newName;			// this modifies the 'name' attribute of the object
+	obj.name = newName;	// this modifies the 'name' attribute of the object
 }
 
-var obj = {						// this creates an instance of an object
-	name:"original name",		// this object has a single attribute 
+var obj = {			// this creates an instance of an object
+	name:"original name",	// this object has a single attribute 
 }
 
-console.log(obj.name);			// this prints "original name"
+console.log(obj.name);	        // this prints "original name"
 changeName(obj, "new name");	// this modifes the value of "name"
-console.log(obj.name);			// this prints "new name"
+console.log(obj.name);		// this prints "new name"
 
 
 ```
