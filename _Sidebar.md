@@ -8,7 +8,7 @@
 
 
 ## 📝[[JavaScript]](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript:-Home)
-* [Syntax and Semantics][err]
+* [Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript-:-Syntax-and-Semantics#f3)
 * [Data Structure and Libraries][err]
 * [Supporting Paradigms](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript:-Supporting-Paradigms)
 * [Under The Hood][err]
