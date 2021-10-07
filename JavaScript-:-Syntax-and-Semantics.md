@@ -160,7 +160,7 @@ function sqr(n) {
 <br/>
 <a name = "f#">#</a>: [More on Operators](https://www.w3schools.com/js/js_operators.asp)
 <br/>
-<a name = "f#">#</a>: [More on Fucntions](https://www.w3schools.com/js/js_function_definition.asp)
+<a name = "f#">#</a>: [More on Functions](https://www.w3schools.com/js/js_function_definition.asp)
 
 
 [err]: https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Page-Not-Found
