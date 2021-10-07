@@ -9,7 +9,7 @@ JavaScript is a type of interpreted scripting language. It is commonly used in d
 	* On the server side, JavaScript provides objects to run JavaScript on the server. It allows applications to communicate with a database, performing modifications on a server. Currently the most popular framework is known as Node.js <sup>[2](#f2)</sup>.
 
 # Table of Content
-### :link: [Syntax and Semantics][err]
+### :link: [Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript-:-Syntax-and-Semantics#f3)
 ### :link: [Data Structures and Libraries][err]
 ### :link: [Supporting Paradigms](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript:-Supporting-Paradigms)
 ### :link: [Under The Hood][err]
