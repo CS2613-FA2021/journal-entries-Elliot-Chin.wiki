@@ -6,12 +6,12 @@
 * `Number` : Any numbers between [2^53^ - 1, 2^53^ - 1]
 * `BigInt` : Is another type of number, but when the value exceeds `Number.MAX_INTEGER` 
 * `String` : A sequence of characters and or integers
-* `Symbol` : Returns a `symbol` data type value, often used to add unique property keys <sup>[#](#f#)</sup>
+* `Symbol` : Returns a `symbol` data type value, often used to add unique property keys <sup>[1](#f1)</sup>
 
-### Objects <sup>[#](#f#)</sup>
+### Objects <sup>[2](#f2)</sup>
 Objects in JavaScript can be seen as a collection of data properties. These property values can be of any data type, and can be added and removed. These properties are identified using key values, which can be either a `symbol` or a `String` data type. 
 
-## Variables <sup>[#](#f#)</sup>
+## Variables <sup>[3](#f3)</sup>
 ### Declaring & Initializing a variable 
 To declare a variable, use the keywords `let` or `var` or `const`. 
 
@@ -39,11 +39,11 @@ const FIXED = 2;	//FIXED has a fixed value of 2
 ```
 ---
 # References
-<a name = "f#">#</a> : [More On JavaScript Data Types](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
+<a name = "f1">1</a> : [More On JavaScript Data Types](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
 <br/>
-<a name = "f#">#</a>: [More On Symbol Data Type](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol)
+<a name = "f2">2</a>: [More On Symbol Data Type](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol)
 <br/>
-<a name = "f#">#</a>: [More On Variables](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/Variables)
+<a name = "f3">3</a>: [More On Variables](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/Variables)
 <br/>
 
 
