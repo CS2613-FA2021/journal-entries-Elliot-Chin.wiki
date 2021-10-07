@@ -278,6 +278,36 @@ if (1 > 2 && 2 > 3) { //both conditions need to be true to print "Yes"
 	console.log("No");
 } 
 ```
+
+### Switch Statements
+Similar to if...else statements, but only compares if the given expression `==` the value to check. <br/><br/>
+FORMAT: `switch (expression) : case [toCheck] : body_to_execute] break;`
+```JavaScript
+/* Example of switch statements in JavaScript */
+switch (expression) {
+	case 'To_Check1' : 
+		// do something if expression == 'To_Check1'
+		break;
+	case 'To_Check2' :
+		//do something if expression == 'To_Check2'
+		break;
+	default :
+		//do this if none of the cases are met
+}
+
+/* ---------------------------------------------------------------------- */
+/* Example of switch statement with more than 1 case to match */
+
+switch (expression) {
+	case 'to_check1':
+	case 'to_check2':
+		//do something if expression == 'to_check1' or 'to_check2'
+		break;
+	default:
+		//do this if none of the cases are met
+}
+```
+
 ---
 # References
 <a name = "f#">#</a> : [More On JavaScript Data Types](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
