@@ -38,6 +38,11 @@ Objects in JavaScript can be seen as a collection of data properties. These prop
 * `typeof` : returns the type of the variable
 * `instanceof` : returns a Boolean value depending on whether the object is an instance of an object type 
 
+### Logical Operators
+* `&&` : and
+* `||` : or
+* `!` : not
+
 ### Bitwise Operators
 * `&` : and
 * `|` : or
@@ -48,7 +53,8 @@ Objects in JavaScript can be seen as a collection of data properties. These prop
 * `<<<` : zero fill right shift
 
 ## Comments
-To write a `in-line` comment use `//`. For a comment block use`/**/`.
+### Writing Comments
+To write a `in-line` comment use `//`. For a comment block use`/**/`. <br/><br/>
 FORMAT: `//comment here` or `/* comment here */`
 ```JavaScript
 // This is a comment
@@ -67,11 +73,12 @@ FORMAT: `//comment here` or `/* comment here */`
 
 ## Variables <sup>[#](#f#)</sup>
 ### Declaring & Initializing a variable 
-To declare a variable, use the keywords `let` or `var` or `const`. 
+To declare a variable, use the keywords `let` or `var` or `const`. <br/><br/>
 
 FORMAT: `let variableName;` or `var variableName` 
 
-> :bulb: Hint: If a variable is not initialized the type by default is `undefined`
+> :bulb: Hint: If a variable is not initialized the type by default is `undefined`.  <br/>
+> :bulb: Hint: `;` is optional in Javascript. It will automatically add it at the end when compiling.
 
 ```JavaScript
 /* Example of declaring a variable wth 'let' and 'var' */
@@ -92,7 +99,7 @@ x = 2;				//now x holds the integer 2
 const FIXED = 2;	//FIXED has a fixed value of 2
 ```
 ### Casting Types
-To convert a data type, use the data type to be converted to and wrap it around the value to be converted with parenthesis
+To convert a data type, use the data type to be converted to and wrap it around the value to be converted with parenthesis. <br/><br/>
 FORMAT: `dataTypeToConvertTo(valueToBeConverted)`
 ```JavaScript
 /* Example of converting data type */
@@ -112,7 +119,7 @@ var num = "5" * "2"			//num = 10
 ```
 
 ### Multiple Values
-To assign multiple values to multiple variables
+To assign multiple values to multiple variables. <br/><br/>
 FORMAT : `var [list_of_variables] = [list_of_values]`
 ```JavaScript
 /* Assigning multiple values to multiple variables */
@@ -126,7 +133,7 @@ var [var1, var2, var3] = [1,2,3]
 ```
 
 ### Output
-To print the output to the console you would use `console` and the `log` function.
+To print the output to the console you would use `console` and the `log` function. <br/><br/>
 FOMAT: `console.log( Content Here )`
 
 ```JavaScript
@@ -136,9 +143,9 @@ var toPrint = 5;
 console.log(toPrint); 	// This will print 5 in the terminal
 ```
 
-## Function  <sup>[#](#f#)</sup>
+## Function <sup>[#](#f#)</sup>
 ### Defining a function
-To define a function use the keyword `function` . 
+To define a function use the keyword `function` . <br/><br/>
 FORMAT: `function functionName ( function_param ) { function_body } `
 ```JavaScript
 /* Example of declaring a function */
@@ -148,6 +155,129 @@ function sqr(n) {
 }
 ```
 
+### Anonymous Functions <sup>[#](#f#)</sup>
+Anonymous functions in JavaScript basically means functions without a name. Its often not accessible after its initial creation. 
+> :bulb: HINT: You can assign a function to a variable and call the variable as the function name
+```JavaScript
+/* An example of an anonymous function */
+
+let variableName = function() {
+	console.log("This is an anon function");
+}
+
+variableName(); 	// This will perform the body of the function above
+
+/* ---------------------------------------------------------------------- */
+/* Using anonymous functions as an argument */
+
+/**
+* setTimeout: is a built in function that runs the code after a delay 
+* @param {function} [args1] a function to be executed after delay 
+* @param {Number}   [args2] the delay in ms 
+*/
+/* This will run the body of the anon function after 1 second delay */
+setTimeout (function () {
+	console.log("This is executed after 1 second delay")
+}, 1000);
+
+/* ---------------------------------------------------------------------- */
+/* To immediately execute the function body */
+
+(function() {
+	console.log("Run this function immediately");
+})();		// This will execute the function right away
+```
+
+### Arrow Functions <sup>[#](#f#)</sup>
+Also known as lambda functions in other languages; use the keyword `=>`. <br/><br/>
+FORMAT : `let variableName = (arguments) => function_body_here`
+```JavaScript
+/* Example of using Arrow Functions */
+
+let variableName = () => console.log("Print this");
+variableName();		//this will perform the command above
+
+/* ---------------------------------------------------------------------- */
+/*Example of arrow functions with arguments */
+
+ let sum = (a,b,c) => a+b+c;
+console.log(sum(1,2,3));		 //this will print the sum of 1+2+3 = (6)
+```
+
+### Function Closures <sup>[#](#f#)</sup>
+Encapsulation works differently in JavaScript. To make a variable local (private) it needs to be declared with the keywords `let` | `var` | `const`. If a variable declared within a function does not start with any of those keywords it is considered to be a global variable (public) and can be accessed by other functions. 
+```JavaScript
+/* Example of local variables within functions and outside functions */
+let globalVariable = 1;			//this creates a global variable with value 1
+
+/**
+* This function increases the value of globalVariable
+*/
+function increaseGlobal() {			
+	globalVariable ++;		
+}
+
+/**
+* This creates a local variable with the same name as the global variable
+*/
+function increaseLocal() {
+	let globalVariable = 1;
+	globalVariable ++; //this only increases the count locally
+	console.log("This is the local variable within the function : " + globalVariable);
+}
+
+function globalVariableFunction() {
+	anotherGlobalVariable = 1;	//this creates a global variable
+}
+	
+anotherGlobalVariable++;		//this increases the count of the global variable
+
+/**
+* This prints the values within the 2 global variables
+*/
+function getCount() {
+	console.log(globalVariable);
+	console.log(anotherGlobalVariable);
+}
+```
+
+## Conditional Statements 
+Depending on the conditions given, it will make a decision on which body of code to perform
+### If...Else Statements
+If the condition is met it will execute the code within the `if` body else it will execute the body of the `else` statement.
+<br/><br/>
+FORMAT: `if (condition_is_true)  { perform_body} else {perform_this_instead}` <br/><br/>
+FORMAT: `condition_true_or_false ? do_this_if_true : do_this_if_false`
+```JavaScript
+/* Example of conditional statements */
+if (1 > 2) {			// if 1 > 2, it will print yes, else it will print no
+	console.log("Yes");
+} else {
+	console.log("No");
+}
+
+/* ---------------------------------------------------------------------- */
+/* Example of multiple if and else statements */
+
+if (1 > 2) {			//if this statement is true, it prints "yes" and stop
+	console.log("Yes");
+} else if (2 > 3) {		//else if this statement is true, it prints "Also yes" and stops
+	console.log("Also yes");
+} else {				//else it will just print "No"
+	console.log("No");
+}
+```
+Conditional statements with more than 1 condition using the `logical operators`.  <br/><br/>
+FORMAT: `if (condition1 && condition2) { execute body } else {execute body}`
+```JavaScript
+/* Example of conditional statement with more than 1 condition */
+
+if (1 > 2 && 2 > 3) { //both conditions need to be true to print "Yes"
+	console.log("Yes");
+} else {
+	console.log("No");
+} 
+```
 ---
 # References
 <a name = "f#">#</a> : [More On JavaScript Data Types](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
@@ -161,6 +291,9 @@ function sqr(n) {
 <a name = "f#">#</a>: [More on Operators](https://www.w3schools.com/js/js_operators.asp)
 <br/>
 <a name = "f#">#</a>: [More on Functions](https://www.w3schools.com/js/js_function_definition.asp)
-
+<br/>
+<a name = "f#">#</a>: [More on Anonymous Functions](https://www.javascripttutorial.net/javascript-anonymous-functions/)
+<br/>
+<a name = "f#">#</a>: [More on Anonymous Functions](https://www.w3schools.com/js/js_function_closures.asp)
 
 [err]: https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Page-Not-Found
