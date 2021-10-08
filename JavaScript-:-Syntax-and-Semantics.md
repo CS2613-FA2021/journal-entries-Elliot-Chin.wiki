@@ -313,11 +313,42 @@ switch (expression) {
 To execute a statement multiple times.
 <br/>
 FORMAT : `for (initial_expression; conditional_expression; incremental_expression) {loop body}`
+<br/>
+For...In Loops : to print all the properties within an object 
+<br/>
+FORMAT : `for (variable in object) {loop body}`
+<br/>
+For...Of Loops : to print all the items within a iterable object
+<br/>
+FORMAT : `for (variable of object) {loop body}`
 ```JavaScript
 /* Example of using a for loop */
 
-for (int i = 0; i < 10; i++) {
+for (let i = 0; i < 10; i++) {
 	console.log(i);		// This loop will print 0-9
+}
+
+/* ---------------------------------------------------------------------- */
+/* Example of for (variable) in object */
+
+let result = '';		// An empty variable
+
+for (let i in object) {
+	result += obj[i] + '<br>';	// Adds each property of object to result and adds a new line `<br>` after it 
+}
+
+/* ---------------------------------------------------------------------- */
+/* Example of for (variable) of object */
+
+const array = [2,3,4];		// An array with the values of 2,3,4
+array.Property = 'additional Property' // Adding a property to the array
+
+for (let i of array) {		// This will print the property value of the array
+	console.log (i);		// This will print each number in array
+}
+
+for (let i in array) {		// This will print each property name of the array
+	console.log (i);		// This will print the index, then the property name
 }
 ```
 
@@ -371,7 +402,51 @@ breakLoop:
 ```
 
 
-## Arrays
+## Arrays <sup>[#](#f#)</sup>
+### Arrays
+A list or sequence of data.
+<br/>
+FORMAT: `const arrayName = [data];`
+```JavaScript
+/* Example of declaring an array and looping through it */
+const array = [1,2,3,4,5]	// Declaration of an array
+
+for (let a of array) {
+	console.log (a);		// Prints each element in the array
+}
+```
+
+### Looping Through Arrays
+Another way to loop through an array would be to use `arrayName.forEach()` and can apply a function to them.
+<br/>
+FORMAT: `Array.forEach (functionName)`
+```JavaScript
+/* Example of using `forEach` */
+
+const array = [1,2,3,4];	// Declaring an array
+
+function sum (n) {			// The function to perform on the array
+	console.log(n * 2);		// This will print 2,4,6,8
+}
+``` 
+### Adding to an array
+To add an element to an array use `push (new_element)`
+<br/>
+FORMAT: `array.push (new_element)`
+```JavaScript
+/* Example of adding to an array */
+
+const array = [1,2,3,4]	// Declaring an array
+
+array.push (5);			// Adds 5 to the array
+
+/* ---------------------------------------------------------------------- */
+/* Adding to a specified location in the array */
+
+array[7] = 10;			// Array at index 7 will be value 10
+						// All other indexes between 0-6 that are not filled will have type 'undefined'
+```
+
 ---
 # References
 <a name = "f#">#</a> : [More On JavaScript Data Types](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
@@ -391,5 +466,7 @@ breakLoop:
 <a name = "f#">#</a>: [More on Anonymous Functions](https://www.w3schools.com/js/js_function_closures.asp)
 <br/>
 <a name ="f#">#</a>: [More On Labels](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/label)
+<br/>
+<a name ="f#">#</a>: [More On Arrays](https://www.w3schools.com/js/js_arrays.asp)
 
 [err]: https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Page-Not-Found
