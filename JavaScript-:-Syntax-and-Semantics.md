@@ -311,15 +311,15 @@ switch (expression) {
 ## Loops
 ### For Loops
 To execute a statement multiple times.
-<br/>
+<br/><br/>
 FORMAT : `for (initial_expression; conditional_expression; incremental_expression) {loop body}`
-<br/>
+<br/><br/>
 For...In Loops : to print all the properties within an object 
-<br/>
+<br/><br/>
 FORMAT : `for (variable in object) {loop body}`
-<br/>
+<br/><br/>
 For...Of Loops : to print all the items within a iterable object
-<br/>
+<br/><br/>
 FORMAT : `for (variable of object) {loop body}`
 ```JavaScript
 /* Example of using a for loop */
@@ -354,7 +354,7 @@ for (let i in array) {		// This will print each property name of the array
 
 ### While Loops
 To execute a statement multiple times.
-<br/>
+<br/><br/>
 FORMAT : `while (condition_is_true) {loop body}`
 ```JavaScript
 /* Example of while loops */
@@ -365,7 +365,7 @@ while (true) {
 
 ### Do...While Loops
 To execute a statement once, then keep doing it while the condition is true.
-<br/>
+<br/><br/>
 FORMAT : `do {loop body} while (condition);`
 ```JavaScript
 /* Example of Do...While loops */
@@ -376,7 +376,7 @@ do {
 
 ### Labeled Statements <sup>[#](#f#)</sup>
 An identifier that lets you refer to it elsewhere in the program (usually used with loops). 
-<br/>
+<br/><br/>
 FORMAT: `labelName : statement`
 ```JavaScript
 /* Example of using a label */
@@ -405,7 +405,7 @@ breakLoop:
 ## Arrays <sup>[#](#f#)</sup>
 ### Arrays
 A list or sequence of data.
-<br/>
+<br/><br/>
 FORMAT: `const arrayName = [data];`
 ```JavaScript
 /* Example of declaring an array and looping through it */
@@ -418,7 +418,7 @@ for (let a of array) {
 
 ### Looping Through Arrays
 Another way to loop through an array would be to use `arrayName.forEach()` and can apply a function to them.
-<br/>
+<br/><br/>
 FORMAT: `Array.forEach (functionName)`
 ```JavaScript
 /* Example of using `forEach` */
@@ -431,7 +431,7 @@ function sum (n) {			// The function to perform on the array
 ``` 
 ### Adding to an array
 To add an element to an array use `push (new_element)`
-<br/>
+<br/><br/>
 FORMAT: `array.push (new_element)`
 ```JavaScript
 /* Example of adding to an array */
