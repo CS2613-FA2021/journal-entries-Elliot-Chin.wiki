@@ -268,7 +268,7 @@ if (1 > 2) {			//if this statement is true, it prints "yes" and stop
 }
 ```
 Conditional statements with more than 1 condition using the `logical operators`.  <br/><br/>
-FORMAT: `if (condition1 && condition2) { execute body } else {execute body}`
+FORMAT: `if (condition1 && condition2) {execute body } else {execute body}`
 ```JavaScript
 /* Example of conditional statement with more than 1 condition */
 
@@ -280,7 +280,7 @@ if (1 > 2 && 2 > 3) { //both conditions need to be true to print "Yes"
 ```
 
 ### Switch Statements
-Similar to if...else statements, but only compares if the given expression `==` the value to check. <br/><br/>
+Similar to if...else statements, but only compares if the given expression`==` the value to check. <br/><br/>
 FORMAT: `switch (expression) : case [toCheck] : body_to_execute] break;`
 ```JavaScript
 /* Example of switch statements in JavaScript */
@@ -308,6 +308,70 @@ switch (expression) {
 }
 ```
 
+## Loops
+### For Loops
+To execute a statement multiple times.
+<br/>
+FORMAT : `for (initial_expression; conditional_expression; incremental_expression) {loop body}`
+```JavaScript
+/* Example of using a for loop */
+
+for (int i = 0; i < 10; i++) {
+	console.log(i);		// This loop will print 0-9
+}
+```
+
+### While Loops
+To execute a statement multiple times.
+<br/>
+FORMAT : `while (condition_is_true) {loop body}`
+```JavaScript
+/* Example of while loops */
+while (true) {
+	console.log ("This will keep running");	// This will keep looping
+}
+```
+
+### Do...While Loops
+To execute a statement once, then keep doing it while the condition is true.
+<br/>
+FORMAT : `do {loop body} while (condition);`
+```JavaScript
+/* Example of Do...While loops */
+do {
+	console.log ("Keep Looping");	// This loop will keep looping
+} while (true);
+```
+
+### Labeled Statements <sup>[#](#f#)</sup>
+An identifier that lets you refer to it elsewhere in the program (usually used with loops). 
+<br/>
+FORMAT: `labelName : statement`
+```JavaScript
+/* Example of using a label */
+loop1:	// This is the label with the name 'loop1'
+	while (true) {
+		console.log ("Keep Printing");	//this will keep printing when called 
+	}
+/* ---------------------------------------------------------------------- */
+/* Example of using labels with loops */
+
+let i = 0;
+
+breakLoop: 
+	while (true) {						// outer loop will keep running
+		console.log ("Print this");
+		while (true) {					// inner loop keeps running until i == 5
+			i++;
+			if (i == 5) {				// if i == 5, break the outer loop
+				break breakLoop;		//breaking the outer loop = breaking both loops
+			}
+		}
+	}
+```
+
+
+## Arrays
 ---
 # References
 <a name = "f#">#</a> : [More On JavaScript Data Types](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
@@ -325,5 +389,7 @@ switch (expression) {
 <a name = "f#">#</a>: [More on Anonymous Functions](https://www.javascripttutorial.net/javascript-anonymous-functions/)
 <br/>
 <a name = "f#">#</a>: [More on Anonymous Functions](https://www.w3schools.com/js/js_function_closures.asp)
+<br/>
+<a name ="f#">#</a>: [More On Labels](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/label)
 
 [err]: https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Page-Not-Found
