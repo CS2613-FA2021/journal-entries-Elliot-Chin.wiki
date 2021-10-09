@@ -129,6 +129,3 @@ function getCount() {
 <br/>
 <a name = "f#">#</a>: [More on Function Closures](https://www.w3schools.com/js/js_function_closures.asp)
 <br/>
-Under The Hood
-Prototypal Inheritance #
-Prototypal inheritance is the ability to have an object without a class. This type of inheritance is known as prototypal delegation. It also allows objects to refer to other objects properties, and add new properties to objects through the constructor
