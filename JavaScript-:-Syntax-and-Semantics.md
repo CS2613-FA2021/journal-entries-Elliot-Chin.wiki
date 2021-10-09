@@ -10,9 +10,6 @@ Data types in JavaScript are dynamic, meaning each variable can hold different d
 * `String` : A sequence of characters and or integers
 * `Symbol` : Returns a `symbol` data type value, often used to add unique property keys <sup>[1](#f1)</sup>
 
-### Objects <sup>[#](#f#)</sup>
-Objects in JavaScript can be seen as a collection of data properties. These property values can be of any data type, and can be added and removed. These properties are identified using key values, which can be either a `symbol` or a `String` data type. 
-
 ## Operators
 
 ### Arithmetic Operators
