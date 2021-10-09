@@ -204,43 +204,6 @@ variableName();		//this will perform the command above
 console.log(sum(1,2,3));		 //this will print the sum of 1+2+3 = (6)
 ```
 
-### Function Closures <sup>[#](#f#)</sup>
-Encapsulation works differently in JavaScript. To make a variable local (private) it needs to be declared with the keywords `let` | `var` | `const`. If a variable declared within a function does not start with any of those keywords it is considered to be a global variable (public) and can be accessed by other functions. 
-```JavaScript
-/* Example of local variables within functions and outside functions */
-let globalVariable = 1;			//this creates a global variable with value 1
-
-/**
-* This function increases the value of globalVariable
-*/
-function increaseGlobal() {			
-	globalVariable ++;		
-}
-
-/**
-* This creates a local variable with the same name as the global variable
-*/
-function increaseLocal() {
-	let globalVariable = 1;
-	globalVariable ++; //this only increases the count locally
-	console.log("This is the local variable within the function : " + globalVariable);
-}
-
-function globalVariableFunction() {
-	anotherGlobalVariable = 1;	//this creates a global variable
-}
-	
-anotherGlobalVariable++;		//this increases the count of the global variable
-
-/**
-* This prints the values within the 2 global variables
-*/
-function getCount() {
-	console.log(globalVariable);
-	console.log(anotherGlobalVariable);
-}
-```
-
 ## Conditional Statements 
 Depending on the conditions given, it will make a decision on which body of code to perform
 ### If...Else Statements
@@ -401,10 +364,9 @@ breakLoop:
 	}
 ```
 
-
 ## Arrays <sup>[#](#f#)</sup>
 ### Arrays
-A list or sequence of data.
+A list or sequence of data. to create an array, use the variable name followed by the assign symbol and `[]`.
 <br/><br/>
 FORMAT: `const arrayName = [data];`
 ```JavaScript
@@ -462,8 +424,6 @@ array[7] = 10;			// Array at index 7 will be value 10
 <a name = "f#">#</a>: [More on Functions](https://www.w3schools.com/js/js_function_definition.asp)
 <br/>
 <a name = "f#">#</a>: [More on Anonymous Functions](https://www.javascripttutorial.net/javascript-anonymous-functions/)
-<br/>
-<a name = "f#">#</a>: [More on Anonymous Functions](https://www.w3schools.com/js/js_function_closures.asp)
 <br/>
 <a name ="f#">#</a>: [More On Labels](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/label)
 <br/>
