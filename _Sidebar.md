@@ -11,8 +11,7 @@
 * [Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript-:-Syntax-and-Semantics)
 * [Data Structure and Libraries][err]
 * [Supporting Paradigms](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript:-Supporting-Paradigms)
-* [Under The Hood][err]
-
+* [Under The Hood](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript-:-Under-The-Hood)
 
 ## 🏸[[Racket]][err]
 * [Syntax and Semantics][err]
