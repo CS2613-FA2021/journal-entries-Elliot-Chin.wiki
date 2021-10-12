@@ -1,4 +1,4 @@
-## Data Types 
+## Data Types <sup>[1](#f1)</sup> 
 Data types in JavaScript are dynamic, meaning each variable can hold different data types. 
 
 ### Primitive Type
@@ -8,7 +8,7 @@ Data types in JavaScript are dynamic, meaning each variable can hold different d
 * `Number` : Any numbers between [2^53^ - 1, 2^53^ - 1]
 * `BigInt` : Is another type of number, but when the value exceeds `Number.MAX_INTEGER` 
 * `String` : A sequence of characters and or integers
-* `Symbol` : Returns a `symbol` data type value, often used to add unique property keys <sup>[1](#f1)</sup>
+* `Symbol` : Returns a `symbol` data type value, often used to add unique property keys <sup>[2](#f2)</sup> 
 
 ## Operators
 
@@ -29,7 +29,7 @@ Data types in JavaScript are dynamic, meaning each variable can hold different d
 * `!===` : not equal value or data type
 
 ### Ternary Operator
-* `?` : used in conditional statements <sup>[#](#f#)</sup>
+* `?` : used in conditional statements <sup>[3](#f3)</sup>
 
 ### Type Operators
 * `typeof` : returns the type of the variable
@@ -68,7 +68,7 @@ FORMAT: `//comment here` or `/* comment here */`
 ```
 
 
-## Variables <sup>[#](#f#)</sup>
+## Variables <sup>[4](#f4)</sup>
 ### Declaring & Initializing a variable 
 To declare a variable, use the keywords `let` or `var` or `const`. <br/><br/>
 
@@ -140,7 +140,7 @@ var toPrint = 5;
 console.log(toPrint); 	// This will print 5 in the terminal
 ```
 
-## Function <sup>[#](#f#)</sup>
+## Function <sup>[5](#f5)</sup>
 ### Defining a function
 To define a function use the keyword `function` . <br/><br/>
 FORMAT: `function functionName ( function_param ) { function_body } `
@@ -152,7 +152,7 @@ function sqr(n) {
 }
 ```
 
-### Anonymous Functions <sup>[#](#f#)</sup>
+### Anonymous Functions <sup>[6](#f6)</sup>
 Anonymous functions in JavaScript basically means functions without a name. Its often not accessible after its initial creation. 
 > :bulb: HINT: You can assign a function to a variable and call the variable as the function name
 ```JavaScript
@@ -185,7 +185,7 @@ setTimeout (function () {
 })();		// This will execute the function right away
 ```
 
-### Arrow Functions <sup>[#](#f#)</sup>
+### Arrow Functions <sup>[7](#f7)</sup>
 Also known as lambda functions in other languages; use the keyword `=>`. <br/><br/>
 FORMAT : `let variableName = (arguments) => function_body_here`
 ```JavaScript
@@ -334,7 +334,7 @@ do {
 } while (true);
 ```
 
-### Labeled Statements <sup>[#](#f#)</sup>
+### Labeled Statements <sup>[8](#f8)</sup>
 An identifier that lets you refer to it elsewhere in the program (usually used with loops). 
 <br/><br/>
 FORMAT: `labelName : statement`
@@ -361,7 +361,7 @@ breakLoop:
 	}
 ```
 
-## Arrays <sup>[#](#f#)</sup>
+## Arrays <sup>[9](#f9)</sup>
 ### Arrays
 A list or sequence of data. to create an array, use the variable name followed by the assign symbol and `[]`.
 <br/><br/>
@@ -408,22 +408,22 @@ array[7] = 10;			// Array at index 7 will be value 10
 
 ---
 # References
-<a name = "f#">#</a> : [More On JavaScript Data Types](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
+<a name = "f1">1</a> : [More On JavaScript Data Types](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
 <br/>
-<a name = "f#">#</a>: [More On Symbol Data Type](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol)
+<a name = "f2">2</a>: [More On Symbol Data Type](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol)
 <br/>
-<a name = "f#">#</a>: [More On Variables](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/Variables)
+<a name = "f3">3</a>: [More On Variables](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/Variables)
 <br/>
-<a name = "f#">#</a>: [More on Ternary Operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_Operator)
+<a name = "f4">4</a>: [More on Ternary Operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_Operator)
 <br/>
-<a name = "f#">#</a>: [More on Operators](https://www.w3schools.com/js/js_operators.asp)
+<a name = "f5">5</a>: [More on Operators](https://www.w3schools.com/js/js_operators.asp)
 <br/>
-<a name = "f#">#</a>: [More on Functions](https://www.w3schools.com/js/js_function_definition.asp)
+<a name = "f6">6</a>: [More on Functions](https://www.w3schools.com/js/js_function_definition.asp)
 <br/>
-<a name = "f#">#</a>: [More on Anonymous Functions](https://www.javascripttutorial.net/javascript-anonymous-functions/)
+<a name = "f7">7</a>: [More on Anonymous Functions](https://www.javascripttutorial.net/javascript-anonymous-functions/)
 <br/>
-<a name ="f#">#</a>: [More On Labels](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/label)
+<a name ="f8">8</a>: [More On Labels](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/label)
 <br/>
-<a name ="f#">#</a>: [More On Arrays](https://www.w3schools.com/js/js_arrays.asp)
+<a name ="f9">9</a>: [More On Arrays](https://www.w3schools.com/js/js_arrays.asp)
 
 [err]: https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Page-Not-Found
