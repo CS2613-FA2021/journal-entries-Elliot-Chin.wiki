@@ -285,30 +285,30 @@ FORMAT : `for (variable of object) {loop body}`
 /* Example of using a for loop */
 
 for (let i = 0; i < 10; i++) {
-	console.log(i);		// This loop will print 0-9
+	console.log(i);		   // This loop will print 0-9
 }
 
 /* ---------------------------------------------------------------------- */
 /* Example of for (variable) in object */
 
-let result = '';		// An empty variable
+let result = '';		   // An empty variable
 
 for (let i in object) {
-	result += obj[i] + '<br>';	// Adds each property of object to result and adds a new line `<br>` after it 
+	result += obj[i] + '<br>'; // Adds each property of object to result and adds a new line `<br>` after it 
 }
 
 /* ---------------------------------------------------------------------- */
 /* Example of for (variable) of object */
 
-const array = [2,3,4];		// An array with the values of 2,3,4
+const array = [2,3,4];		       // An array with the values of 2,3,4
 array.Property = 'additional Property' // Adding a property to the array
 
-for (let i of array) {		// This will print the property value of the array
-	console.log (i);		// This will print each number in array
+for (let i of array) {		       // This will print the property value of the array
+	console.log (i);	       // This will print each number in array
 }
 
-for (let i in array) {		// This will print each property name of the array
-	console.log (i);		// This will print the index, then the property name
+for (let i in array) {		       // This will print each property name of the array
+	console.log (i);	       // This will print the index, then the property name
 }
 ```
 
@@ -382,7 +382,7 @@ FORMAT: `Array.forEach (functionName)`
 ```JavaScript
 /* Example of using `forEach` */
 
-const array = [1,2,3,4];	// Declaring an array
+const array = [1,2,3,4];	        // Declaring an array
 
 function sum (n) {			// The function to perform on the array
 	console.log(n * 2);		// This will print 2,4,6,8
@@ -403,7 +403,7 @@ array.push (5);			// Adds 5 to the array
 /* Adding to a specified location in the array */
 
 array[7] = 10;			// Array at index 7 will be value 10
-						// All other indexes between 0-6 that are not filled will have type 'undefined'
+			        // All other indexes between 0-6 that are not filled will have type 'undefined'
 ```
 
 ---
