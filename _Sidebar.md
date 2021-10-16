@@ -9,7 +9,7 @@
 
 ## 📝[[JavaScript]](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript:-Home)
 * [Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript-:-Syntax-and-Semantics)
-* [Data Structure and Libraries][err]
+* [Data Structure and Libraries](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript-:-Data-Structures-and-Libraries)
 * [Supporting Paradigms](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript:-Supporting-Paradigms)
 * [Under The Hood](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript-:-Under-The-Hood)
 
