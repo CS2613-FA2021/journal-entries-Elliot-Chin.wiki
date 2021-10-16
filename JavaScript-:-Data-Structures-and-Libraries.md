@@ -30,9 +30,7 @@ Use JavaScript text in the HTML file within the `<script>` tags.
 ```
 
 ### React.js <sup>[#](#f#)</sup>
-It is a tool created by Facebook. It is a User Interface (UI) library, for users to build UIs using JS to make a webpage more interactive. 
-<br>
-React elements are built around a single HTML element. 
+It is a tool created by Facebook. It is a User Interface (UI) library, for users to build UIs using JS to make a webpage more interactive. React elements are built around a single HTML element. 
 
 > :bulb: Hint: React Elements are Immutable. To change an element you need to render the new element each time. 
 
@@ -52,9 +50,9 @@ the div above with the new text of "Hello {name} <-- insert name"
 and since it has the <h1> tags it will be bold
 -->
 <script type="text/babel">
-        const name = "name";
-        ReactDOM.render(
-	        <h1>Hello {name} </h1>, document.getElementById("example"));
+const name = "name";
+ReactDOM.render(
+	<h1>Hello {name} </h1>, document.getElementById("example"));
 </script>
 
 <!-- Another way to render components -->
