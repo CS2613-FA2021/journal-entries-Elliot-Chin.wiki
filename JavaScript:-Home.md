@@ -10,7 +10,7 @@ JavaScript is a type of interpreted scripting language. It is commonly used in d
 
 # Table of Content
 ### :link: [Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript-:-Syntax-and-Semantics)
-### :link: [Data Structures and Libraries][err]
+### :link: [Data Structures and Libraries](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript-:-Data-Structures-and-Libraries)
 ### :link: [Supporting Paradigms](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript:-Supporting-Paradigms)
 ### :link: [Under The Hood](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript-:-Under-The-Hood)
 
