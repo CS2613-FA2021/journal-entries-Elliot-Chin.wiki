@@ -52,9 +52,9 @@ the div above with the new text of "Hello {name} <-- insert name"
 and since it has the <h1> tags it will be bold
 -->
 <script type="text/babel">
-const name = "name";
-ReactDOM.render(
-	<h1>Hello {name} </h1>, document.getElementById("example"));
+        const name = "name";
+        ReactDOM.render(
+	        <h1>Hello {name} </h1>, document.getElementById("example"));
 </script>
 
 <!-- Another way to render components -->
