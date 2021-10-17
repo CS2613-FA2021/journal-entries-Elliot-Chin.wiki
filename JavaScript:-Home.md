@@ -13,7 +13,7 @@ JavaScript is a type of interpreted scripting language. It is commonly used in d
 Just like Python, JavaScript is a popular language used by many people, especially in web based applications. Although JavaScript looks and feels similar to Java - another popular programming language, the syntax of JavaScript varies from other programming languages. Even though JavaScript is a Object Oriented Language, it does not follow the traditional ways of OOP language. It still depends on prototype chaining, making the language confusing to novice programmers.
 <p/>   
 
-# Table of Content
+# 📑 Table of Content
 ### :link: [Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript-:-Syntax-and-Semantics)
 ### :link: [Data Structures and Libraries](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript-:-Data-Structures-and-Libraries)
 ### :link: [Supporting Paradigms](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript:-Supporting-Paradigms)
