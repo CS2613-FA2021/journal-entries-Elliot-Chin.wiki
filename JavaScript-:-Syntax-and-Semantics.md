@@ -410,20 +410,28 @@ array[7] = 10;			// Array at index 7 will be value 10
 # References
 <a name = "f1">1</a> : [More On JavaScript Data Types](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
 <br/>
+
 <a name = "f2">2</a>: [More On Symbol Data Type](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol)
 <br/>
+
 <a name = "f3">3</a>: [More On Variables](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/Variables)
 <br/>
+
 <a name = "f4">4</a>: [More on Ternary Operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_Operator)
 <br/>
+
 <a name = "f5">5</a>: [More on Operators](https://www.w3schools.com/js/js_operators.asp)
 <br/>
+
 <a name = "f6">6</a>: [More on Functions](https://www.w3schools.com/js/js_function_definition.asp)
 <br/>
+
 <a name = "f7">7</a>: [More on Anonymous Functions](https://www.javascripttutorial.net/javascript-anonymous-functions/)
 <br/>
+
 <a name ="f8">8</a>: [More On Labels](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/label)
 <br/>
+
 <a name ="f9">9</a>: [More On Arrays](https://www.w3schools.com/js/js_arrays.asp)
 
 [err]: https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Page-Not-Found
