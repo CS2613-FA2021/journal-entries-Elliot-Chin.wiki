@@ -73,10 +73,14 @@ Not to be confused with Angular.js <sup>[5](#f5)</sup>, which is a JavaScript fr
 # References
 <a name = "f1">1</a> : [Document Object Model](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction "More on Document Object Model")
 <br>
+
 <a name = "f2">2</a> : [React.js](https://www.w3schools.com/whatis/whatis_react.asp "More on React JS")
 <br>
+
 <a name = "f3">3</a> : [Babel](https://babeljs.io/docs/en/ "More on Babel")
 <br>
+
 <a name = "f4">4</a> : [Node JS](https://nodejs.org/en/about/ "More on Node JS")
 <br>
+
 <a name = "f5">5</a> : [Angular JS](https://docs.angularjs.org/guide/introduction "More on Angular JS")
