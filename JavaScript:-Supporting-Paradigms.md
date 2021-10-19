@@ -7,7 +7,11 @@ An object is considered to be an instance which contains both data and methods t
 ### Functional Programming <sup>[2](#f2)</sup>
 Functional programming paradigm is writing code using functions. These functions will take input which are known as arguments and display the results based on the input. It does not allow mutation of objects. 
 
-## Pass By Reference || Pass By Value <sup>[3](#f3)</sup>
+### Procedural Programming Paradigm <sup>[3](#f3)</sup>
+
+This is a subtype of imperative programming, which executes structured statements as procedures (also known as functions). JavaScript allows the creation of code in logical blocks, consisting of groups of instructions, and can be invoked from other places in the code.
+
+## Pass By Reference || Pass By Value <sup>[4](#f4)</sup>
 > :bulb: When a function is called, all the arguments within a function are either passed by value or passed by reference. 
 
 **Terminology**
@@ -22,7 +26,7 @@ Functional programming paradigm is writing code using functions. These functions
 **Pass By Reference**
 * When a reference to the same argument is passed from the `callee` to the `caller`. Values that are modified in the `callee` will affect the values in the `caller` as they both references the same address in memory.
 
-In JavaScript all arguments are always passed by value <sup>[3](#f#)</sup>. It will copy the values from the passing variable into the arguments within the function. Changes made to the value within the function will not affect the variables that were passed in. 
+In JavaScript all arguments are always passed by value <sup>[4](#f4)</sup>. It will copy the values from the passing variable into the arguments within the function. Changes made to the value within the function will not affect the variables that were passed in. 
 
 ```JavaScript
 /* Example of passing Primitive Type values */
@@ -64,6 +68,9 @@ console.log(obj.name);			// this prints "new name"
 <a name="f2">2</a>  : [Functional Programming](https://blog.bitsrc.io/functional-programming-in-javascript-how-and-why-94e7a97343b "More On JavaScript Functional Programming")
 <br/>
 
-<a name = "f3">3</a> : [JavaScript Pass By Value](https://www.javascripttutorial.net/javascript-pass-by-value/ "More on Pass By Value")
+<a name = "f4">4</a> : [Procedural Programming](https://deepsource.io/glossary/procedural-programming/ "More on Procedural Programming")
+<br>
+
+<a name = "f4">4</a> : [JavaScript Pass By Value](https://www.javascripttutorial.net/javascript-pass-by-value/ "More on Pass By Value")
 
 [err]: https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Page-Not-Found
