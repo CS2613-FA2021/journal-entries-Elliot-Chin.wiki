@@ -1,8 +1,6 @@
-JavaScript Wiki : Under The Hood
-JavaScript Wiki : Under The Hood
 # Under The Hood
 
-## Prototypal Inheritance <sup>[#](#f#)</sup>
+## Prototypal Inheritance <sup>[1](#f1)</sup>
 
 Prototypal inheritance is the ability to have an object without a class. This type of inheritance is known as prototypal delegation. It also allows objects to refer to other objects properties, and add new properties to objects through the constructor 
 
@@ -43,7 +41,7 @@ let  Employee = {
 
 Employee.scream(); //this will print 'John is screaming'
 ```
-## First-class Functions <sup>[#](#f#)</sup>
+## First-class Functions <sup>[2](#f2)</sup>
 First-class functions is when the programming language allows a function to be treated as any other variable, and can be passed as an argument to other functions or returned by another function.
 
 ```JavaScript
@@ -84,7 +82,7 @@ const variable = func1();
 variable(); //this will execute code in the body of the function in func1
 ```
 
-## Function Closures <sup>[#](#f#)</sup>
+## Function Closures <sup>[3](#f3)</sup>
 Encapsulation works differently in JavaScript. To make a variable local (private) it needs to be declared with the keywords `let` | `var` | `const`. If a variable declared within a function does not start with any of those keywords it is considered to be a global variable (public) and can be accessed by other functions. 
 ```JavaScript
 /* Example of local variables within functions and outside functions */
@@ -120,12 +118,51 @@ function getCount() {
 	console.log(anotherGlobalVariable);
 }
 ```
+
+## Function : setTimeout
+Allows a function to be executed after a delay. use function `setTimeout()`.
+<br>
+FORMAT: `setTimeout (function, delay_ms)`
+
+```JavaScript
+setTimeout (func, 2000);
+
+function func () {
+	console.log("This was excuted after a 2 second delay");
+}
+```
+
+## Function : Promise <sup>[4](#f4)</sup>
+A promise is an object that represents the eventual completion or failure of an asynchronous operation and the results. 
+```JavaScript
+/* Example of using a promise */
+
+function resolveAfterDelay() {
+	return new Promise(resolve => {
+		setTimeout(() => {
+			reject("done");
+		},1500);
+	});
+}
+
+async function asyncCall() {
+	console.log("Waiting..."); // this gets printed while the delay above happens
+	const res = await resolveAfterDelay();
+	console.log(res);
+}
+```
+
 ---
+
 # References
 
-<a name="f#">#</a>  : [Prototypal Inheritance](https://www.educative.io/blog/understanding-and-using-prototypal-inheritance-in-javascript "More On Prototypal Inheritance")
+<a name="f1">1</a>  : [Prototypal Inheritance](https://www.educative.io/blog/understanding-and-using-prototypal-inheritance-in-javascript "More On Prototypal Inheritance")
 <br/>
-<a name="f#">#</a>  : [First-Class Functions](https://developer.mozilla.org/en-US/docs/Glossary/First-class_Function "More On JavaScript First-Class Functions")
+
+<a name="f2">2</a>  : [First-Class Functions](https://developer.mozilla.org/en-US/docs/Glossary/First-class_Function "More On JavaScript First-Class Functions")
 <br/>
-<a name = "f#">#</a>: [More on Function Closures](https://www.w3schools.com/js/js_function_closures.asp)
+
+<a name = "f3">3</a>: [Function Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise "More on Promise Functions")
 <br/>
+
+<a name = "f4">4</a>: [Function Closures](https://www.w3schools.com/js/js_function_closures.asp "More On Function Closures")
