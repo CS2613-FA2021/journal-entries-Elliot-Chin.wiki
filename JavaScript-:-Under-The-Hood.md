@@ -151,6 +151,25 @@ async function asyncCall() {
 	console.log(res);
 }
 ```
+## Memory Management
+### Garbage Collection <sup>[5](#f5)</sup>
+Javascript automatically allocates the required spaces in memory when objects are created and frees them when its not in use (_garbage collection_). 
+
+* __Mark and Sweep Algorithm__ <sup>[5](#f5)</sup>
+  * A garbage collection algorithm that collects any _unreachable_ objects in memory, rather than just clearing objects that  _not_ have a reference to it. 
+  * This ignores objects that references each other (_circular references_) as it is 'unreachable' in the memory.
+<br/>
+
+### Limitations <sup>[5](#f5)</sup>
+* __Circular References__ <sup>[5](#f5)</sup> <sup>[6](#f6)</sup>
+  * when two objects are created and referenced to each other, even if it is not used anywhere in the code, it does not get garbage collected as it the objects has at least 1 reference to them. This could lead to a memory leak.
+
+
+
+	
+
+
+
 
 ---
 
@@ -166,3 +185,9 @@ async function asyncCall() {
 <br/>
 
 <a name = "f4">4</a>: [Function Closures](https://www.w3schools.com/js/js_function_closures.asp "More On Function Closures")
+<br/>
+
+<a name = "f5">5</a>: [Memory Management](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management "More on Memory Management")
+<br/>
+
+<a name = "f6">6</a>: [Circular References](https://www.akinjide.me/2018/circular-reference-in-javascript/ "More on Circular References")
