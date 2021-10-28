@@ -13,7 +13,7 @@
 * [Supporting Paradigms](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript:-Supporting-Paradigms)
 * [Under The Hood](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript-:-Under-The-Hood)
 
-## 🏸[[Racket]][err]
+## 🏸[[Racket]](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Racket-:-Homepage)
 * [Syntax and Semantics][err]
 * [Data Structure and Libraries][err]
 * [Supporting Paradigms][err]
