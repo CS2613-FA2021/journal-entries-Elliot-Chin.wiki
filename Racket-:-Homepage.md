@@ -6,7 +6,7 @@ Racket is a type of programming language that originated from Scheme <sup>[#](#f
 Comparing this with other languages that I know, this may be the hardest language to wrap my head around as I am not the best with lambda functions. I could not see myself using this language anywhere else other than for this class. However, it would be a good set of skills to have under my belt.
 
 # 📑 Table of Content
-### :link: [Syntax and Semantics][err]
+### :link: [Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Racket:-Syntax-and-Semantics)
 ### :link: [Data Structures and Libraries][err]
 ### :link: [Supporting Paradigms][err]
 ### :link: [Under The Hood][err]
@@ -14,6 +14,6 @@ Comparing this with other languages that I know, this may be the hardest languag
 
 
 # References
-[null]
+[Dr Racket][err]
 
 [err]: https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Page-Not-Found
