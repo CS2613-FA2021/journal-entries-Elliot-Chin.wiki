@@ -14,7 +14,7 @@
 * [Under The Hood](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript-:-Under-The-Hood)
 
 ## 🏸[[Racket]](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Racket-:-Homepage)
-* [Syntax and Semantics][err]
+* [Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Racket:-Syntax-and-Semantics)
 * [Data Structure and Libraries][err]
 * [Supporting Paradigms][err]
 * [Under The Hood][err]
