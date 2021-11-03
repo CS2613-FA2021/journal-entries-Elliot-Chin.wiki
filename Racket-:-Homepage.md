@@ -14,6 +14,8 @@ Comparing this with other languages that I know, this may be the hardest languag
 
 
 # References
+[Scheme][err]
+[Lisp][err]
 [Dr Racket][err]
 
 [err]: https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Page-Not-Found
