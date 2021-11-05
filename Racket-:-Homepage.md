@@ -14,11 +14,12 @@ Comparing this with other languages that I know, this may be the hardest languag
 
 
 # References
-[Scheme][err]
+<a name = "f#">#</a> : [Scheme Programming Language](https://www.scheme.com/tspl4/intro.html#./intro:h0 "More on Scheme")
 <br>
-[Lisp][err]
+<a name = "f#">#</a> : [Lisp Programming Language](https://lisp-lang.org "More on Lisp")
 <br>
-[Dr Racket][err]
+<a name = "f#">#</a> : [DrRacket](https://docs.racket-lang.org/drracket/index.html
+ "More on Dr Racket")
 
 
 [err]: https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Page-Not-Found
