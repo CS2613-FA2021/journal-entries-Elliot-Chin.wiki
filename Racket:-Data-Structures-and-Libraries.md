@@ -52,10 +52,8 @@ Red Black Trees are a type binary tree in which every node is colored either red
 # References
 <a name="f#">#</a>  : [Queues](https://docs.racket-lang.org/functional-data-structures/Queues.html "More On Racket Queues")
 <br/>
-
 <a name="f#">#</a>  : [Random Access List](https://docs.racket-lang.org/functional-data-structures/Random_Access_Lists.html "Racket Random Access List")
 <br/>
-
 <a name="f#">#</a>  : [Red Black Trees](https://docs.racket-lang.org/functional-data-structures/Red-Black_Trees.html "More On Racket Red Black Trees")
 <br/>
 
