@@ -156,7 +156,7 @@ FORMAT : `'(1 2 3)`
 ---
 # References
 <a name = "f#">#</a> : [More On Built In Data Types](https://docs.racket-lang.org/guide/datatypes.html "Racket Built In Data Types")
-<br/>
+<br>
 <a name = "f#">#</a> : [Primitive Operators](https://download.racket-lang.org/docs/5.0/html/htdp-langs/beginner-abbr-prim-ops.html "More on Primitive Operators")
 <br>
 <a name = "f#">#</a> : [Functions](https://docs.racket-lang.org/algebraic/prelude.html#%28part._prelude~3afunctions%29 "More on Functions")
