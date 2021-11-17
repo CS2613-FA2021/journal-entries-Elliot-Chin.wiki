@@ -5,7 +5,7 @@ Racket is a dialect of Lisp and a descendant of the Scheme programming language.
 In terms of functional programming, Racket treats functions, variables and numbers in a way very similar to math, which makes comprehending program behavior easier for novice programmers. It reinforces the math that students already learned in school. 
 
 ### Imperative Programming <sup>[#](#f#)</sup>
-In Typed Racket, it supports mutable states, whereby it typically compute by repeatably modifying or mutating values and variables. Although Racket does support this type of paradigm, its deemphasized as it is usually used for its functional programming paradigm. 
+In Typed Racket, it supports mutable states, whereby it typically compute by repeatedly modifying or mutating values and variables. Although Racket does support this type of paradigm, its deemphasized as it is usually used for its functional programming paradigm. 
 
 ### Logic Programming <sup>[#](#f#)</sup>
 This type of paradigm is based on formal logic. The code is written in the form of clauses. In Racket, it is an embedding of Prolog-style logic programming. It allows the usage of Prolog-style and conventional Racket code fragments to work alongside each other. 
