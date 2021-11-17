@@ -1,14 +1,14 @@
 
 ## Data Types 
 
-### Built In DataTypes <sup>[#](#f#)</sup> 
+### Built In DataTypes <sup>[1](#f1)</sup> 
 
 * `Booleans` : `#t`(true) or `#f` (false) values
 * `numbers` : Integers / Doubles
 	*  `Exact Numbers` : 
 		* an arbitrarily large / small integer |
 		* a rational that is exactly two arbitrarily large / small integers (fractional numbers) 
-		*  a complex number with exact real and imaginary parts <sup>[#](#f#)</sup> 
+		*  a complex number with exact real and imaginary parts 
 
 	* `Inexact Numbers` :
 		*  a IEEE floating point representation of a number 
@@ -28,7 +28,7 @@
 * `undefined` : sometimes used as the result of a reference whose value is not available yet
 
 ## Operators
-###  Primitive Operators <sup>[#](#f#)</sup> 
+###  Primitive Operators <sup>[2](#f2)</sup> 
 * `+` : to compute the sum of all given numbers. 
 * `-` : to subtract the second and following numbers from the first; negates the number if it is a single argument.
 * `/` : to divide the first number by the second, and following numbers. 
@@ -84,7 +84,7 @@ FORMAT : `(define variableName <value>)`
 (define n 5)
 ```
 
-## Functions <sup>[#](#f#)</sup> 
+## Functions <sup>[3](#f3)</sup> 
 To define a function, use the keyword `define` along with the function name and any parameters that would be passed to this function.
 > :bulb: Hint : Parameters in Racket do not require " , " to split each parameter
 
@@ -101,7 +101,7 @@ FORMAT : `(define (functionName param1 param2) (functionBody))`
 (addition 1 2)	;this will print 3 
 ```
 
-## Conditional Statements <sup>[#](#f#)</sup> 
+## Conditional Statements <sup>[4](#f4)</sup> 
 To make conditional statements, use keywords `cond` or `if`.
 <br>
 FORMAT : `(cond [first condition] [second condition] [More conditions...])`
@@ -123,7 +123,7 @@ FORMAT : `(if (condition) <condition = #t> <condition = #f>`
 (ifgreater 1 2)		; will print "No"
 ```
 ## Loops
-To use loops, use the keywords `for`<sup>[#](#f#)</sup>  or `while`<sup>[#](#f#)</sup> .
+To use loops, use the keywords `for`<sup>[5](#f5)</sup>  or `while`<sup>[6](#f6)</sup> .
 > :bulb: Hint : looping in Racket is usually done in recursion.
 
 FORMAT : `(for ([variable list]) (do_something_with_each_variable))`
@@ -142,7 +142,7 @@ FORMAT : `(while (condition) (do something))`
 (while #t
   (display (1))			; this will keep printing 1
 ```
-## List <sup>[#](#f#)</sup> 
+## List <sup>[7](#f7)</sup> 
 To create a list, use the keyword `list` or `'` followed by `( list_contents)`.
 <br>
 FORMAT : `'(1 2 3)`
@@ -155,16 +155,22 @@ FORMAT : `'(1 2 3)`
 
 ---
 # References
-<a name = "f#">#</a> : [More On Built In Data Types](https://docs.racket-lang.org/guide/datatypes.html "Racket Built In Data Types")
+<a name = "f1">1</a> : [More On Built In Data Types](https://docs.racket-lang.org/guide/datatypes.html "Racket Built In Data Types")
+<br/>
+
+<a name = "f2">2</a> : [Primitive Operators](https://download.racket-lang.org/docs/5.0/html/htdp-langs/beginner-abbr-prim-ops.html "More on Primitive Operators")
 <br>
-<a name = "f#">#</a> : [Primitive Operators](https://download.racket-lang.org/docs/5.0/html/htdp-langs/beginner-abbr-prim-ops.html "More on Primitive Operators")
+
+<a name = "f3">3</a> : [Functions](https://docs.racket-lang.org/algebraic/prelude.html#%28part._prelude~3afunctions%29 "More on Functions")
 <br>
-<a name = "f#">#</a> : [Functions](https://docs.racket-lang.org/algebraic/prelude.html#%28part._prelude~3afunctions%29 "More on Functions")
+
+<a name = "f4">4</a> : [Conditional Statements](https://docs.racket-lang.org/reference/if.html "More on conditional statements")
 <br>
-<a name = "f#">#</a> : [Conditional Statements](https://docs.racket-lang.org/reference/if.html "More on conditional statements")
+
+<a name = "f5">5</a> : [For Loops](https://docs.racket-lang.org/guide/for.html "More on For loops")
 <br>
-<a name = "f#">#</a> : [For Loops](https://docs.racket-lang.org/guide/for.html "More on For loops")
+
+<a name = "f6">6</a> : [While Loops](https://docs.racket-lang.org/dyoo-while-loop/index.html "More on While loops")
 <br>
-<a name = "f#">#</a> : [While Loops](https://docs.racket-lang.org/dyoo-while-loop/index.html "More on While loops")
-<br>
-<a name = "f#">#</a> : [List](https://docs.racket-lang.org/reference/pairs.html "More on List")
+
+<a name = "f7">7</a> : [List](https://docs.racket-lang.org/reference/pairs.html "More on List")
