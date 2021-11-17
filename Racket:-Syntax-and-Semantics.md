@@ -6,7 +6,7 @@
 * `Booleans` : `#t`(true) or `#f` (false) values
 * `numbers` : Integers / Doubles
 	*  `Exact Numbers` : 
-		* an arbitrarily large / small integer |
+		* an arbitrarily large / small integer
 		* a rational that is exactly two arbitrarily large / small integers (fractional numbers) 
 		*  a complex number with exact real and imaginary parts 
 
