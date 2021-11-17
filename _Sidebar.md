@@ -17,7 +17,7 @@
 * [Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Racket:-Syntax-and-Semantics)
 * [Data Structure and Libraries](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Racket:-Data-Structures-and-Libraries)
 * [Supporting Paradigms](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Racket-:-Supporting-Paradigms)
-* [Under The Hood][err]
+* [Under The Hood](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Racket:-Under-The-Hood)
 
 
 ## 💹 [[Matlab / Octave]][err]
