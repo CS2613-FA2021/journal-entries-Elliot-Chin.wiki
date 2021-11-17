@@ -12,6 +12,7 @@ Racket uses both `malloc` and allocation functions provided by a garbage collect
 ## Dr Racket <sup>[3](#f3)</sup> 
 Racket comes with its own IDE, aka DrRacket. All source code files can be written and executed within this environment. DrRacket also supports multiple dialects of Racket, as well as some non-Racket languages. There are two ways to specify the language to use. The first is by selecting the `use the language decleared in the source` option (via `Language|Choose Language`) and specifying a specific language as part of the program usually by staring with the `#lang` line as mentioned above. 
 <br>
+
 Another option is to  select the `Language|Choose Language...` menu item, and choose a specific language. After changing the language, click `Run` to reset the language in the IDE. 
 
 ---
