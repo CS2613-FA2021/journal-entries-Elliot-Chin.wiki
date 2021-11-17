@@ -1,29 +1,30 @@
+
 # Programming  Paradigms
 Racket is a dialect of Lisp and a descendant of the Scheme programming language.  
 
-### Functional Programming <sup>[#](#f#)</sup>
+### Functional Programming <sup>[1](#f1)</sup>
 In terms of functional programming, Racket treats functions, variables and numbers in a way very similar to math, which makes comprehending program behavior easier for novice programmers. It reinforces the math that students already learned in school. 
 
-### Imperative Programming <sup>[#](#f#)</sup>
+### Imperative Programming <sup>[2](#f2)</sup>
 In Typed Racket, it supports mutable states, whereby it typically compute by repeatedly modifying or mutating values and variables. Although Racket does support this type of paradigm, its deemphasized as it is usually used for its functional programming paradigm. 
 
-### Logic Programming <sup>[#](#f#)</sup>
+### Logic Programming <sup>[3](#f3)</sup>
 This type of paradigm is based on formal logic. The code is written in the form of clauses. In Racket, it is an embedding of Prolog-style logic programming. It allows the usage of Prolog-style and conventional Racket code fragments to work alongside each other. 
 
-### Meta Programming <sup>[#](#f#)</sup>
+### Meta Programming <sup>[4](#f4)</sup>
 Metaprogramming is a programming technique that allows computer programs to treat other programs as data. This allows programmers to reduce minimize the lines of code needed and reduce development time. Racket allows robust macros with syntax-parse and syntax classes. 
 
-### Modular Programming <sup>[#](#f#)</sup>
+### Modular Programming <sup>[5](#f5)</sup>
 A type of software design technique that emphasizes on separating functionalities of a program in to independent, interchangeable modules that contains all the necessary functions or methods. In Racket, you are allowed to "import" other modules by using the `require` keyword. 
 
-### Object-Oriented Programming <sup>[#](#f#)</sup>
+### Object-Oriented Programming <sup>[6](#f6)</sup>
 A type of programming model that organizes software design around data, or objects, rather than functions and logic. Racket supports the ability to create classes, with a collection of fields, methods, values and expressions and so on. Initialization of the variables are bound to the initialization arguments.
 
-### Reflective Programming <sup>[#](#f#)</sup>
+### Reflective Programming <sup>[7](#f7)</sup>
 Reflective programming is the ability for a process to examine, introspect, and modify its own structure and behavior. Racket is a dynamic language, that allows facilities for loading, compiling and even constructing new code at run time. 
 
 
-## Pass By Reference || Pass By Value <sup>[#](#f#)</sup>
+## Pass By Reference || Pass By Value 
 > :bulb: When a function is called, all the arguments within a function are either passed by value or passed by reference. 
 
 **Terminology**
@@ -44,23 +45,23 @@ Racket is a pass by value as it is mainly a functional programming language, whi
 ---
 # References
 
-<a name="f#">#</a>  : [Functional Programming](https://bootstrapworld.org/blog/software/FunctionalLanguages.shtml "More On Racket Functional Programming")
+<a name="f1">1</a>  : [Functional Programming](https://bootstrapworld.org/blog/software/FunctionalLanguages.shtml "More On Racket Functional Programming")
 <br/>
 
-<a name="f#">#</a>  : [Imperative Programming](http://people.cs.uchicago.edu/~adamshaw/cmsc15100-2017/typed-racket-guide/part-11.html "More On Racket Imperative Programming")
+<a name="f2">2</a>  : [Imperative Programming](http://people.cs.uchicago.edu/~adamshaw/cmsc15100-2017/typed-racket-guide/part-11.html "More On Racket Imperative Programming")
 <br/>
 
-<a name="f#">#</a>  : [Logic Programming](https://docs.racket-lang.org/racklog/ "More On Racket Logic Programming")
+<a name="f3">3</a>  : [Logic Programming](https://docs.racket-lang.org/racklog/ "More On Racket Logic Programming")
 <br/>
 
-<a name="f#">#</a>  : [Meta Programming](https://docs.racket-lang.org/syntax/stxparse-intro.html "More On Racket Meta Programming")
+<a name="f4">4</a>  : [Meta Programming](https://docs.racket-lang.org/syntax/stxparse-intro.html "More On Racket Meta Programming")
 <br/>
 
-<a name="f#">#</a>  : [Modular Programming](https://docs.racket-lang.org/guide/module-basics.html "More On Racket Modular Programming")
+<a name="f5">5</a>  : [Modular Programming](https://docs.racket-lang.org/guide/module-basics.html "More On Racket Modular Programming")
 <br/>
 
-<a name="f#">#</a>  : [Object Oriented Programming](https://docs.racket-lang.org/reference/mzlib_class.html "More On Racket Object Oriented Programming")
+<a name="f6">6</a>  : [Object Oriented Programming](https://docs.racket-lang.org/reference/mzlib_class.html "More On Racket Object Oriented Programming")
 <br/>
 
-<a name="f#">#</a>  : [Reflective Programming](https://docs.racket-lang.org/guide/reflection.html "More On Racket Reflective Programming")
+<a name="f7">7</a>  : [Reflective Programming](https://docs.racket-lang.org/guide/reflection.html "More On Racket Reflective Programming")
 <br/>
