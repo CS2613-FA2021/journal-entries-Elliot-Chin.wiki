@@ -22,7 +22,7 @@
 
 ## 💹 [[Matlab / Octave]][err]
 * [Syntax and Semantics][err]
-* [Data Structure and Libraries][err]
+* [Data Structure and Libraries](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Matlab-:-Syntax-and-Semantics)
 * [Supporting Paradigms][err]
 * [Under The Hood][err]
 
