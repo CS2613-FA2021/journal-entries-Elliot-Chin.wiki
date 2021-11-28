@@ -3,7 +3,7 @@
 ## 🐍  [Python](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Python:-Home)
 ## 📃  [Javascript](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript:-Home)
 ## 🏸  [Racket](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Racket-:-Homepage)
-## 💹 [Matlab/Octave][err]
+## 💹 [Matlab/Octave](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Matlab-:-Homepage)
 
 
 
