@@ -1,4 +1,4 @@
-# 📝 Introduction
+# 💹 Introduction
 MATLAB is a programming language that is usually used for iterative analysis and design processes that expresses matrix and array mathematics directly. It has an extensive collection of libraries, aka toolboxes that are professionally developed, tested and documented. 
 
 # 💭 My Opinion
