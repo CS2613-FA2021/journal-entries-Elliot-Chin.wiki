@@ -1,4 +1,4 @@
-# 📝 Introduction 
+# 🏸 Introduction 
 
 Racket is a type of programming language that originated from Scheme <sup>[1](#f1)</sup>, and a dialect of Lisp <sup>[2](#f2)</sup>. The main tools of racket consist of the compiler, interpreter, and run-time system; while DrRacket <sup>[3](#f3)</sup> is the programming environment (IDE) for Racket. The language also has its own command-line tool for executing Racket commands that install packages, build libraries, and so on. 
 
