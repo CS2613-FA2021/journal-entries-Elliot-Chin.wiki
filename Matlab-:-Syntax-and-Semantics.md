@@ -66,8 +66,8 @@ FORMAT : `variable_name = value_to_store`
 % Example of declaring a variable
 x = 5.71;	% x = double type holding the value of 5.71
 A = [1 2 3;	% A = a matrix in this format 
-     4 5 6;
-     7 8 9];
+	4 5 6;
+	7 8 9];
 ```
 
 ## Functions <sup>[#](#f#)</sup>
@@ -125,8 +125,8 @@ end
 % This will print "unknown" since none of the cases match
 ```
 
-## Loops <sup>[#](#f#)</sup>
-### for loop
+## Loops 
+### for loop <sup>[#](#f#)</sup>
 For loop are declared using the keyword `for` to perform an instruction multiple times. 
 <br>
 FORMAT : `for variable = start:end`
@@ -139,7 +139,7 @@ for i = 1:x	 % for i from 1 up to 10 (inclusive)
 end
 ```
 
-### while loop
+### while loop <sup>[#](#f#)</sup>
 Similar to for loop, but uses the keyword `while` to perform an instruction multiple times. 
 <br>
 FORMAT : `while condition_is_true`
@@ -159,17 +159,19 @@ end
 
 ---
 # References
-<a name = "f#">#</a> : [Data Types](x "More on Matlab Data Types")
+<a name = "f#">#</a> : [Data Types](https://www.mathworks.com/help/matlab/data-types.html "More on Matlab Data Types")
  <br>
- <a name = "f#">#</a> : [Operators](x "More on Matlab Operators")
+ <a name = "f#">#</a> : [Operators](https://www.mathworks.com/help/matlab/matlab_prog/matlab-operators-and-special-characters.html "More on Matlab Operators")
  <br>
-  <a name = "f#">#</a> : [Comments](x "More on Matlab Comments")
+  <a name = "f#">#</a> : [Comments](https://www.mathworks.com/help/matlab/matlab_prog/comments.html#:~:text=To%20add%20comments%20to%20MATLAB,up%20all%20the%20vector%20elements. "More on Matlab Comments")
  <br>
-  <a name = "f#">#</a> : [Variables](x "More on Matlab Variables")
+  <a name = "f#">#</a> : [Variables](https://www.mathworks.com/help/matlab/matlab_env/create-and-edit-variables.html "More on Matlab Variables")
  <br>
-  <a name = "f#">#</a> : [Functions](x "More on Matlab Functions")
+  <a name = "f#">#</a> : [Functions](https://www.mathworks.com/help/matlab/ref/function.html "More on Matlab Functions")
  <br>
-  <a name = "f#">#</a> : [Conditional Statements](x "More on Matlab Conditional Statements")
+  <a name = "f#">#</a> : [Conditional Statements](https://www.mathworks.com/help/matlab/matlab_prog/conditional-statements.html "More on Matlab Conditional Statements")
  <br>
-  <a name = "f#">#</a> : [Loops](x "More on Matlab Loops")
+  <a name = "f#">#</a> : [For Loop](https://www.mathworks.com/help/matlab/ref/for.html "More on Matlab FOR Loops")
+ <br>
+   <a name = "f#">#</a> : [While Loop](https://www.mathworks.com/help/matlab/ref/while.html "More on Matlab WHILE Loops")
  <br>
