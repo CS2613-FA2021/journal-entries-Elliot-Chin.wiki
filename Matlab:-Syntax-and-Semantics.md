@@ -1,4 +1,4 @@
-## Data Types <sup>[#](#f#)</sup>
+## Data Types <sup>[1](#f1)</sup>
 * `Numeric Types` : Integer and floating-point data
 * `Character` : individual characters
 * `Strings` : a sequence of characters
@@ -7,7 +7,7 @@
 * `Categorical Arrays` : Arrays of qualitative data with values from a finite set of discrete, nonnumeric data
 * `Structures` : Arrays with named fields that can contain data of varying types and sizes
 
-## Operators <sup>[#](#f#)</sup>
+## Operators <sup>[2](#f2)</sup>
 ### Arithmetic Operators
 * `+` : add
 * `-` : subtract
@@ -41,13 +41,13 @@
 * Indexing
 * For-loop iteration
 
-## Comments <sup>[#](#f#)</sup>
+## Comments <sup>[3](#f3)</sup>
 ### In-line and block comments
 To make an inline comment, use the keyword : `%`. To make a block comment use `%{` and `%}`.
 <br>
 FORMAT : `% comment here`
 <br>
-FORMAT : `%{ block comment here %}`
+FORMAT : `%{ block comment here }%`
 ```matlab
 % Example of a comment
 
@@ -58,7 +58,7 @@ block comment
 %}
 ```
 
-## Variables <sup>[#](#f#)</sup>
+## Variables <sup>[4](#f4)</sup>
 Matlab variable declaration does not require the type to be specified in front of it. 
 <br>
 FORMAT : `variable_name = value_to_store`
@@ -70,7 +70,7 @@ A = [1 2 3;	% A = a matrix in this format
 	7 8 9];
 ```
 
-## Functions <sup>[#](#f#)</sup>
+## Functions <sup>[5](#f5)</sup>
 Functions contain one or more sequential commands that can accept n number of parameters and returns an output. Use the keyword `fucntion`
 <br>
 Format : `function variable_to_return = function_name(parameters)`
@@ -84,7 +84,7 @@ function toReturn = average(n1, n2)
 end
 ``` 
 
-## Conditional Statements <sup>[#](#f#)</sup>
+## Conditional Statements <sup>[6](#f6)</sup>
 ### If...Else
 Conditional statements in matlab are similar to other languages, using the keywords `if`, `elseif` , or `else`
 <br>
@@ -126,7 +126,7 @@ end
 ```
 
 ## Loops 
-### for loop <sup>[#](#f#)</sup>
+### for loop <sup>[7](#f7)</sup>
 For loop are declared using the keyword `for` to perform an instruction multiple times. 
 <br>
 FORMAT : `for variable = start:end`
@@ -139,7 +139,7 @@ for i = 1:x	 % for i from 1 up to 10 (inclusive)
 end
 ```
 
-### while loop <sup>[#](#f#)</sup>
+### while loop <sup>[8](#f8)</sup>
 Similar to for loop, but uses the keyword `while` to perform an instruction multiple times. 
 <br>
 FORMAT : `while condition_is_true`
@@ -159,19 +159,19 @@ end
 
 ---
 # References
-<a name = "f#">#</a> : [Data Types](https://www.mathworks.com/help/matlab/data-types.html "More on Matlab Data Types")
+<a name = "f1">1</a> : [Data Types](https://www.mathworks.com/help/matlab/data-types.html "More on Matlab Data Types")
  <br>
- <a name = "f#">#</a> : [Operators](https://www.mathworks.com/help/matlab/matlab_prog/matlab-operators-and-special-characters.html "More on Matlab Operators")
+ <a name = "f2">2</a> : [Operators](https://www.mathworks.com/help/matlab/matlab_prog/matlab-operators-and-special-characters.html "More on Matlab Operators")
  <br>
-  <a name = "f#">#</a> : [Comments](https://www.mathworks.com/help/matlab/matlab_prog/comments.html#:~:text=To%20add%20comments%20to%20MATLAB,up%20all%20the%20vector%20elements. "More on Matlab Comments")
+  <a name = "f3">3</a> : [Comments](https://www.mathworks.com/help/matlab/matlab_prog/comments.html#:~:text=To%20add%20comments%20to%20MATLAB,up%20all%20the%20vector%20elements. "More on Matlab Comments")
  <br>
-  <a name = "f#">#</a> : [Variables](https://www.mathworks.com/help/matlab/matlab_env/create-and-edit-variables.html "More on Matlab Variables")
+  <a name = "f4">4</a> : [Variables](https://www.mathworks.com/help/matlab/matlab_env/create-and-edit-variables.html "More on Matlab Variables")
  <br>
-  <a name = "f#">#</a> : [Functions](https://www.mathworks.com/help/matlab/ref/function.html "More on Matlab Functions")
+  <a name = "f5">5</a> : [Functions](https://www.mathworks.com/help/matlab/ref/function.html "More on Matlab Functions")
  <br>
-  <a name = "f#">#</a> : [Conditional Statements](https://www.mathworks.com/help/matlab/matlab_prog/conditional-statements.html "More on Matlab Conditional Statements")
+  <a name = "f6">6</a> : [Conditional Statements](https://www.mathworks.com/help/matlab/matlab_prog/conditional-statements.html "More on Matlab Conditional Statements")
  <br>
-  <a name = "f#">#</a> : [For Loop](https://www.mathworks.com/help/matlab/ref/for.html "More on Matlab FOR Loops")
+  <a name = "f7">7</a> : [For Loop](https://www.mathworks.com/help/matlab/ref/for.html "More on Matlab FOR Loops")
  <br>
-   <a name = "f#">#</a> : [While Loop](https://www.mathworks.com/help/matlab/ref/while.html "More on Matlab WHILE Loops")
+   <a name = "f8">8</a> : [While Loop](https://www.mathworks.com/help/matlab/ref/while.html "More on Matlab WHILE Loops")
  <br>
