@@ -6,7 +6,7 @@ I have no knowledge about Matlab prior to this class. However, from doing the as
 
 # 📑 Table of Content
 ### :link: [Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Matlab-:-Syntax-and-Semantics)
-### :link: [Data Structures and Libraries][err]
+### :link: [Data Structures and Libraries](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Matlab-:-Data-Structures-and-Libraries)
 ### :link: [Supporting Paradigms][err]
 ### :link: [Under The Hood](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Matlab-:-Under-The-Hood)
 
