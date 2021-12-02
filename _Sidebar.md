@@ -8,22 +8,22 @@
 
 
 ## 📝[[JavaScript]](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript:-Home)
-* [Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript-:-Syntax-and-Semantics)
-* [Data Structure and Libraries](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript-:-Data-Structures-and-Libraries)
+* [Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript:-Syntax-and-Semantics)
+* [Data Structure and Libraries](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript:-Data-Structures-and-Libraries)
 * [Supporting Paradigms](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript:-Supporting-Paradigms)
-* [Under The Hood](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript-:-Under-The-Hood)
+* [Under The Hood](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/JavaScript:-Under-The-Hood)
 
 ## 🏸[[Racket]](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Racket-:-Homepage)
 * [Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Racket:-Syntax-and-Semantics)
 * [Data Structure and Libraries](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Racket:-Data-Structures-and-Libraries)
-* [Supporting Paradigms](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Racket-:-Supporting-Paradigms)
+* [Supporting Paradigms](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Racket:-Supporting-Paradigms)
 * [Under The Hood](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Racket:-Under-The-Hood)
 
 
-## 💹 [[Matlab / Octave]](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Matlab-:-Homepage)
-* [Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Matlab-:-Syntax-and-Semantics)
-* [Data Structure and Libraries](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Matlab-:-Data-Structures-and-Libraries)
+## 💹 [[Matlab / Octave]](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Matlab:-Homepage)
+* [Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Matlab:-Syntax-and-Semantics)
+* [Data Structure and Libraries](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Matlab:-Data-Structures-and-Libraries)
 * [Supporting Paradigms][err]
-* [Under The Hood](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Matlab-:-Under-The-Hood)
+* [Under The Hood](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Matlab:-Under-The-Hood)
 
 [err]: https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Page-Not-Found
