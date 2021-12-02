@@ -1,11 +1,11 @@
 ## Libraries 
 Matlab Libraries are called toolboxes, which are a collections of utility functions.
 
-### Curve Fitting Toolbox <sup>[#](#f#)</sup>
+### Curve Fitting Toolbox <sup>[1](#f1)</sup>
 Provides an app and functions for fitting curves and surfaces to data. This toolbox allows the users to perform exploratory data analysis, preprocess and post-process data, cmpare candidate models, and remove outliers. 
 
 ## Data Structures
-### Structures <sup>[#](#f#)</sup>
+### Structures <sup>[2](#f2)</sup>
 An array with named fields that can contain data of varying types and sizes. 
 <br>
 FORMAT : `variable_name = struct`
@@ -28,7 +28,7 @@ for i=1:10
 end
 ```
 
-### Arrays <sup>[#](#f#)</sup>
+### Arrays <sup>[3](#f3)</sup>
 A collection of data in the form of a list where each individual element can be accessed by the index. In matlab, all arrays are in the form of a matrix.
 <br>
 FORMAT : `array_name = (size);`
@@ -50,7 +50,7 @@ matrix = [1 2 3; 4 5 6]
 %	4 5 6	]
 ```
 
-### Tables <sup>[#](#f#)</sup>
+### Tables <sup>[4](#f4)</sup>
 A data type for column-oriented or tabular data that is usually stored as columns in a text file or spreadsheets.
 <br>
 FORMAT : `table_name = table(field_names)`
@@ -70,7 +70,7 @@ produced results
 	"B"		20
 %}
 ```
-### Cells <sup>[#](#f#)</sup>
+### Cells <sup>[5](#f5)</sup>
 A data type with indexed data containers. Each cell can contain any type of data.
 <br>
 FORMAT : `cell_name = {data_to_store}`
@@ -85,13 +85,13 @@ disp(c(1)) % This will print {[42]}
 ```
 ---
 # References
-<a name = "f#">#</a> : [Curve Fitting Toolbox](https://www.mathworks.com/products/curvefitting.html "More on Matlab Curve Fitting Toolbox")
+<a name = "f1">1</a> : [Curve Fitting Toolbox](https://www.mathworks.com/products/curvefitting.html "More on Matlab Curve Fitting Toolbox")
  <br>
- <a name = "f#">#</a> : [Structures](https://www.mathworks.com/help/matlab/ref/struct.html "More on Matlab Structure")
+ <a name = "f2">2</a> : [Structures](https://www.mathworks.com/help/matlab/ref/struct.html "More on Matlab Structure")
  <br>
-<a name = "f#">#</a> : [Arrays](https://www.mathworks.com/help/matlab/learn_matlab/matrices-and-arrays.html "More on Matlab Arrays and Matrices")
+<a name = "f3">3</a> : [Arrays](https://www.mathworks.com/help/matlab/learn_matlab/matrices-and-arrays.html "More on Matlab Arrays and Matrices")
  <br>
- <a name = "f#">#</a> : [Table](https://www.mathworks.com/help/matlab/tables.html "More on Matlab Table")
+ <a name = "f4">4</a> : [Table](https://www.mathworks.com/help/matlab/tables.html "More on Matlab Table")
  <br>
- <a name = "f#">#</a> : [Cells](https://www.mathworks.com/help/matlab/cell-arrays.html "More on Matlab Cells")
+ <a name = "f5">5</a> : [Cells](https://www.mathworks.com/help/matlab/cell-arrays.html "More on Matlab Cells")
  <br>
