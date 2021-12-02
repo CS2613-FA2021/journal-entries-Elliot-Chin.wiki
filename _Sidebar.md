@@ -24,6 +24,6 @@
 * [Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Matlab-:-Syntax-and-Semantics)
 * [Data Structure and Libraries][err]
 * [Supporting Paradigms][err]
-* [Under The Hood][err]
+* [Under The Hood](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Matlab-:-Under-The-Hood)
 
 [err]: https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Page-Not-Found
