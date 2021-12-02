@@ -47,7 +47,7 @@ To make an inline comment, use the keyword : `%`. To make a block comment use `%
 <br>
 FORMAT : `% comment here`
 <br>
-FORMAT : `%{ block comment here }%`
+FORMAT : `%{ block comment here %}`
 ```matlab
 % Example of a comment
 
