@@ -9,7 +9,7 @@ Comparing this with other languages that I know, this may be the hardest languag
 # 📑 Table of Content
 ### :link: [Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Racket:-Syntax-and-Semantics)
 ### :link: [Data Structures and Libraries](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Racket:-Data-Structures-and-Libraries)
-### :link: [Supporting Paradigms](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Racket-:-Supporting-Paradigms)
+### :link: [Supporting Paradigms](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Racket:-Supporting-Paradigms)
 ### :link: [Under The Hood](https://github.com/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Racket:-Under-The-Hood)
 
 
