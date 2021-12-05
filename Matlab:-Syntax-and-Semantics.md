@@ -33,10 +33,10 @@
 *  Function handle construction and reference
 * Calling super class methods
 
-`...` : Ellipsis : **Uses : **
+`...` : Ellipsis : **Uses :**
 * Line continuation
 
-`:` : Colon : **Uses : **
+`:` : Colon : **Uses :**
 * Vector Creation
 * Indexing
 * For-loop iteration
